@@ -15,6 +15,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 005 | A Dropped Tool Blew Up a Nuclear Missile | Accidente del Titan II, Damascus, Arkansas, 18–19 sep 1980 (Guerra Fría / tecnología) | 2026-11-23 | 52,2 s | **terminado (v4 validado)**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,5 / 10 | [SHORT_005](AUDITORIAS/SHORT_005_AUDITORIA.md) |
 | 008 | This Plane Vanished in 1947. The Mountain Gave It Back. | Star Dust, BSAA CS-59, Andes, 2 ago 1947 (aviación / misterio) | 2026-11-26 | 46,3 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,8 / 10 | [SHORT_008](AUDITORIAS/SHORT_008_AUDITORIA.md) |
 | 009 | (título: PENDING VIDiQ) — «A WHOLE LAKE DOWN THE DRAIN» | Lake Peigneur, Jefferson Island, Luisiana, 20 nov 1980 (desastre / geología) | 2026-11-30 | 48,7 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_009](AUDITORIAS/SHORT_009_AUDITORIA.md) |
+| 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
 
 ---
 
@@ -337,3 +338,27 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Lo mejor:** el remolino del cuadro 0; la galería inundada (girarse → ver el agua → huir); la cascada en el cráter.
 - **Lo peor:** voz lenta; posible mala pronunciación de «Peigneur»; personas pequeñas en dos planos abiertos; saturación baja.
 - **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).
+
+## #010 — Poon Lim (2026-12-01)
+
+- **Historia:** el 23-nov-1942 el U-172 hundió el carguero británico SS Benlomond en unos 2 minutos; el camarero Poon Lim
+  pasó horas en el agua y llegó a una balsa vacía de 8 pies; la comida duró ~55 días; anzuelo con el resorte de la linterna,
+  sedal de cuerda, lluvia en el chaleco; gaviotas como cebo para un tiburón al que mató con un bidón; un carguero lo vio y no
+  se detuvo; el 5-abr-1943 tres pescadores brasileños lo rescataron (~20 lb menos). Guinness: «longest recorded survival
+  alone on a raft», 133 días.
+- **Archivos:** `output/the_unlikely_show_010_poon_lim.mp4` + `_script.md`, `_narration_raw_elevenlabs.mp3`, `_narration.wav`,
+  `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`, `_stems/`, `_qa.md`, `_cover(.png/.jpg)`,
+  `_cover_ALT(.png/.jpg)`, `_cover_notes.md`, `_cover_check.jpg`, `_publish.md`, `the_unlikely_show_010_vidiq_brief.md`.
+- **Fuente editable:** `shorts-caricatura/src/videos/poonlim/` (composición `PoonLim`, portadas `PoonLimCover`, hoja de pruebas
+  `PoonLimCast`); lanzador `RENDERIZAR_TUS010.bat`; sonido `sonido/*_010.py`, `shots010.py`, `timing010.py`.
+- **Investigación:** `INVESTIGACION_010_POON_LIM.md` (uboat.net, Guinness, Gazette; afirmaciones débiles fuera).
+- **Voz:** Brad, `eleven_v4`, conector MCP, **una generación** (637 créditos; quedan ~128), **sin editar** (48,2 s, 2,46 p/s).
+- **Nuevo:** océano dinámico (oleaje direccional compartido entre sombreador y objetos), balsa con desgaste, 13 luces y lapso
+  día/noche como paso del tiempo (sin marcas, decisión del usuario), objetos sostenidos entre dos manos, cámara sobre el hombro
+  calculada sobre la línea barco→personaje. Incidente: código fuente restaurado del commit `06f687ab` (rama de respaldo).
+- **Puntuaciones:** hook 8 · rigor 9,5 · narrativa 8,5 · visual 8,5 · engagement 8,5 · personajes 7 · cámara 8,5 · entornos 9 ·
+  voz 7,5 · mezcla 8 · efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9 → **8,2**.
+- **Lo mejor:** el océano y la luz cambiante; el lapso de comida; el barco que pasa sin detenerse; el plano final vacío.
+- **Lo peor:** el tiburón como poses clave sin transiciones; «sank» a 5,6 dB de margen; paradoja verbal a 2,5 s.
+- **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).
+

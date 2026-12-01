@@ -1,0 +1,89 @@
+{
+ "master_lufs": -14.3,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -18.0,
+ "limiter_max_gr_db": -0.86,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.3,
+  "ambience": 18.1,
+  "sfx": 16.1
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.4,
+  "ambience": 20.2,
+  "sfx": 15.7
+ },
+ "word_margin_db": {
+  "median": 12.1,
+  "p10": 8.1,
+  "min": 6.4,
+  "worst": [
+   [
+    "in",
+    6.4
+   ],
+   [
+    "he",
+    7.3
+   ],
+   [
+    "His",
+    7.5
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 17,
+  "150-250": 23,
+  "250-4k": 52,
+  ">4k": 8
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   12.4
+  ],
+  [
+   "uboat/sink",
+   11.6
+  ],
+  [
+   "plank",
+   13.3
+  ],
+  [
+   "food/catch",
+   12.4
+  ],
+  [
+   "spring/rope",
+   13.5
+  ],
+  [
+   "rain",
+   8.6
+  ],
+  [
+   "shark",
+   11.1
+  ],
+  [
+   "ship",
+   14.0
+  ],
+  [
+   "rescue/thin",
+   12.1
+  ],
+  [
+   "final",
+   14.7
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

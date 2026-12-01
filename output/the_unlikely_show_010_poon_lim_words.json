@@ -1,0 +1,949 @@
+{
+ "source": "faster-whisper small.en + waveform snap; UNEDITED take",
+ "words": [
+  {
+   "text": "He",
+   "type": "word",
+   "start": 0.05,
+   "end": 0.18,
+   "asr": "He",
+   "p": 0.77
+  },
+  {
+   "text": "survived",
+   "type": "word",
+   "start": 0.18,
+   "end": 0.62,
+   "asr": "survived",
+   "p": 0.999
+  },
+  {
+   "text": "133",
+   "type": "word",
+   "start": 0.62,
+   "end": 1.76,
+   "asr": "133",
+   "p": 0.966
+  },
+  {
+   "text": "days",
+   "type": "word",
+   "start": 1.76,
+   "end": 2.54,
+   "asr": "days",
+   "p": 0.998
+  },
+  {
+   "text": "alone",
+   "type": "word",
+   "start": 2.54,
+   "end": 3.14,
+   "asr": "alone",
+   "p": 0.993
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 3.14,
+   "end": 3.46,
+   "asr": "on",
+   "p": 0.985
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 3.46,
+   "end": 3.66,
+   "asr": "a",
+   "p": 0.998
+  },
+  {
+   "text": "raft.",
+   "type": "word",
+   "start": 3.66,
+   "end": 4.08,
+   "asr": "raft.",
+   "p": 1.0
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 4.64,
+   "end": 4.74,
+   "asr": "In",
+   "p": 0.995
+  },
+  {
+   "text": "1942,",
+   "type": "word",
+   "start": 4.74,
+   "end": 5.92,
+   "asr": "1942,",
+   "p": 0.999
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 6.14,
+   "end": 6.26,
+   "asr": "a",
+   "p": 0.996
+  },
+  {
+   "text": "German",
+   "type": "word",
+   "start": 6.26,
+   "end": 6.62,
+   "asr": "German",
+   "p": 0.997
+  },
+  {
+   "text": "U-boat",
+   "type": "word",
+   "start": 6.62,
+   "end": 7.1,
+   "asr": "U -boat",
+   "p": 0.784
+  },
+  {
+   "text": "sank",
+   "type": "word",
+   "start": 7.1,
+   "end": 7.48,
+   "asr": "sank",
+   "p": 0.999
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 7.48,
+   "end": 7.76,
+   "asr": "his",
+   "p": 0.998
+  },
+  {
+   "text": "ship",
+   "type": "word",
+   "start": 7.76,
+   "end": 8.02,
+   "asr": "ship",
+   "p": 0.998
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 8.02,
+   "end": 8.3,
+   "asr": "in",
+   "p": 0.998
+  },
+  {
+   "text": "minutes.",
+   "type": "word",
+   "start": 8.3,
+   "end": 8.99,
+   "asr": "minutes.",
+   "p": 0.999
+  },
+  {
+   "text": "Poon",
+   "type": "word",
+   "start": 9.46,
+   "end": 9.7,
+   "asr": "Poon",
+   "p": 0.84
+  },
+  {
+   "text": "Lim",
+   "type": "word",
+   "start": 9.7,
+   "end": 9.9,
+   "asr": "Lim",
+   "p": 0.946
+  },
+  {
+   "text": "clung",
+   "type": "word",
+   "start": 9.9,
+   "end": 10.32,
+   "asr": "clung",
+   "p": 0.981
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 10.32,
+   "end": 10.5,
+   "asr": "to",
+   "p": 0.998
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 10.5,
+   "end": 10.64,
+   "asr": "a",
+   "p": 0.996
+  },
+  {
+   "text": "plank",
+   "type": "word",
+   "start": 10.64,
+   "end": 10.9,
+   "asr": "plank",
+   "p": 0.994
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 10.9,
+   "end": 11.14,
+   "asr": "for",
+   "p": 0.996
+  },
+  {
+   "text": "hours",
+   "type": "word",
+   "start": 11.3,
+   "end": 11.62,
+   "asr": "hours",
+   "p": 0.998
+  },
+  {
+   "text": "before",
+   "type": "word",
+   "start": 11.62,
+   "end": 12.08,
+   "asr": "before",
+   "p": 0.99
+  },
+  {
+   "text": "finding",
+   "type": "word",
+   "start": 12.08,
+   "end": 12.44,
+   "asr": "finding",
+   "p": 0.999
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 12.44,
+   "end": 12.66,
+   "asr": "an",
+   "p": 0.997
+  },
+  {
+   "text": "empty",
+   "type": "word",
+   "start": 12.66,
+   "end": 12.96,
+   "asr": "empty",
+   "p": 1.0
+  },
+  {
+   "text": "raft.",
+   "type": "word",
+   "start": 12.96,
+   "end": 13.48,
+   "asr": "raft.",
+   "p": 1.0
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 14.0,
+   "end": 14.08,
+   "asr": "The",
+   "p": 0.997
+  },
+  {
+   "text": "raft's",
+   "type": "word",
+   "start": 14.08,
+   "end": 14.48,
+   "asr": "raft's",
+   "p": 0.983
+  },
+  {
+   "text": "food",
+   "type": "word",
+   "start": 14.48,
+   "end": 14.74,
+   "asr": "food",
+   "p": 0.999
+  },
+  {
+   "text": "lasted",
+   "type": "word",
+   "start": 14.74,
+   "end": 15.12,
+   "asr": "lasted",
+   "p": 0.998
+  },
+  {
+   "text": "about",
+   "type": "word",
+   "start": 15.12,
+   "end": 15.48,
+   "asr": "about",
+   "p": 0.996
+  },
+  {
+   "text": "fifty-five",
+   "type": "word",
+   "start": 15.48,
+   "end": 16.1,
+   "asr": "55",
+   "p": 0.96
+  },
+  {
+   "text": "days.",
+   "type": "word",
+   "start": 16.1,
+   "end": 16.85,
+   "asr": "days.",
+   "p": 0.999
+  },
+  {
+   "text": "After",
+   "type": "word",
+   "start": 17.33,
+   "end": 17.56,
+   "asr": "After",
+   "p": 0.999
+  },
+  {
+   "text": "that,",
+   "type": "word",
+   "start": 17.56,
+   "end": 17.9,
+   "asr": "that,",
+   "p": 1.0
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 18.25,
+   "end": 18.34,
+   "asr": "he",
+   "p": 0.999
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 18.34,
+   "end": 18.46,
+   "asr": "had",
+   "p": 0.999
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 18.46,
+   "end": 18.64,
+   "asr": "to",
+   "p": 0.999
+  },
+  {
+   "text": "catch",
+   "type": "word",
+   "start": 18.64,
+   "end": 18.9,
+   "asr": "catch",
+   "p": 0.998
+  },
+  {
+   "text": "what",
+   "type": "word",
+   "start": 18.9,
+   "end": 19.14,
+   "asr": "what",
+   "p": 0.999
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 19.14,
+   "end": 19.26,
+   "asr": "he",
+   "p": 1.0
+  },
+  {
+   "text": "ate.",
+   "type": "word",
+   "start": 19.26,
+   "end": 19.51,
+   "asr": "ate.",
+   "p": 0.999
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 20.06,
+   "end": 20.18,
+   "asr": "A",
+   "p": 0.997
+  },
+  {
+   "text": "flashlight",
+   "type": "word",
+   "start": 20.18,
+   "end": 20.56,
+   "asr": "flashlight",
+   "p": 0.987
+  },
+  {
+   "text": "spring",
+   "type": "word",
+   "start": 20.56,
+   "end": 21.04,
+   "asr": "spring",
+   "p": 0.994
+  },
+  {
+   "text": "became",
+   "type": "word",
+   "start": 21.04,
+   "end": 21.38,
+   "asr": "became",
+   "p": 0.997
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 21.38,
+   "end": 21.58,
+   "asr": "a",
+   "p": 1.0
+  },
+  {
+   "text": "fishhook.",
+   "type": "word",
+   "start": 21.58,
+   "end": 22.16,
+   "asr": "fish hook.",
+   "p": 0.857
+  },
+  {
+   "text": "Rope",
+   "type": "word",
+   "start": 22.6,
+   "end": 23.01,
+   "asr": "Rope",
+   "p": 0.99
+  },
+  {
+   "text": "became",
+   "type": "word",
+   "start": 23.14,
+   "end": 23.38,
+   "asr": "became",
+   "p": 0.997
+  },
+  {
+   "text": "fishing",
+   "type": "word",
+   "start": 23.38,
+   "end": 23.76,
+   "asr": "fishing",
+   "p": 0.968
+  },
+  {
+   "text": "line.",
+   "type": "word",
+   "start": 23.76,
+   "end": 24.2,
+   "asr": "line.",
+   "p": 0.991
+  },
+  {
+   "text": "His",
+   "type": "word",
+   "start": 24.69,
+   "end": 24.8,
+   "asr": "His",
+   "p": 0.997
+  },
+  {
+   "text": "life",
+   "type": "word",
+   "start": 24.8,
+   "end": 25.1,
+   "asr": "life",
+   "p": 0.996
+  },
+  {
+   "text": "jacket",
+   "type": "word",
+   "start": 25.1,
+   "end": 25.5,
+   "asr": "jacket",
+   "p": 0.917
+  },
+  {
+   "text": "caught",
+   "type": "word",
+   "start": 25.5,
+   "end": 25.82,
+   "asr": "caught",
+   "p": 0.999
+  },
+  {
+   "text": "rain.",
+   "type": "word",
+   "start": 25.82,
+   "end": 26.41,
+   "asr": "rain.",
+   "p": 0.995
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 26.93,
+   "end": 27.02,
+   "asr": "He",
+   "p": 0.636
+  },
+  {
+   "text": "used",
+   "type": "word",
+   "start": 27.02,
+   "end": 27.32,
+   "asr": "used",
+   "p": 0.989
+  },
+  {
+   "text": "seabirds",
+   "type": "word",
+   "start": 27.32,
+   "end": 27.94,
+   "asr": "seabirds",
+   "p": 0.885
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 27.94,
+   "end": 28.16,
+   "asr": "as",
+   "p": 0.995
+  },
+  {
+   "text": "bait",
+   "type": "word",
+   "start": 28.16,
+   "end": 28.5,
+   "asr": "bait",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 28.5,
+   "end": 28.74,
+   "asr": "to",
+   "p": 0.997
+  },
+  {
+   "text": "hook",
+   "type": "word",
+   "start": 28.74,
+   "end": 28.9,
+   "asr": "hook",
+   "p": 0.999
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 28.9,
+   "end": 29.08,
+   "asr": "a",
+   "p": 0.997
+  },
+  {
+   "text": "shark.",
+   "type": "word",
+   "start": 29.08,
+   "end": 29.56,
+   "asr": "shark.",
+   "p": 0.998
+  },
+  {
+   "text": "When",
+   "type": "word",
+   "start": 30.06,
+   "end": 30.18,
+   "asr": "When",
+   "p": 0.998
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 30.18,
+   "end": 30.3,
+   "asr": "it",
+   "p": 0.995
+  },
+  {
+   "text": "attacked,",
+   "type": "word",
+   "start": 30.3,
+   "end": 30.83,
+   "asr": "attacked,",
+   "p": 0.995
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 31.07,
+   "end": 31.18,
+   "asr": "he",
+   "p": 0.997
+  },
+  {
+   "text": "beat",
+   "type": "word",
+   "start": 31.18,
+   "end": 31.48,
+   "asr": "beat",
+   "p": 0.992
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 31.48,
+   "end": 31.64,
+   "asr": "it",
+   "p": 0.993
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 31.64,
+   "end": 31.8,
+   "asr": "with",
+   "p": 0.998
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 31.8,
+   "end": 31.92,
+   "asr": "a",
+   "p": 0.985
+  },
+  {
+   "text": "water",
+   "type": "word",
+   "start": 31.92,
+   "end": 32.22,
+   "asr": "water",
+   "p": 0.998
+  },
+  {
+   "text": "jug.",
+   "type": "word",
+   "start": 32.22,
+   "end": 32.63,
+   "asr": "jug.",
+   "p": 0.965
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 33.12,
+   "end": 33.26,
+   "asr": "A",
+   "p": 0.995
+  },
+  {
+   "text": "ship",
+   "type": "word",
+   "start": 33.26,
+   "end": 33.46,
+   "asr": "ship",
+   "p": 0.997
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 33.46,
+   "end": 33.72,
+   "asr": "came",
+   "p": 0.996
+  },
+  {
+   "text": "close",
+   "type": "word",
+   "start": 33.72,
+   "end": 34.06,
+   "asr": "close",
+   "p": 0.999
+  },
+  {
+   "text": "enough",
+   "type": "word",
+   "start": 34.06,
+   "end": 34.32,
+   "asr": "enough",
+   "p": 0.998
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 34.32,
+   "end": 34.52,
+   "asr": "to",
+   "p": 0.999
+  },
+  {
+   "text": "see",
+   "type": "word",
+   "start": 34.52,
+   "end": 34.72,
+   "asr": "see",
+   "p": 0.995
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 34.72,
+   "end": 34.96,
+   "asr": "him.",
+   "p": 0.998
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 35.41,
+   "end": 35.56,
+   "asr": "He",
+   "p": 0.995
+  },
+  {
+   "text": "shouted.",
+   "type": "word",
+   "start": 35.56,
+   "end": 36.07,
+   "asr": "shouted,",
+   "p": 0.997
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 36.55,
+   "end": 36.66,
+   "asr": "it",
+   "p": 0.84
+  },
+  {
+   "text": "kept",
+   "type": "word",
+   "start": 36.66,
+   "end": 36.86,
+   "asr": "kept",
+   "p": 0.996
+  },
+  {
+   "text": "going.",
+   "type": "word",
+   "start": 36.86,
+   "end": 37.35,
+   "asr": "going.",
+   "p": 0.999
+  },
+  {
+   "text": "Three",
+   "type": "word",
+   "start": 37.87,
+   "end": 38.2,
+   "asr": "Three",
+   "p": 0.96
+  },
+  {
+   "text": "Brazilian",
+   "type": "word",
+   "start": 38.2,
+   "end": 38.68,
+   "asr": "Brazilian",
+   "p": 0.967
+  },
+  {
+   "text": "fishermen",
+   "type": "word",
+   "start": 38.68,
+   "end": 39.2,
+   "asr": "fishermen",
+   "p": 0.835
+  },
+  {
+   "text": "finally",
+   "type": "word",
+   "start": 39.2,
+   "end": 39.74,
+   "asr": "finally",
+   "p": 0.996
+  },
+  {
+   "text": "found",
+   "type": "word",
+   "start": 39.74,
+   "end": 40.2,
+   "asr": "found",
+   "p": 0.999
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 40.2,
+   "end": 40.48,
+   "asr": "him.",
+   "p": 0.999
+  },
+  {
+   "text": "He'd",
+   "type": "word",
+   "start": 40.91,
+   "end": 41.1,
+   "asr": "He'd",
+   "p": 0.939
+  },
+  {
+   "text": "lost",
+   "type": "word",
+   "start": 41.1,
+   "end": 41.38,
+   "asr": "lost",
+   "p": 0.997
+  },
+  {
+   "text": "just",
+   "type": "word",
+   "start": 41.38,
+   "end": 41.82,
+   "asr": "just",
+   "p": 0.997
+  },
+  {
+   "text": "twenty",
+   "type": "word",
+   "start": 41.82,
+   "end": 42.36,
+   "asr": "20",
+   "p": 0.81
+  },
+  {
+   "text": "pounds.",
+   "type": "word",
+   "start": 42.36,
+   "end": 43.01,
+   "asr": "pounds.",
+   "p": 0.933
+  },
+  {
+   "text": "Guinness",
+   "type": "word",
+   "start": 43.47,
+   "end": 43.74,
+   "asr": "Guinness",
+   "p": 0.948
+  },
+  {
+   "text": "still",
+   "type": "word",
+   "start": 43.74,
+   "end": 44.14,
+   "asr": "still",
+   "p": 0.997
+  },
+  {
+   "text": "lists",
+   "type": "word",
+   "start": 44.14,
+   "end": 44.42,
+   "asr": "lists",
+   "p": 0.994
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 44.42,
+   "end": 44.66,
+   "asr": "it",
+   "p": 0.991
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 44.66,
+   "end": 44.86,
+   "asr": "as",
+   "p": 0.993
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 44.86,
+   "end": 45.02,
+   "asr": "the",
+   "p": 0.99
+  },
+  {
+   "text": "longest",
+   "type": "word",
+   "start": 45.02,
+   "end": 45.4,
+   "asr": "longest",
+   "p": 0.996
+  },
+  {
+   "text": "recorded",
+   "type": "word",
+   "start": 45.4,
+   "end": 45.94,
+   "asr": "recorded",
+   "p": 0.955
+  },
+  {
+   "text": "survival",
+   "type": "word",
+   "start": 45.94,
+   "end": 46.5,
+   "asr": "survival",
+   "p": 0.996
+  },
+  {
+   "text": "alone",
+   "type": "word",
+   "start": 46.5,
+   "end": 47.06,
+   "asr": "alone",
+   "p": 0.988
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 47.06,
+   "end": 47.4,
+   "asr": "on",
+   "p": 0.992
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 47.4,
+   "end": 47.54,
+   "asr": "a",
+   "p": 0.997
+  },
+  {
+   "text": "raft.",
+   "type": "word",
+   "start": 47.54,
+   "end": 47.98,
+   "asr": "raft.",
+   "p": 0.999
+  }
+ ]
+}
