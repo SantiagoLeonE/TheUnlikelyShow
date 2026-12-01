@@ -1,0 +1,252 @@
+{
+ "008": {
+  "narration_file_s": 46.23,
+  "speech_span_s": 45.99,
+  "words": 104,
+  "pace_wps_incl_pauses": 2.28,
+  "silence_total_s": 6.18,
+  "silence_count": 24,
+  "silence_mean_s": 0.258,
+  "silence_max_s": 0.54,
+  "sentence_pause_mean_s": 0.337,
+  "sentence_pause_max_s": 0.46,
+  "gaps_bed_drop_db_mean": 0.8,
+  "gaps_bed_drop_db_max": 8.1,
+  "full_interruptions": 0,
+  "mix_below_-50dBFS_pct_of_speech_span": 0.0,
+  "music_in_gaps_dbfs_median": -35.7,
+  "music_in_speech_dbfs_median": -35.1,
+  "word_margin_db": {
+   "median": 14.2,
+   "min": 6.4,
+   "worst": [
+    [
+     "it.",
+     6.4
+    ],
+    [
+     "last",
+     7.6
+    ],
+    [
+     "to",
+     8.1
+    ]
+   ]
+  },
+  "gaps": [
+   {
+    "after": "word:",
+    "gap_s": 0.2,
+    "bed_drop_db": 0.2,
+    "music_dbfs": -34.9,
+    "amb_dbfs": -33.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "STENDEC.",
+    "gap_s": 0.32,
+    "bed_drop_db": -1.9,
+    "music_dbfs": -33.7,
+    "amb_dbfs": -32.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "Then",
+    "gap_s": 0.18,
+    "bed_drop_db": 2.2,
+    "music_dbfs": -35.7,
+    "amb_dbfs": -37.2,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "vanished.",
+    "gap_s": 0.34,
+    "bed_drop_db": -0.7,
+    "music_dbfs": -32.7,
+    "amb_dbfs": -38.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "1947,",
+    "gap_s": 0.22,
+    "bed_drop_db": 0.1,
+    "music_dbfs": -33.4,
+    "amb_dbfs": -35.6,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "Santiago.",
+    "gap_s": 0.3,
+    "bed_drop_db": 1.1,
+    "music_dbfs": -35.7,
+    "amb_dbfs": -35.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "time,",
+    "gap_s": 0.18,
+    "bed_drop_db": 0.0,
+    "music_dbfs": -38.1,
+    "amb_dbfs": -34.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "word.",
+    "gap_s": 0.28,
+    "bed_drop_db": -1.1,
+    "music_dbfs": -33.0,
+    "amb_dbfs": -41.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "it.",
+    "gap_s": 0.24,
+    "bed_drop_db": 3.0,
+    "music_dbfs": -34.7,
+    "amb_dbfs": -46.0,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "did,",
+    "gap_s": 0.16,
+    "bed_drop_db": -3.0,
+    "music_dbfs": -29.6,
+    "amb_dbfs": -41.4,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "twice.",
+    "gap_s": 0.32,
+    "bed_drop_db": -0.0,
+    "music_dbfs": -28.4,
+    "amb_dbfs": -41.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "Then",
+    "gap_s": 0.55,
+    "bed_drop_db": 8.1,
+    "music_dbfs": -200.0,
+    "amb_dbfs": -39.5,
+    "interruption": false,
+    "declared_silence": true
+   },
+   {
+    "after": "silence.",
+    "gap_s": 0.4,
+    "bed_drop_db": 2.1,
+    "music_dbfs": -181.8,
+    "amb_dbfs": -38.5,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "years,",
+    "gap_s": 0.18,
+    "bed_drop_db": 1.6,
+    "music_dbfs": -35.9,
+    "amb_dbfs": -40.0,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "it.",
+    "gap_s": 0.4,
+    "bed_drop_db": 0.7,
+    "music_dbfs": -38.2,
+    "amb_dbfs": -44.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "glacier.",
+    "gap_s": 0.36,
+    "bed_drop_db": 3.2,
+    "music_dbfs": -36.3,
+    "amb_dbfs": -45.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "plane.",
+    "gap_s": 0.26,
+    "bed_drop_db": 2.4,
+    "music_dbfs": -38.1,
+    "amb_dbfs": -41.1,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "early,",
+    "gap_s": 0.16,
+    "bed_drop_db": 1.4,
+    "music_dbfs": -36.2,
+    "amb_dbfs": -36.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "cloud,",
+    "gap_s": 0.16,
+    "bed_drop_db": -1.8,
+    "music_dbfs": -34.5,
+    "amb_dbfs": -33.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "Tupungato.",
+    "gap_s": 0.32,
+    "bed_drop_db": 5.5,
+    "music_dbfs": -40.3,
+    "amb_dbfs": -43.5,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "survived.",
+    "gap_s": 0.46,
+    "bed_drop_db": -3.0,
+    "music_dbfs": -38.4,
+    "amb_dbfs": -46.3,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "back.",
+    "gap_s": 0.3,
+    "bed_drop_db": 1.3,
+    "music_dbfs": -35.8,
+    "amb_dbfs": -47.0,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "word?",
+    "gap_s": 0.42,
+    "bed_drop_db": -3.0,
+    "music_dbfs": -30.4,
+    "amb_dbfs": -47.4,
+    "interruption": false,
+    "declared_silence": false
+   }
+  ],
+  "mp4": {
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.2,
+   "lra_lu": 3.5
+  }
+ }
+}

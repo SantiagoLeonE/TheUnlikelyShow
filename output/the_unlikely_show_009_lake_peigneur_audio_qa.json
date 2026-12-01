@@ -1,0 +1,225 @@
+{
+ "009": {
+  "narration_file_s": 48.54,
+  "speech_span_s": 48.29,
+  "words": 114,
+  "pace_wps_incl_pauses": 2.37,
+  "silence_total_s": 5.79,
+  "silence_count": 24,
+  "silence_mean_s": 0.241,
+  "silence_max_s": 0.42,
+  "sentence_pause_mean_s": 0.357,
+  "sentence_pause_max_s": 0.44,
+  "gaps_bed_drop_db_mean": 0.9,
+  "gaps_bed_drop_db_max": 5.2,
+  "full_interruptions": 0,
+  "mix_below_-50dBFS_pct_of_speech_span": 0.0,
+  "music_in_gaps_dbfs_median": -35.5,
+  "music_in_speech_dbfs_median": -34.6,
+  "word_margin_db": {
+   "median": 14.0,
+   "min": 7.8,
+   "worst": [
+    [
+     "to",
+     7.8
+    ],
+    [
+     "the",
+     7.9
+    ],
+    [
+     "jammed.",
+     8.3
+    ]
+   ]
+  },
+  "gaps": [
+   {
+    "after": "hole.",
+    "gap_s": 0.34,
+    "bed_drop_db": 1.5,
+    "music_dbfs": -36.3,
+    "amb_dbfs": -39.4,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "deep,",
+    "gap_s": 0.2,
+    "bed_drop_db": 1.2,
+    "music_dbfs": -36.1,
+    "amb_dbfs": -43.6,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "it",
+    "gap_s": 0.17,
+    "bed_drop_db": -1.5,
+    "music_dbfs": -30.0,
+    "amb_dbfs": -49.6,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "mine.",
+    "gap_s": 0.32,
+    "bed_drop_db": 0.9,
+    "music_dbfs": -35.8,
+    "amb_dbfs": -41.3,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "1980,",
+    "gap_s": 0.16,
+    "bed_drop_db": 3.6,
+    "music_dbfs": -34.1,
+    "amb_dbfs": -39.0,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "jammed.",
+    "gap_s": 0.42,
+    "bed_drop_db": -3.1,
+    "music_dbfs": -36.5,
+    "amb_dbfs": -35.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "Then",
+    "gap_s": 0.2,
+    "bed_drop_db": -0.4,
+    "music_dbfs": -33.6,
+    "amb_dbfs": -36.2,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "tilt.",
+    "gap_s": 0.34,
+    "bed_drop_db": -3.0,
+    "music_dbfs": -32.4,
+    "amb_dbfs": -38.5,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "in.",
+    "gap_s": 0.24,
+    "bed_drop_db": 0.9,
+    "music_dbfs": -36.2,
+    "amb_dbfs": -35.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "times",
+    "gap_s": 0.22,
+    "bed_drop_db": 1.4,
+    "music_dbfs": -34.6,
+    "amb_dbfs": -40.4,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "signal.",
+    "gap_s": 0.32,
+    "bed_drop_db": -3.5,
+    "music_dbfs": -34.8,
+    "amb_dbfs": -38.5,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "rigs,",
+    "gap_s": 0.18,
+    "bed_drop_db": 5.2,
+    "music_dbfs": -34.7,
+    "amb_dbfs": -40.6,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "barges.",
+    "gap_s": 0.32,
+    "bed_drop_db": -0.0,
+    "music_dbfs": -33.6,
+    "amb_dbfs": -39.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "hours,",
+    "gap_s": 0.19,
+    "bed_drop_db": 3.3,
+    "music_dbfs": -35.5,
+    "amb_dbfs": -37.0,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "mine.",
+    "gap_s": 0.44,
+    "bed_drop_db": 2.4,
+    "music_dbfs": -184.1,
+    "amb_dbfs": -41.6,
+    "interruption": false,
+    "declared_silence": true
+   },
+   {
+    "after": "unhurt.",
+    "gap_s": 0.34,
+    "bed_drop_db": -0.2,
+    "music_dbfs": -35.4,
+    "amb_dbfs": -40.3,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "reversed,",
+    "gap_s": 0.16,
+    "bed_drop_db": 3.6,
+    "music_dbfs": -35.9,
+    "amb_dbfs": -36.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "waterfall.",
+    "gap_s": 0.4,
+    "bed_drop_db": 0.6,
+    "music_dbfs": -33.2,
+    "amb_dbfs": -36.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "resurfaced.",
+    "gap_s": 0.4,
+    "bed_drop_db": 1.2,
+    "music_dbfs": -37.4,
+    "amb_dbfs": -47.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "both?",
+    "gap_s": 0.4,
+    "bed_drop_db": 3.2,
+    "music_dbfs": -37.5,
+    "amb_dbfs": -49.3,
+    "interruption": false,
+    "declared_silence": false
+   }
+  ],
+  "mp4": {
+   "integrated_lufs": -14.3,
+   "true_peak_dbtp": -2.1,
+   "lra_lu": 2.3
+  }
+ }
+}

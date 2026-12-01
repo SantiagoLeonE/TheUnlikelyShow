@@ -1,0 +1,76 @@
+{
+ "master_lufs": -14.1,
+ "true_peak_dbtp": -1.8,
+ "rms_dbfs": -17.8,
+ "limiter_max_gr_db": -0.47,
+ "voice_speech_lufs": -14.2,
+ "below_voice_db_fullband": {
+  "music": 16.5,
+  "ambience": 18.2,
+  "sfx": 14.7
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.1,
+  "ambience": 19.8,
+  "sfx": 14.1
+ },
+ "word_margin_db": {
+  "median": 11.9,
+  "p10": 9.0,
+  "min": 7.0,
+  "worst": [
+   [
+    "was",
+    7.0
+   ],
+   [
+    "dangerous.",
+    7.4
+   ],
+   [
+    "was",
+    7.6
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 15,
+  "150-250": 21,
+  "250-4k": 56,
+  ">4k": 8
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   13.5
+  ],
+  [
+   "war",
+   9.6
+  ],
+  [
+   "skinner/pelican",
+   11.8
+  ],
+  [
+   "diagram",
+   11.7
+  ],
+  [
+   "vote",
+   14.1
+  ],
+  [
+   "demo",
+   14.4
+  ],
+  [
+   "ended/orcon",
+   12.1
+  ],
+  [
+   "final",
+   8.6
+  ]
+ ]
+}

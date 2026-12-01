@@ -1,0 +1,339 @@
+# Historial de Shorts — The Unlikely Show
+
+Un registro por Short, del más antiguo al más reciente. Los detalles van en `AUDITORIAS/`; lo aprendido se consolida
+en `MEMORIA_EVOLUTIVA_CANAL.md`.
+
+## Resumen
+
+| # | Título | Tema | Fecha | Duración | Estado | Nota auditoría | Auditoría |
+|---|---|---|---|---|---|---|---|
+| 001 | The Wave That Wasn't Water | Great Molasses Flood, Boston, 15 ene 1919 (historia / desastre) | 2026-11-21 | 49,4 s | producido (v3), auditado, **no publicado** | 5,4 / 10 | [SHORT_001](AUDITORIAS/SHORT_001_AUDITORIA.md) |
+| 002 | The Pope Who Put a Dead Man on Trial | Sínodo del Cadáver, Roma, 897 (historia / iglesia) | 2026-11-21 | 49,3 s | **terminado (v3 validado)**, auditado; **no publicado** (licencia por confirmar) | 6,9 / 10 | [SHORT_002](AUDITORIAS/SHORT_002_AUDITORIA.md) |
+| 004 | The Ghost Ship That Kept Showing Up for 38 Years | S.S. Baychimo, Ártico frente a Alaska, 1931–1969 (historia / misterio real) | 2026-11-22 | 47,2 s | **terminado (v4 validado)**, auditado; **publicación prevista 2026-11-23**, sin monetizar, con «\| elevenlabs.io» en el título | 7,6 / 10 | [SHORT_004](AUDITORIAS/SHORT_004_AUDITORIA.md) |
+| 003 | The Jet That Ran Out of Fuel at 41,000 Feet | Gimli Glider, Air Canada 143, 23 jul 1983 (aviación / ingeniería) | 2026-11-21 (v3: 2026-11-22) | 50,9 s | **terminado (v3 validado, revisión mayor)**, auditado; **no publicado** (licencia por confirmar) | 7,6 / 10 (v2: 7,0) | [SHORT_003](AUDITORIAS/SHORT_003_AUDITORIA.md) |
+| 006 | The War That Lasted 38 Minutes | Guerra anglo-zanzibareña, 27 ago 1896 (historia / imperio) | 2026-11-24 | 49,4 s | **terminado (v2 validado)**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,5 / 10 | [SHORT_006](AUDITORIAS/SHORT_006_AUDITORIA.md) |
+| 005 | A Dropped Tool Blew Up a Nuclear Missile | Accidente del Titan II, Damascus, Arkansas, 18–19 sep 1980 (Guerra Fría / tecnología) | 2026-11-23 | 52,2 s | **terminado (v4 validado)**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,5 / 10 | [SHORT_005](AUDITORIAS/SHORT_005_AUDITORIA.md) |
+| 008 | This Plane Vanished in 1947. The Mountain Gave It Back. | Star Dust, BSAA CS-59, Andes, 2 ago 1947 (aviación / misterio) | 2026-11-26 | 46,3 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,8 / 10 | [SHORT_008](AUDITORIAS/SHORT_008_AUDITORIA.md) |
+| 009 | (título: PENDING VIDiQ) — «A WHOLE LAKE DOWN THE DRAIN» | Lake Peigneur, Jefferson Island, Luisiana, 20 nov 1980 (desastre / geología) | 2026-11-30 | 48,7 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_009](AUDITORIAS/SHORT_009_AUDITORIA.md) |
+
+---
+
+## #001 — The Wave That Wasn't Water
+
+- **Historia:** el tanque de 2,3 millones de galones de melaza de Purity Distilling (North End, Boston) se rompe; una
+  ola de 25 pies a 35 mph mata a 21 personas. El frío la volvió mucho más espesa.
+- **Archivo final:** `output/the_unlikely_show_001_molasses_flood.mp4` (+ `_script.md`, `_narration.wav`,
+  `_subtitles.srt`, `_words.json`, `_mix_report.json`, `_qa.md`).
+- **Fuente editable:** `shorts-caricatura/` · composición `Molasses` (`src/videos/molasses/`), que reutiliza las
+  12 tomas de `src/videos/melaza/` (versión temporal en español) con el reloj ajustado a la voz en inglés.
+  Lanzador: `shorts-caricatura/RENDERIZAR_TUS001.bat`.
+- **Guion:** `shorts-caricatura/GUION_EN.md` (139 palabras, fuentes verificadas).
+- **Voz:** ElevenLabs `eleven_v4`, «Hey Its Brad – Clear Narrator for Documentary» (`Dslrhjl3ZpzrctukrQSN`),
+  provisional; pausas recortadas a 0,28 s y estirada ×1,07 → 2,87 p/s.
+- **Créditos ElevenLabs:** ~1.340 (voz 887 + transcripción 450) de 10.000 del ciclo que se renueva el 2026-12-21.
+- **Música / SFX:** originales sintetizados (`sonido/music_en.py`, `sonido/effects_en.py`); mezcla
+  `sonido/mix_en.py`.
+- **Renders:** v1 (subtítulos tocaban un sombrero; un SFX tapaba «21») → v2 (cámara medida en 51 %) → v3 final
+  (acercamientos por toma; Remotion informó `0xC0000142` con código 0, archivo verificado completo).
+- **Puntuaciones:** hook 5 · narrativa 7 · visual 5 · cámara 4 · animación 3 · narración 6 · audio 5 ·
+  subtítulos 7 · ritmo 5 · técnica 8 · retención 4 → **5,4**.
+- **Lo mejor:** el primer plano del hombre atrapado; la ironía del guion; la sincronía del estallido.
+- **Lo peor:** personajes quietos; ola poco convincente; hook tardío; ~10 cortes duros; música inaudible en el celular.
+- **Aprendizajes llevados a la memoria:** estándares E1–E14, recomendaciones R1–R9, experimentos X1–X7.
+- **Pendiente:** escucha humana de la mezcla y de la voz; decidir si se publica así o se rehace aplicando los
+  estándares; revisar la licencia de ElevenLabs antes de monetizar.
+
+---
+
+## #002 — The Pope Who Put a Dead Man on Trial
+
+- **Historia:** en 897 Esteban VI hizo exhumar al papa Formoso, lo sentó en un trono ante un tribunal de la Iglesia
+  con un diácono que respondía por él, lo declaró culpable y lo arrojó al Tíber; meses después Esteban fue
+  encarcelado y estrangulado, Formoso fue enterrado de nuevo en San Pedro y en 898 Juan IX prohibió juzgar a muertos.
+- **Archivos:** `output/the_unlikely_show_002_cadaver_synod.mp4` (final v3, validado), `_cover.png`, `_PREVIEW_v2.mp4`,
+  `_script.md`,
+  `_narration_edited.wav`, `_narration_raw_elevenlabs.mp3`, `_subtitles.srt`, `_words.json`, `_mix_report.json`,
+  `_stems/`, `_qa.md`, `_publish.md`.
+- **Fuente editable:** `shorts-caricatura/` · composición `Synod` (`src/videos/synod/`), 5 sets construidos en código,
+  todo cronometrado por palabras (`timing.ts`). Lanzador con validación: `RENDERIZAR_TUS002.bat`.
+- **Voz:** «Hey Its Brad» (`Dslrhjl3ZpzrctukrQSN`), `eleven_v4`, plan gratuito, **elegida por el usuario como voz del
+  canal durante el plan gratuito**; pausas dramáticas conservadas, tempo ×1,028 → 2,86 p/s.
+- **Créditos ElevenLabs:** 1.958 (muestras 636 + narración 828 + transcripción 494). Saldo 6.705 de 10.000.
+- **Renders:** v1 (5 cortes de salto) → v2 (uniones continuas; validado) → v3 (diácono en el tribunal, fundido de la
+  celda): detenido una vez por memoria baja, relanzado con autorización y **validado** = final.
+- **Puntuaciones:** hook 7 · narrativa 8 · visual 7 · cámara 6,5 · animación 5 · narración 6,5 · audio 6,5 ·
+  subtítulos 8 · ritmo 7 · técnica 8,5 · retención 6 → **6,9** (#001: 5,4).
+- **Lo mejor:** cadáver con tiara desde el cuadro 1; luz por acto; continuidad de cámara; música audible en celular.
+- **Lo peor:** animación de extremidades limitada; cámara aún dominada por acercamientos; multitud pequeña.
+- **Pendiente:** resolver la licencia antes de publicar (ver `_publish.md`); escucha humana de la mezcla.
+
+## #003 — The Jet That Ran Out of Fuel at 41,000 Feet
+
+- **Historia:** el 23 de julio de 1983 el Boeing 767 casi nuevo del vuelo 143 de Air Canada despegó con menos de la
+  mitad del combustible necesario: los indicadores no funcionaban y el cálculo a mano usó la densidad en libras por
+  litro donde el avión necesitaba kilos. Se apagaron los dos motores sobre Ontario; el capitán Pearson (piloto de
+  planeadores) planeó hasta la antigua base de Gimli, que conocía el copiloto Quintal, convertida en circuito con una
+  carrera de coches ese día. Deslizamiento lateral, colapso del tren delantero, los 69 a bordo sobrevivieron; el avión
+  voló hasta 2008.
+- **Archivos:** `output/the_unlikely_show_003_gimli_glider.mp4` (final v2, validado), `_v1_cierre_previo.mp4`,
+  `_cover.png`, `_script.md`, `_narration_raw_elevenlabs.mp3`, `_narration_edited.wav`, `_subtitles.srt`,
+  `_words.json`, `_mix_report.json`, `_stems/`, `_publish.md` (YouTube + TikTok + licencia).
+- **Fuente editable:** `shorts-caricatura/` · composición `Gimli` (`src/videos/gimli/`): 767 construido en código con
+  cabina dentro del morro, 3 sets (cielo, aeropuerto, Gimli), cámaras que siguen al avión. Lanzador con validación:
+  `RENDERIZAR_TUS003.bat`.
+- **Voz:** «Hey Its Brad», `eleven_v4`, plan gratuito; 136 palabras, toma de 58,0 s (2,34 p/s) → pausas selectivas +
+  tempo ×1,05 → 50,45 s de habla, **2,70 p/s** (bajo el objetivo; ver auditoría §2).
+- **Créditos ElevenLabs:** 1.389 (narración 857 + transcripción 532). Saldo ≈ 5.316 de 10.000.
+- **Experimentos aprobados:** (1) cámara variada, ≤ 50 % de acercamientos → 11 % por trayectoria real, 74 % según
+  la métrica de imagen (no distingue un sujeto que se acerca); lateral largo, órbita, grúa y por encima del hombro
+  presentes. (2) Interacción → 11 de 16 frases con acción clara, 5 parciales.
+- **Renders:** fotos ×7 rondas → preview a media escala → render completo detenido por memoria (1388/1527, con
+  `--concurrency=2`) → relanzado con permiso con `--concurrency=1` (v1, validado) → cierre corregido con re-render
+  parcial de 1360–1526 y empalme verificado (v2 = final).
+- **Puntuaciones:** hook 7,5 · narrativa 8 · visual 7 · cámara 7,5 · animación 6 · narración 6 · audio 6,5 ·
+  subtítulos 8,5 · ritmo 7 · técnica 8,5 · retención 6,5 → **7,0** (#002: 6,9; #001: 5,4).
+- **Lo mejor:** cabina con alarma desde el cuadro 1; la nota del combustible con el error rodeado; motores que se
+  apagan; el avión de lado; aterrizaje con chispas; 0 cambios de posición de subtítulo.
+- **Lo peor:** 50,9 s y 2,70 p/s (guion largo para la voz); la carrera con público pequeño; extintores pequeños.
+- **Pendiente:** licencia antes de publicar; escucha humana de la mezcla.
+- **Revisión mayor v3 (2026-11-22), pedida por el usuario tras su revisión humana:**
+  - El usuario vio en la v2 microcortes (00:32–00:38 y 00:44–00:48), público bajo la trayectoria del avión, objetos
+    flotando y un entorno pobre.
+  - Causas encontradas:
+    - fundidos que terminaban con salto y capa de oscuridad por encima de la toma nueva;
+    - conflicto de profundidad entre el césped y la pista;
+    - caja de sombras inestable y sol detrás del avión;
+    - público sobre la pista y caravanas flotando;
+    - la cabina se desplazaba ~1 m al girar el avión.
+  - Cambios:
+    - hook reconstruido (altímetro 41000 → alarma FUEL PRESS → pilotos asustados → avión diminuto sobre las nubes);
+    - toma nueva del corte de corriente («Then the other.»);
+    - aeropuerto y Gimli reconstruidos (valla, carpas, banderas, hangares, pista vieja);
+    - aterrizaje con humo, polvo y público en primer plano.
+  - Herramientas nuevas de QA: `scripts/detect_glitches.py` y `scripts/check_cameras_003.txt`.
+  - 0 créditos.
+  - Resultado: 2 saltos de imagen (ambos cortes planeados) en vez de 4, y 0 cuadros con la cámara dentro de objetos
+    (v2: 25).
+  - Archivos: el principal es la v3; la v2 queda en `_PREVIOUS.mp4` y la v1 en `_v1_cierre_previo.mp4`; la portada es
+    nueva (la anterior, en `_cover_PREVIOUS.png`).
+  - Auditoría §12.
+
+
+## #004 — The Ghost Ship That Kept Showing Up for 38 Years
+
+- **Historia:** el vapor de carga Baychimo de la Hudson's Bay Company (construido en 1914 en Suecia, 230 pies) quedó
+  atrapado por el hielo frente a la costa norte de Alaska en octubre de 1931, cargado de pieles. Parte de la tripulación
+  fue evacuada en avión; el resto construyó una choza cerca y esperó. Tras una ventisca (24 nov 1931) el barco había
+  desaparecido y lo dieron por hundido, pero un cazador lo vio a flote a decenas de millas. La compañía rescató las
+  pieles más valiosas y lo abandonó. Siguió apareciendo sin tripulación:
+  - un trampero lo abordó;
+  - la tripulación del *Trader* intentó remolcarlo (1933);
+  - un grupo de cazadores inupiat quedó atrapado a bordo por una tormenta durante días (fecha y duración en disputa);
+  - última observación registrada en 1969, atrapado en el hielo.
+  - Nunca se encontró el naufragio.
+- **Archivos:** `output/the_unlikely_show_004_baychimo.mp4` (final v4, validado), `_cover.png`, `_cover_ALT.png`,
+  `_script.md`, `_publish.md`, `_subtitles.srt`, `_words.json`, `_mix_report.json`, `_narration_raw_elevenlabs.mp3`,
+  `_narration_edited.wav`, `_stems/`.
+- **Fuente editable:** `shorts-caricatura/` · composición `Baychimo` (`src/videos/baychimo/`):
+  - el barco construido en código, un solo modelo con 3 estados;
+  - 3 sets: pack con choza, deriva entre témpanos, salón interior;
+  - nieve de partículas, 7 luces;
+  - todo cronometrado por palabras.
+  - Lanzador con validación: `RENDERIZAR_TUS004.bat` (render a 1 cuadro a la vez).
+- **Voz:** «Hey Its Brad», `eleven_v4`, plan gratuito; **120 palabras**, toma de 49,5 s → pausas selectivas, **sin
+  tempo** → 46,7 s de habla, **2,60 p/s**.
+- **Créditos ElevenLabs:** 1.095 (voz 641 + transcripción 454). Saldo 4.221 de 10.000 (renueva el 2026-12-21).
+- **Audio:**
+  - −14,2 LUFS / −1,5 dBTP;
+  - música 16,6 dB bajo la voz (16,9 en celular), ambiente 18,3, **SFX 14,3** (sutiles por pedido del usuario);
+  - margen mínimo por palabra 7,0 dB.
+- **Renders:**
+  - fotos ×4 rondas (con la herramienta nueva `scripts/proj.py`);
+  - v1 completo (4 saltos en uniones) → v2 completo (2 saltos);
+  - re-render parcial A (falló una vez por memoria con otra tarea en paralelo; relanzado solo) + B → v3;
+  - parcial C → **v4: 0 saltos, 0 colisiones de cámara, 0 cortes duros**.
+- **Puntuaciones:** hook 8 · precisión 9 · narrativa 8 · calidad visual 7,5 · enganche visual 7,5 · animación 6 ·
+  cámara 8 · entorno 8 · voz 6,5 · mezcla 7 · SFX 7 · música 6,5 · subtítulos 8,5 · técnica 9 → **7,6**.
+- **Lo mejor:** el barco solo en el hielo desde el cuadro 1; el hueco negro donde estaba; «She hadn't.» con el cazador
+  señalando; el salón con el farol; 1969 oxidado; mezcla limpia.
+- **Lo peor:** ritmo 2,60 p/s; paradoja verbal a los 3,2 s; animación de personajes simple; audio sin escuchar.
+- **Revisión del usuario (2026-11-22):** escuchado en el teléfono, «perfecto»; mucha mejora de sonido respecto a #003.
+- **Publicación:** el usuario lo publica el **2026-11-23**, **sin monetización**, con «| elevenlabs.io» en el título.
+
+---
+
+## #005 — A Dropped Tool Blew Up a Nuclear Missile (2026-11-23)
+
+- **Historia:** el 18 de septiembre de 1980, en el complejo de misiles Titan II cerca de Damascus (Arkansas), a un
+  aviador se le soltó el casquillo de la llave durante un mantenimiento. Cayó por el silo, rebotó y perforó el tanque de
+  combustible de la primera etapa. Se evacuó al personal y a las casas cercanas. Hacia las 3:00 del 19 de septiembre el
+  vapor de combustible explotó y lanzó la puerta de 740 t. Murió el Senior Airman David Livingston y hubo 21 heridos. La
+  ojiva W53 (9 Mt) salió despedida y cayó en una cuneta cerca de la entrada, sin detonar.
+- **Portadas (estándar E15, añadido el 2026-11-23 después de terminar el Short):** dos propuestas a 2160x3840.
+  A «IT SLIPPED. / THE MISSILE / EXPLODED.» (recomendada) y B «740-TON DOOR / WENT FLYING.»
+  (`output/…_cover_A/B.png`, `…_cover_notes.md`, `AUDITORIAS/SHORT_005_PORTADA.md`). El usuario debe elegir. El
+  MP4 no se tocó.
+- **Archivos:** `output/the_unlikely_show_005_titan_ii.mp4` (final v4, validado), `_cover.png`, `_cover_ALT.png`,
+  `_script.md`, `_publish.md`, `_subtitles.srt`, `_words.json`, `_mix_report.json`, `_narration_raw_elevenlabs.mp3`,
+  `_narration_edited.wav`, `_stems/`.
+- **Fuente editable:** `shorts-caricatura/` · composición `Titan` (`src/videos/titan/`):
+  - dos sets: el silo con misil, plataformas y soporte, y el complejo en las colinas;
+  - 19 escenas, 1 corte duro planeado (el fogonazo);
+  - todo cronometrado por palabras.
+  - Lanzador con validación: `RENDERIZAR_TUS005.bat`.
+- **Voz:** «Hey Its Brad», **generada a mano por el usuario** en la web de ElevenLabs (la API da 402 con voces de
+  biblioteca en el plan gratuito y el MCP estaba «busy»). **122 palabras**, toma de 53,8 s → pausas selectivas en
+  silencios medidos, **sin tempo** → 51,9 s, **2,37 p/s**.
+- **Tiempos por palabra:** con faster-whisper local, sin Scribe; ElevenLabs no se usó en la producción.
+- **Audio:**
+  - −14,2 LUFS / −1,6 dBFS;
+  - música 16,5 dB bajo la voz (17,1 en celular), ambiente 17,9, SFX 14,7;
+  - margen mínimo por palabra 7,1 dB;
+  - explosión 2,5 dB por debajo de la voz, en el hueco tras «exploded».
+- **Renders:** v1 (saltos de luz en 576/1365) → v2 (corregidos) → v3 (explosión sincronizada con el sonido) → v4 (mezcla
+  corregida). Todos a 1 cuadro a la vez, sin cortes por memoria. **Final: 0 saltos no planeados, 0 colisiones de cámara.**
+- **Puntuaciones:** hook 8,5 · precisión 9 · narrativa 8 · calidad visual 7,5 · enganche 8 · animación 5,5 · cámara 7,5 ·
+  entorno 8 · voz 6,5 · mezcla 7 · SFX 7 · música 6,5 · subtítulos 8 · técnica 8,5 → **7,5**.
+- **Lo mejor:** el casquillo cayendo desde el cuadro 0; «blew up» a 1,1 s; el chorro de combustible; la puerta en el
+  aire en «740-ton door»; el cierre circular con el casquillo.
+- **Lo peor:** 52,2 s (> 50 s) y 2,37 p/s; animación de personajes simple; audio sin escuchar.
+- **Publicación:** pendiente de la revisión del usuario; sin monetización, con «| elevenlabs.io» en el título.
+
+
+---
+
+## #006 — The War That Lasted 38 Minutes (2026-11-24)
+
+- **Historia:** el 25 de agosto de 1896 murió de repente el sultán Hamad bin Thuwaini; en pocas horas Khalid bin
+  Barghash tomó el palacio y se proclamó sultán. Zanzíbar era protectorado británico desde 1890 y Gran Bretaña prefería
+  a Hamoud bin Mohammed. Ultimátum: dejar el palacio antes de las 9:00 del 27. Khalid se negó. Poco después de las 9 los
+  buques británicos abrieron fuego; el palacio ardió y se derrumbó, el yate armado Glasgow respondió y fue hundido. Khalid
+  huyó al consulado alemán. Unos 500 muertos o heridos de su lado; un marinero británico herido. Ese mismo día Hamoud fue
+  proclamado sultán. Unos 38 minutos (fuentes: 37–45).
+- **Investigación:** `INVESTIGACION_006_ANGLO_ZANZIBAR.md` (artículo académico de Turki 2010 leído completo, con
+  correspondencia del Foreign Office; Historical Association; SAHO —con un error en el nombre del sultán—; Historic UK;
+  British Online Archives; Royal Ark; grabado del ILN de 1896).
+- **Archivos:** `output/the_unlikely_show_006_anglo_zanzibar.mp4` (final v2), `_cover.png/.jpg` («OVER BEFORE 10 A.M.»,
+  reloj), `_cover_ALT.png/.jpg` («A WAR IN 38 MINUTES», palacio), `_cover_notes.md`, `_publish.md`, `_script.md`,
+  `_subtitles.srt`, `_words.json`, `_mix_report.json`, `_narration_raw_elevenlabs.mp3`, `_narration_edited.wav`, `_stems/`.
+- **Fuente editable:** `shorts-caricatura/` · composición `Zanzibar` (`src/videos/zanzibar/`): un mundo con palacio por
+  crujías que se derrumban, torre del reloj con manecillas y arco de 38 min, aduana, callejón, consulado alemán, flota de
+  6 barcos; 18 tomas; todo cronometrado por palabras. Portadas `ZanzibarCover` (`covers/006/`). Lanzador
+  `RENDERIZAR_TUS006.bat`.
+- **Voz:** Brad, `eleven_v4`, **conector ElevenLabs, 1 generación (728 créditos; saldo 2.740)**. Toma de 54,3 s (2,12 p/s,
+  la más lenta); pausas selectivas sin tempo; **se quitó la última frase** («Often called the shortest in history.») para
+  quedar en 49,4 s → 109 palabras, 2,24 p/s.
+- **Audio:** −14,2 LUFS / −1,4 dBTP; música 16,4 dB (17,3 celular), ambiente 18,1, SFX 14,2 bajo la voz; margen mínimo por
+  palabra 7,5 dB (el mejor); cañonazo de «opened fire» 2,5 dB bajo la voz en el hueco sin voz.
+- **Renders:** 6 rondas de fotos → v1 completo (1 cuadro a la vez) → salto en 303 → parcial 290–330 → **v2: 0 saltos no
+  planeados, 0 colisiones, 1 corte planeado**.
+- **Puntuaciones:** hook 8,5 · precisión 9,5 · narrativa 8 · calidad visual 7 · enganche 8 · animación 6 · cámara 7,5 ·
+  entorno 7,5 · voz 6,5 · mezcla 7 · SFX 7 · música 6,5 · subtítulos 8 · técnica 9 → **7,5**. Portadas 8.
+- **Lo mejor:** el reloj como hilo (9:00 → 9:40, 8:00, 8:59 → 9:00, arco de 38 min); el cañón del Thrush en el hueco tras
+  «fire»; el palacio que arde y se derrumba por crujías; el Glasgow que se escora; Khalid lanzando el ultimátum.
+- **Lo peor:** ritmo 2,24 p/s y una frase sacrificada; giro verbal a 4,6 s; arquitectura y barcos toscos de cerca;
+  animación de tarjetas; audio sin escuchar.
+- **Publicación:** pendiente de la revisión del usuario; sin monetización, «| elevenlabs.io» en el título; YouTube 12:00 y
+  TikTok 15:00 (America/Bogota).
+
+---
+
+## #007 — The Missile Pigeons Were Supposed to Steer (Project Pigeon) (2026-11-24)
+
+- **Historia:** en 1940, en la Universidad de Minnesota, el psicólogo B. F. Skinner propuso usar palomas como sistema de
+  guiado. En 1943 la OSRD contrató a General Mills; en un molino de Minneapolis se entrenó a palomas para picotear la
+  imagen de un objetivo. La nariz diseñada para el Pelican (bomba planeadora gobernada por las alas) tenía sitio para
+  tres palomas, cada una con su lente y su placa; los picotazos generaban la corrección (primero contactos eléctricos,
+  luego válvulas de aire) y el voto de la mayoría protegía contra la pausa de un ave. Funcionó en laboratorio y en
+  simulador; ante un comité de científicos la paloma lo hizo perfecto y hubo risa contenida. Se archivó en 1944; la
+  Marina lo revivió como ORCON (NRL, 1948) y lo canceló en 1953. Ninguna bomba guiada por palomas voló en combate.
+- **Fase 0 nueva:** benchmark de 3 canales (RicksClips, Weird Little Facts, Comandante Porqué; 6 vídeos) →
+  `AUDITORIAS/ANALISIS_COMPARATIVO_REFERENCIAS_2026.md`; conclusiones como HIPÓTESIS X26–X31.
+- **Investigación:** `INVESTIGACION_007_PROJECT_PIGEON.md` (Skinner 1960 leído completo; NIST, Army, Fundación Skinner,
+  Wikipedia; NIST corregido en lo eléctrico/neumático).
+- **Archivos:** `output/the_unlikely_show_007_project_pigeon.mp4` (final v2), `_cover.png/.jpg` («PIGEON / PILOTS?»),
+  `_cover_ALT.png/.jpg` («3 PIGEONS. / 1 MISSILE.»), `_cover_notes.md`, `_publish.md`, `_script.md`, `_subtitles.srt`,
+  `_words.json`, `_mix_report.json`, `_narration_raw_elevenlabs.mp3`, `_narration_edited.wav`, `_stems/`.
+- **Fuente editable:** `shorts-caricatura/` · composición `Pigeon` (`src/videos/pigeon/`): molino con el simulador (nariz
+  cortada con tres palomas que gira tras el barco proyectado), mar de la guerra, escenario-diagrama, sala del comité,
+  laboratorio de la Marina; palomas dibujadas por código (picotean, se distraen, vuelan); 13 tomas; todo cronometrado por
+  palabras. Portadas `PigeonCover` (`covers/007/`). Lanzador `RENDERIZAR_TUS007.bat`.
+- **Voz:** Brad, `eleven_v4`, **toma manual del usuario** (el conector dio «busy»; 0 créditos). Guion del usuario (106 /
+  103 palabras). Toma de 48,3 s → pausas selectivas sin tempo → **45,8 s, 2,26 p/s**. Créditos: saldo 2.740 sin cambios por
+  Claude (la toma manual la hizo el usuario en su cuenta).
+- **Audio:** −14,1 LUFS / −1,8 dBTP; música 16,5 dB (17,1 celular), ambiente 18,2, SFX 14,7 bajo la voz; margen mínimo por
+  palabra 7,0 dB; silencio musical en «and they laughed»; risa contenida en el hueco sin voz.
+- **Renders:** 4 rondas de fotos → v1 completo (1 cuadro a la vez) → 2 re-renders parciales (930–1000, 1262–1386) → **v2:
+  0 saltos no planeados, 0 colisiones de cámara, 1 corte planeado**.
+- **Puntuaciones:** hook 8,5 · precisión 9,5 · narrativa 8,5 · calidad visual 7 · enganche 8 · animación 6,5 · cámara 7,5 ·
+  entorno 7 · voz 6,5 · mezcla 7 · SFX 7 · música 6,5 · subtítulos 8 · técnica 9 → **7,6**. Portadas 8.
+- **Lo mejor:** las tres palomas en la nariz desde el cuadro 0; el diagrama (la imagen se desplaza, el picotazo, el aire,
+  el ala gira); la paloma que se distrae y su lámpara roja; el corte duro a las caras en «and they laughed» con silencio
+  musical; el apagón de ORCON; la bandada saliendo por la ventana al atardecer.
+- **Lo peor:** ritmo 2,26 p/s; avión tosco; personas en tarjetas; audio sin escuchar.
+- **Publicación:** pendiente de la revisión del usuario; sin monetización, «| elevenlabs.io» en el título; YouTube 12:00 y
+  TikTok 15:00 (America/Bogota).
+- **Revisión de audio (2026-11-24, usuario):** el fondo se apagaba en cada pausa (fallo de la mezcla, también en
+  #002–#006) y las pausas sonaban largas. Nueva versión `output/the_unlikely_show_007_project_pigeon_AUDIO_REVISED.mp4`
+  (44,7 s): pausas 0,33 → 0,25 s, interrupciones 18 → 0, −14,1 LUFS. Scripts `tighten_narration_007.py`,
+  `mix_007r.py`, `compare_audio_007r.py`. Pendiente la escucha del usuario.
+
+
+---
+
+## #008 — This Plane Vanished in 1947. The Mountain Gave It Back. (Star Dust) (2026-11-26)
+
+- **Historia:** el 2 de agosto de 1947 el Avro Lancastrian «Star Dust» (G-AGWH) de British South American Airways, vuelo
+  CS-59, cruzaba los Andes de Buenos Aires a Santiago con 5 tripulantes y 6 pasajeros. A las 17:41 GMT, cuatro minutos antes de
+  su hora estimada de llegada, el radiooperador envió en Morse un mensaje que terminaba en STENDEC; Santiago pidió repetir y el
+  avión la envió dos veces más. No se oyó nada más. Más de cincuenta años después unos montañistas encontraron un motor Rolls-Royce
+  en un glaciar del Tupungato (1998 según NOVA; expedición argentina en 2000). La investigación argentina (JIAAC) concluyó que la
+  tripulación inició el descenso antes de la posición prevista, en nubes, por un cálculo incorrecto de la velocidad, con vientos de
+  frente fuertes. El significado de STENDEC sigue sin resolverse.
+- **Investigación:** `INVESTIGACION_008_STAR_DUST.md` (informe británico C.A. 106 leído completo; PBS NOVA; informe JIAAC
+  verificado por el usuario; discrepancias de fechas registradas, ninguna fecha de hallazgo en el vídeo).
+- **Archivos:** `output/the_unlikely_show_008_star_dust.mp4`, `_cover.png/.jpg` («ITS LAST WORD: / STENDEC?»),
+  `_cover_ALT.png/.jpg` («GONE FOR / 50 YEARS»), `_cover_notes.md`, `_publish.md`, `_script.md`, `_subtitles.srt`, `_words.json`,
+  `_mix_report.json`, `_audio_qa.json`, `_narration_raw_elevenlabs.mp3`, `_narration_edited.wav`, `_stems/`.
+- **Fuente editable:** `shorts-caricatura/` · composición `StarDust` (`src/videos/stardust/`): cabina del Lancastrian con puesto
+  de radio, Star Dust exterior, sala de Los Cerrillos, Tupungato con las piezas, escenario-diagrama; **marionetas articuladas
+  nuevas (`puppet.ts`)**; 15 tomas; todo cronometrado por palabras. Portadas `StarDustCover` (`covers/008/`). Lanzador
+  `RENDERIZAR_TUS008.bat`.
+- **Voz:** Brad, `eleven_v4`, **toma manual del usuario** (0 créditos gastados por Claude). Toma de 51,07 s → pausas selectivas sin
+  tempo → **46,23 s, 104 palabras, 2,28 p/s**.
+- **Audio:** −14,2 LUFS / −1,2 dBTP; música 16,1 dB (17,0 celular), ambiente 17,8, SFX 16,1 bajo la voz; margen mínimo por palabra
+  6,4–7,1 dB; **0 interrupciones del fondo** (estándar #007 revisado) y un silencio de radio declarado tras «Then…».
+- **Renders:** 6 rondas de fotos → v1 (7 saltos: nubes dentro de la cabina, montañista que se volteaba) → v2 limpio → 2
+  correcciones de la hoja → re-render parcial 490–900. Final: 0 saltos no planeados, 0 colisiones, 1 corte planeado.
+- **Puntuaciones:** hook 8,5 · precisión 9,5 · narrativa 8,5 · calidad visual 7,5 · enganche 8 · animación 7,5 · cámara 8 ·
+  entorno 7,5 · voz 6,5 · mezcla 7,5 · SFX 7 · música 6,5 · subtítulos 8 · técnica 9 → **7,8**. Portadas 8.
+- **Lo mejor:** el bloc donde se escribe STENDEC al ritmo del Morse; las marionetas articuladas (operador tecleando, operador de
+  Santiago que pide repetir); el corte a la tormenta en el silencio de radio; el diagrama con el avión fantasma; las luces Morse
+  sobre el motor.
+- **Lo peor:** ritmo 2,28 p/s; «STENDEC» hablado a 3,7 s; glaciar lavado en el campo de restos; motor esquemático; audio sin escuchar.
+- **Publicación:** pendiente de la revisión del usuario; sin monetización, «| elevenlabs.io» en el título; YouTube 12:00 y TikTok
+  15:00 (America/Bogota).
+
+
+## #009 — Lake Peigneur (2026-11-30)
+
+- **Historia:** el 20-nov-1980 el lago Peigneur (Jefferson Island, Luisiana), poco profundo, se vació en ~3 h hacia la mina de
+  sal de Diamond Crystal tras atascarse el pozo P-20 de Texaco; un remolino se tragó dos rigs, un remolcador y barcazas; las 51
+  personas bajo tierra (48 mineros + 3 visitantes de LSU) salieron ilesas; el Delcambre Canal corrió al revés y lo rellenó en
+  2 días; 9 de 11 barcazas reaparecieron (ULL). MSHA no pudo determinar la causa exacta.
+- **Archivos:** `output/the_unlikely_show_009_lake_peigneur.mp4` + `_script.md`, `_narration_raw_elevenlabs.mp3`,
+  `_narration_edited.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`, `_stems/`, `_qa.md`,
+  `_cover(.png/.jpg)`, `_cover_ALT(.png/.jpg)`, `_cover_notes.md`, `_cover_check.jpg`, `_publish.md`, `_vidiq_brief.md`.
+- **Fuente editable:** `shorts-caricatura/src/videos/peigneur/` (composición `Peigneur`, portadas `PeigneurCover`, hoja de
+  pruebas `PeigneurCast`); lanzador `RENDERIZAR_TUS009.bat`; sonido `sonido/*_009.py`.
+- **Investigación:** `INVESTIGACION_009_LAKE_PEIGNEUR.md` (MSHA completo vía copia archivada; BEG por OCR; ULL confirmada por el usuario).
+- **Voz:** Brad, `eleven_v4`, conector MCP, **una generación** (678 créditos; quedan ~765), «Payn-yur» solo en el texto enviado.
+  Toma 53,5 s → 48,5 s con pausas selectivas, sin tempo (2,37 p/s).
+- **Nuevo:** marionetas con vistas reales (3/4, perfil completo, frente), correr/agacharse y puerta de pruebas antes de las
+  tomas; agua como superficie polar con remolino (embudo + espiral de espuma); corte transversal como inserto-diagrama; cráter
+  con cascada; flujo de trabajo VidIQ (Claude no redacta metadatos de YouTube) + paquete TikTok.
+- **Puntuaciones:** hook 9 · rigor 9,5 · narrativa 8,5 · visual 8 · engagement 8,5 · personajes 7,5 · cámara 8 · entornos 8 ·
+  voz 6,5 · mezcla 8 · efectos 7,5 · música 7 · subtítulos 8 · técnica 9 → **8,1**.
+- **Lo mejor:** el remolino del cuadro 0; la galería inundada (girarse → ver el agua → huir); la cascada en el cráter.
+- **Lo peor:** voz lenta; posible mala pronunciación de «Peigneur»; personas pequeñas en dos planos abiertos; saturación baja.
+- **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).

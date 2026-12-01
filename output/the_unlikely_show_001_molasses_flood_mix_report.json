@@ -1,0 +1,60 @@
+{
+ "voice_speech_lufs": -14.5,
+ "music_speech_lufs": -29.5,
+ "sfx_speech_lufs": -24.7,
+ "music_below_voice_db": 15.0,
+ "sfx_below_voice_db": 10.2,
+ "master_lufs": -14.1,
+ "true_peak_dbtp": -1.2,
+ "limiter_max_gr_db": -0.32,
+ "sections_voice_bed_margin": [
+  [
+   "hook",
+   -15.3,
+   -24.6,
+   9.3
+  ],
+  [
+   "context",
+   -14.4,
+   -22.9,
+   8.5
+  ],
+  [
+   "drips/paint",
+   -13.7,
+   -23.7,
+   10.0
+  ],
+  [
+   "rivets",
+   -15.1,
+   -24.1,
+   9.1
+  ],
+  [
+   "wave",
+   -11.6,
+   -20.0,
+   8.4
+  ],
+  [
+   "luckily",
+   -15.3,
+   -24.7,
+   9.4
+  ],
+  [
+   "stuck",
+   -16.2,
+   -25.7,
+   9.5
+  ],
+  [
+   "ending",
+   -16.2,
+   -26.5,
+   10.3
+  ]
+ ]
+}

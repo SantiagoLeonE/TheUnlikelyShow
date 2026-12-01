@@ -1,0 +1,686 @@
+{
+ "words": [
+  {
+   "text": "This",
+   "type": "word",
+   "start": 0.04,
+   "end": 0.29
+  },
+  {
+   "text": "war",
+   "type": "word",
+   "start": 0.29,
+   "end": 0.54
+  },
+  {
+   "text": "began",
+   "type": "word",
+   "start": 0.54,
+   "end": 0.957
+  },
+  {
+   "text": "just",
+   "type": "word",
+   "start": 0.957,
+   "end": 1.395
+  },
+  {
+   "text": "after",
+   "type": "word",
+   "start": 1.395,
+   "end": 1.811
+  },
+  {
+   "text": "nine",
+   "type": "word",
+   "start": 1.811,
+   "end": 2.166
+  },
+  {
+   "text": "a.m.",
+   "type": "word",
+   "start": 2.166,
+   "end": 2.52
+  },
+  {
+   "text": "By",
+   "type": "word",
+   "start": 2.88,
+   "end": 3.018
+  },
+  {
+   "text": "nine-forty",
+   "type": "word",
+   "start": 3.018,
+   "end": 3.82
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 4.34,
+   "end": 4.47
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 4.47,
+   "end": 4.619
+  },
+  {
+   "text": "over.",
+   "type": "word",
+   "start": 4.619,
+   "end": 5.12
+  },
+  {
+   "text": "Zanzibar,",
+   "type": "word",
+   "start": 5.64,
+   "end": 6.37
+  },
+  {
+   "text": "1896.",
+   "type": "word",
+   "start": 6.57,
+   "end": 7.8
+  },
+  {
+   "text": "When",
+   "type": "word",
+   "start": 8.2,
+   "end": 8.245
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 8.245,
+   "end": 8.472
+  },
+  {
+   "text": "sultan",
+   "type": "word",
+   "start": 8.472,
+   "end": 8.745
+  },
+  {
+   "text": "suddenly",
+   "type": "word",
+   "start": 8.745,
+   "end": 9.448
+  },
+  {
+   "text": "died,",
+   "type": "word",
+   "start": 9.448,
+   "end": 9.97
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 10.19,
+   "end": 10.294
+  },
+  {
+   "text": "prince",
+   "type": "word",
+   "start": 10.294,
+   "end": 10.544
+  },
+  {
+   "text": "named",
+   "type": "word",
+   "start": 10.544,
+   "end": 10.941
+  },
+  {
+   "text": "Khalid",
+   "type": "word",
+   "start": 10.941,
+   "end": 11.337
+  },
+  {
+   "text": "seized",
+   "type": "word",
+   "start": 11.337,
+   "end": 11.858
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 11.858,
+   "end": 12.129
+  },
+  {
+   "text": "palace",
+   "type": "word",
+   "start": 12.129,
+   "end": 12.463
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 12.463,
+   "end": 12.859
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 12.859,
+   "end": 13.046
+  },
+  {
+   "text": "throne.",
+   "type": "word",
+   "start": 13.046,
+   "end": 13.38
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 13.7,
+   "end": 13.897
+  },
+  {
+   "text": "Zanzibar",
+   "type": "word",
+   "start": 13.897,
+   "end": 14.509
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 14.509,
+   "end": 14.726
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 14.726,
+   "end": 14.923
+  },
+  {
+   "text": "British",
+   "type": "word",
+   "start": 14.923,
+   "end": 15.199
+  },
+  {
+   "text": "protectorate,",
+   "type": "word",
+   "start": 15.199,
+   "end": 15.87
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 16.07,
+   "end": 16.242
+  },
+  {
+   "text": "Britain",
+   "type": "word",
+   "start": 16.242,
+   "end": 16.542
+  },
+  {
+   "text": "wanted",
+   "type": "word",
+   "start": 16.542,
+   "end": 17.014
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 17.014,
+   "end": 17.315
+  },
+  {
+   "text": "different",
+   "type": "word",
+   "start": 17.315,
+   "end": 17.744
+  },
+  {
+   "text": "sultan.",
+   "type": "word",
+   "start": 17.744,
+   "end": 18.13
+  },
+  {
+   "text": "Their",
+   "type": "word",
+   "start": 18.55,
+   "end": 18.69
+  },
+  {
+   "text": "ultimatum:",
+   "type": "word",
+   "start": 18.69,
+   "end": 19.32
+  },
+  {
+   "text": "leave",
+   "type": "word",
+   "start": 19.58,
+   "end": 19.88
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 19.88,
+   "end": 20.073
+  },
+  {
+   "text": "palace",
+   "type": "word",
+   "start": 20.073,
+   "end": 20.48
+  },
+  {
+   "text": "by",
+   "type": "word",
+   "start": 20.48,
+   "end": 20.823
+  },
+  {
+   "text": "nine.",
+   "type": "word",
+   "start": 20.823,
+   "end": 21.23
+  },
+  {
+   "text": "Khalid",
+   "type": "word",
+   "start": 21.53,
+   "end": 21.981
+  },
+  {
+   "text": "refused.",
+   "type": "word",
+   "start": 21.981,
+   "end": 22.68
+  },
+  {
+   "text": "At",
+   "type": "word",
+   "start": 23.18,
+   "end": 23.34
+  },
+  {
+   "text": "nine",
+   "type": "word",
+   "start": 23.34,
+   "end": 23.82
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 24.21,
+   "end": 24.357
+  },
+  {
+   "text": "warships",
+   "type": "word",
+   "start": 24.357,
+   "end": 24.778
+  },
+  {
+   "text": "opened",
+   "type": "word",
+   "start": 24.778,
+   "end": 25.303
+  },
+  {
+   "text": "fire.",
+   "type": "word",
+   "start": 25.303,
+   "end": 25.85
+  },
+  {
+   "text": "Shells",
+   "type": "word",
+   "start": 26.35,
+   "end": 26.934
+  },
+  {
+   "text": "tore",
+   "type": "word",
+   "start": 26.934,
+   "end": 27.246
+  },
+  {
+   "text": "through",
+   "type": "word",
+   "start": 27.246,
+   "end": 27.519
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 27.519,
+   "end": 27.674
+  },
+  {
+   "text": "palace",
+   "type": "word",
+   "start": 27.674,
+   "end": 28.025
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 28.025,
+   "end": 28.278
+  },
+  {
+   "text": "set",
+   "type": "word",
+   "start": 28.278,
+   "end": 28.59
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 28.59,
+   "end": 28.707
+  },
+  {
+   "text": "ablaze.",
+   "type": "word",
+   "start": 28.707,
+   "end": 29.33
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 29.63,
+   "end": 29.731
+  },
+  {
+   "text": "sultan's",
+   "type": "word",
+   "start": 29.731,
+   "end": 30.238
+  },
+  {
+   "text": "royal",
+   "type": "word",
+   "start": 30.238,
+   "end": 30.421
+  },
+  {
+   "text": "yacht",
+   "type": "word",
+   "start": 30.421,
+   "end": 30.847
+  },
+  {
+   "text": "fired",
+   "type": "word",
+   "start": 30.847,
+   "end": 31.212
+  },
+  {
+   "text": "back",
+   "type": "word",
+   "start": 31.212,
+   "end": 31.82
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 32.24,
+   "end": 32.342,
+   "note": "hand-corrected: ASR stretched \"and\" over the measured silence 34.04-34.42 (after \"back\")"
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 32.342,
+   "end": 32.524
+  },
+  {
+   "text": "sunk.",
+   "type": "word",
+   "start": 32.524,
+   "end": 33.0
+  },
+  {
+   "text": "Khalid",
+   "type": "word",
+   "start": 33.45,
+   "end": 33.45
+  },
+  {
+   "text": "fled",
+   "type": "word",
+   "start": 33.45,
+   "end": 33.997
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 33.997,
+   "end": 34.309
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 34.309,
+   "end": 34.491
+  },
+  {
+   "text": "German",
+   "type": "word",
+   "start": 34.491,
+   "end": 34.881
+  },
+  {
+   "text": "consulate.",
+   "type": "word",
+   "start": 34.881,
+   "end": 35.48
+  },
+  {
+   "text": "On",
+   "type": "word",
+   "start": 35.86,
+   "end": 35.97
+  },
+  {
+   "text": "Khalid's",
+   "type": "word",
+   "start": 35.97,
+   "end": 36.565
+  },
+  {
+   "text": "side,",
+   "type": "word",
+   "start": 36.565,
+   "end": 36.83
+  },
+  {
+   "text": "around",
+   "type": "word",
+   "start": 37.02,
+   "end": 37.273
+  },
+  {
+   "text": "five",
+   "type": "word",
+   "start": 37.273,
+   "end": 37.62
+  },
+  {
+   "text": "hundred",
+   "type": "word",
+   "start": 37.62,
+   "end": 37.967
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 37.967,
+   "end": 38.451
+  },
+  {
+   "text": "killed",
+   "type": "word",
+   "start": 38.451,
+   "end": 38.746
+  },
+  {
+   "text": "or",
+   "type": "word",
+   "start": 38.746,
+   "end": 39.061
+  },
+  {
+   "text": "wounded.",
+   "type": "word",
+   "start": 39.061,
+   "end": 39.44
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 39.84,
+   "end": 39.987
+  },
+  {
+   "text": "British?",
+   "type": "word",
+   "start": 39.987,
+   "end": 40.4
+  },
+  {
+   "text": "One",
+   "type": "word",
+   "start": 40.82,
+   "end": 41.036
+  },
+  {
+   "text": "sailor",
+   "type": "word",
+   "start": 41.036,
+   "end": 41.445
+  },
+  {
+   "text": "wounded.",
+   "type": "word",
+   "start": 41.445,
+   "end": 42.07
+  },
+  {
+   "text": "That",
+   "type": "word",
+   "start": 42.57,
+   "end": 42.73
+  },
+  {
+   "text": "same",
+   "type": "word",
+   "start": 42.73,
+   "end": 43.096
+  },
+  {
+   "text": "day,",
+   "type": "word",
+   "start": 43.096,
+   "end": 43.53
+  },
+  {
+   "text": "Britain's",
+   "type": "word",
+   "start": 43.75,
+   "end": 44.121
+  },
+  {
+   "text": "choice",
+   "type": "word",
+   "start": 44.121,
+   "end": 44.446
+  },
+  {
+   "text": "became",
+   "type": "word",
+   "start": 44.446,
+   "end": 45.026
+  },
+  {
+   "text": "sultan.",
+   "type": "word",
+   "start": 45.026,
+   "end": 45.49
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 45.99,
+   "end": 46.112
+  },
+  {
+   "text": "whole",
+   "type": "word",
+   "start": 46.112,
+   "end": 46.436
+  },
+  {
+   "text": "war",
+   "type": "word",
+   "start": 46.436,
+   "end": 46.781
+  },
+  {
+   "text": "lasted",
+   "type": "word",
+   "start": 46.781,
+   "end": 47.208
+  },
+  {
+   "text": "about",
+   "type": "word",
+   "start": 47.208,
+   "end": 47.573
+  },
+  {
+   "text": "thirty-eight",
+   "type": "word",
+   "start": 47.573,
+   "end": 48.141
+  },
+  {
+   "text": "minutes.",
+   "type": "word",
+   "start": 48.141,
+   "end": 48.77
+  }
+ ],
+ "edit": {
+  "cuts": 18,
+  "tempo": 1.0,
+  "default_pause": 0.2,
+  "threshold_db": -45.0,
+  "keep_after": {
+   "am#0": 0.36,
+   "nineforty#0": 0.55,
+   "over#0": 0.52,
+   "1896#0": 0.4,
+   "throne#0": 0.32,
+   "sultan#1": 0.42,
+   "ultimatum#0": 0.26,
+   "nine#1": 0.3,
+   "refused#0": 0.5,
+   "nine#2": 0.5,
+   "fire#0": 0.6,
+   "ablaze#0": 0.3,
+   "back#0": 0.45,
+   "sunk#0": 0.45,
+   "consulate#0": 0.38,
+   "wounded#0": 0.4,
+   "british#1": 0.42,
+   "wounded#1": 0.5,
+   "sultan#2": 0.5
+  }
+ }
+}

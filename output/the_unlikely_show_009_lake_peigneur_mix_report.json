@@ -1,0 +1,93 @@
+{
+ "master_lufs": -14.3,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -17.5,
+ "limiter_max_gr_db": -0.8,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.0,
+  "ambience": 17.6,
+  "sfx": 15.8
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.1,
+  "ambience": 20.4,
+  "sfx": 15.3
+ },
+ "word_margin_db": {
+  "median": 12.3,
+  "p10": 9.4,
+  "min": 7.2,
+  "worst": [
+   [
+    "began",
+    7.2
+   ],
+   [
+    "few",
+    7.4
+   ],
+   [
+    "mine.",
+    7.5
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 15,
+  "150-250": 21,
+  "250-4k": 57,
+  ">4k": 7
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   11.0
+  ],
+  [
+   "lake",
+   13.4
+  ],
+  [
+   "section",
+   12.9
+  ],
+  [
+   "rig",
+   10.0
+  ],
+  [
+   "mine",
+   13.6
+  ],
+  [
+   "whirl",
+   10.7
+  ],
+  [
+   "drained",
+   12.6
+  ],
+  [
+   "escape",
+   14.1
+  ],
+  [
+   "canal",
+   11.9
+  ],
+  [
+   "barges",
+   11.3
+  ],
+  [
+   "cause/map",
+   15.3
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

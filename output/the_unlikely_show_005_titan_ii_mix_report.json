@@ -1,0 +1,80 @@
+{
+ "master_lufs": -14.2,
+ "true_peak_dbtp": -1.8,
+ "rms_dbfs": -17.8,
+ "limiter_max_gr_db": -0.61,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.5,
+  "ambience": 17.9,
+  "sfx": 14.7
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.1,
+  "ambience": 19.6,
+  "sfx": 13.9
+ },
+ "word_margin_db": {
+  "median": 12.0,
+  "p10": 8.9,
+  "min": 7.1,
+  "worst": [
+   [
+    "bounced",
+    7.1
+   ],
+   [
+    "a",
+    7.1
+   ],
+   [
+    "and",
+    7.4
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 18,
+  "150-250": 21,
+  "250-4k": 53,
+  ">4k": 8
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   12.5
+  ],
+  [
+   "context",
+   11.7
+  ],
+  [
+   "drop/fall",
+   11.4
+  ],
+  [
+   "leak/evac",
+   12.1
+  ],
+  [
+   "hours/calm",
+   14.0
+  ],
+  [
+   "explosion",
+   13.4
+  ],
+  [
+   "killed",
+   11.0
+  ],
+  [
+   "warhead/ditch",
+   16.2
+  ],
+  [
+   "safe/final",
+   12.0
+  ]
+ ]
+}

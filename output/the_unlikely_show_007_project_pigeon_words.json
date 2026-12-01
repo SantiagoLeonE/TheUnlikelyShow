@@ -1,0 +1,670 @@
+{
+ "words": [
+  {
+   "text": "Three",
+   "type": "word",
+   "start": 0.06,
+   "end": 0.448
+  },
+  {
+   "text": "pigeons",
+   "type": "word",
+   "start": 0.448,
+   "end": 0.98
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 1.38,
+   "end": 1.653
+  },
+  {
+   "text": "missile.",
+   "type": "word",
+   "start": 1.653,
+   "end": 2.15
+  },
+  {
+   "text": "Their",
+   "type": "word",
+   "start": 2.53,
+   "end": 2.654
+  },
+  {
+   "text": "job?",
+   "type": "word",
+   "start": 2.654,
+   "end": 3.1
+  },
+  {
+   "text": "Steer",
+   "type": "word",
+   "start": 3.46,
+   "end": 3.686
+  },
+  {
+   "text": "it.",
+   "type": "word",
+   "start": 3.686,
+   "end": 4.07
+  },
+  {
+   "text": "World",
+   "type": "word",
+   "start": 4.49,
+   "end": 4.678
+  },
+  {
+   "text": "War",
+   "type": "word",
+   "start": 4.678,
+   "end": 4.929
+  },
+  {
+   "text": "Two.",
+   "type": "word",
+   "start": 4.929,
+   "end": 5.43
+  },
+  {
+   "text": "Hitting",
+   "type": "word",
+   "start": 5.73,
+   "end": 5.891
+  },
+  {
+   "text": "ships",
+   "type": "word",
+   "start": 5.891,
+   "end": 6.214
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 6.214,
+   "end": 6.514
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 6.514,
+   "end": 6.699
+  },
+  {
+   "text": "air",
+   "type": "word",
+   "start": 6.699,
+   "end": 6.999
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 6.999,
+   "end": 7.322
+  },
+  {
+   "text": "dangerous.",
+   "type": "word",
+   "start": 7.322,
+   "end": 8.06
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 8.4,
+   "end": 8.669
+  },
+  {
+   "text": "psychologist",
+   "type": "word",
+   "start": 8.814,
+   "end": 9.331
+  },
+  {
+   "text": "B.",
+   "type": "word",
+   "start": 9.331,
+   "end": 9.765
+  },
+  {
+   "text": "F.",
+   "type": "word",
+   "start": 9.81,
+   "end": 10.04
+  },
+  {
+   "text": "Skinner",
+   "type": "word",
+   "start": 10.1,
+   "end": 10.42
+  },
+  {
+   "text": "trained",
+   "type": "word",
+   "start": 10.48,
+   "end": 10.84
+  },
+  {
+   "text": "pigeons",
+   "type": "word",
+   "start": 10.861,
+   "end": 11.523
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 11.523,
+   "end": 11.833
+  },
+  {
+   "text": "peck",
+   "type": "word",
+   "start": 11.833,
+   "end": 12.081
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 12.081,
+   "end": 12.288
+  },
+  {
+   "text": "pictures",
+   "type": "word",
+   "start": 12.288,
+   "end": 12.64
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 12.64,
+   "end": 12.929
+  },
+  {
+   "text": "ships.",
+   "type": "word",
+   "start": 12.929,
+   "end": 13.26
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 13.6,
+   "end": 13.722
+  },
+  {
+   "text": "Pelican",
+   "type": "word",
+   "start": 13.722,
+   "end": 14.15
+  },
+  {
+   "text": "glide",
+   "type": "word",
+   "start": 14.15,
+   "end": 14.497
+  },
+  {
+   "text": "bomb",
+   "type": "word",
+   "start": 14.497,
+   "end": 14.803
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 14.803,
+   "end": 15.088
+  },
+  {
+   "text": "designed",
+   "type": "word",
+   "start": 15.088,
+   "end": 15.537
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 15.537,
+   "end": 15.781
+  },
+  {
+   "text": "room",
+   "type": "word",
+   "start": 15.781,
+   "end": 16.067
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 16.067,
+   "end": 16.332
+  },
+  {
+   "text": "three.",
+   "type": "word",
+   "start": 16.332,
+   "end": 16.76
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 17.1,
+   "end": 17.32
+  },
+  {
+   "text": "lens",
+   "type": "word",
+   "start": 17.32,
+   "end": 17.64
+  },
+  {
+   "text": "showed",
+   "type": "word",
+   "start": 17.64,
+   "end": 18.06
+  },
+  {
+   "text": "each",
+   "type": "word",
+   "start": 18.06,
+   "end": 18.38
+  },
+  {
+   "text": "bird",
+   "type": "word",
+   "start": 18.38,
+   "end": 18.68
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 18.68,
+   "end": 18.88
+  },
+  {
+   "text": "target.",
+   "type": "word",
+   "start": 18.88,
+   "end": 19.24
+  },
+  {
+   "text": "When",
+   "type": "word",
+   "start": 19.52,
+   "end": 19.722
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 19.722,
+   "end": 19.844
+  },
+  {
+   "text": "image",
+   "type": "word",
+   "start": 19.844,
+   "end": 20.148
+  },
+  {
+   "text": "slipped",
+   "type": "word",
+   "start": 20.148,
+   "end": 20.451
+  },
+  {
+   "text": "off-center,",
+   "type": "word",
+   "start": 20.451,
+   "end": 21.16
+  },
+  {
+   "text": "pecks",
+   "type": "word",
+   "start": 21.38,
+   "end": 21.614
+  },
+  {
+   "text": "triggered",
+   "type": "word",
+   "start": 21.614,
+   "end": 22.06
+  },
+  {
+   "text": "air-powered",
+   "type": "word",
+   "start": 22.06,
+   "end": 22.834
+  },
+  {
+   "text": "steering.",
+   "type": "word",
+   "start": 22.834,
+   "end": 23.42
+  },
+  {
+   "text": "Why",
+   "type": "word",
+   "start": 23.76,
+   "end": 24.085
+  },
+  {
+   "text": "three?",
+   "type": "word",
+   "start": 24.085,
+   "end": 24.41
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 24.81,
+   "end": 24.949
+  },
+  {
+   "text": "majority",
+   "type": "word",
+   "start": 24.949,
+   "end": 25.307
+  },
+  {
+   "text": "vote",
+   "type": "word",
+   "start": 25.307,
+   "end": 25.764
+  },
+  {
+   "text": "guarded",
+   "type": "word",
+   "start": 25.764,
+   "end": 26.141
+  },
+  {
+   "text": "against",
+   "type": "word",
+   "start": 26.141,
+   "end": 26.518
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 26.518,
+   "end": 26.876
+  },
+  {
+   "text": "bird",
+   "type": "word",
+   "start": 26.876,
+   "end": 27.154
+  },
+  {
+   "text": "pausing.",
+   "type": "word",
+   "start": 27.154,
+   "end": 27.77
+  },
+  {
+   "text": "Skinner",
+   "type": "word",
+   "start": 28.19,
+   "end": 28.262
+  },
+  {
+   "text": "showed",
+   "type": "word",
+   "start": 28.262,
+   "end": 28.695
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 28.695,
+   "end": 28.912
+  },
+  {
+   "text": "live",
+   "type": "word",
+   "start": 28.912,
+   "end": 29.297
+  },
+  {
+   "text": "pigeon",
+   "type": "word",
+   "start": 29.297,
+   "end": 29.706
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 29.706,
+   "end": 30.043
+  },
+  {
+   "text": "top",
+   "type": "word",
+   "start": 30.043,
+   "end": 30.356
+  },
+  {
+   "text": "scientists.",
+   "type": "word",
+   "start": 30.356,
+   "end": 31.03
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 31.41,
+   "end": 31.506
+  },
+  {
+   "text": "performed",
+   "type": "word",
+   "start": 31.506,
+   "end": 32.036
+  },
+  {
+   "text": "perfectly",
+   "type": "word",
+   "start": 32.036,
+   "end": 32.83
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 33.4,
+   "end": 33.514
+  },
+  {
+   "text": "they",
+   "type": "word",
+   "start": 33.514,
+   "end": 33.712
+  },
+  {
+   "text": "laughed.",
+   "type": "word",
+   "start": 33.712,
+   "end": 34.28
+  },
+  {
+   "text": "Project",
+   "type": "word",
+   "start": 34.84,
+   "end": 35.16
+  },
+  {
+   "text": "Pigeon",
+   "type": "word",
+   "start": 35.18,
+   "end": 35.46
+  },
+  {
+   "text": "ended",
+   "type": "word",
+   "start": 35.477,
+   "end": 35.919
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 35.919,
+   "end": 36.445
+  },
+  {
+   "text": "1944.",
+   "type": "word",
+   "start": 36.445,
+   "end": 37.58
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 37.98,
+   "end": 38.064
+  },
+  {
+   "text": "Navy",
+   "type": "word",
+   "start": 38.064,
+   "end": 38.295
+  },
+  {
+   "text": "revived",
+   "type": "word",
+   "start": 38.295,
+   "end": 38.84
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 38.84,
+   "end": 39.05
+  },
+  {
+   "text": "idea",
+   "type": "word",
+   "start": 39.05,
+   "end": 39.428
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 39.428,
+   "end": 39.722
+  },
+  {
+   "text": "ORCON,",
+   "type": "word",
+   "start": 39.722,
+   "end": 40.33
+  },
+  {
+   "text": "canceled",
+   "type": "word",
+   "start": 40.53,
+   "end": 41.249
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 41.249,
+   "end": 41.513
+  },
+  {
+   "text": "1953.",
+   "type": "word",
+   "start": 41.513,
+   "end": 42.27
+  },
+  {
+   "text": "No",
+   "type": "word",
+   "start": 42.72,
+   "end": 43.005
+  },
+  {
+   "text": "pigeon-guided",
+   "type": "word",
+   "start": 43.005,
+   "end": 43.773
+  },
+  {
+   "text": "bomb",
+   "type": "word",
+   "start": 43.773,
+   "end": 44.19
+  },
+  {
+   "text": "ever",
+   "type": "word",
+   "start": 44.34,
+   "end": 44.761
+  },
+  {
+   "text": "flew",
+   "type": "word",
+   "start": 44.761,
+   "end": 45.091
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 45.091,
+   "end": 45.292
+  },
+  {
+   "text": "combat.",
+   "type": "word",
+   "start": 45.292,
+   "end": 45.64
+  }
+ ],
+ "edit": {
+  "cuts": 17,
+  "tempo": 1.0,
+  "default_pause": 0.2,
+  "threshold_db": -45.0,
+  "keep_after": {
+   "pigeons#0": 0.5,
+   "missile#0": 0.38,
+   "job#0": 0.36,
+   "it#0": 0.42,
+   "two#0": 0.3,
+   "dangerous#0": 0.34,
+   "ships#1": 0.34,
+   "three#1": 0.34,
+   "target#0": 0.28,
+   "offcenter#0": 0.22,
+   "steering#0": 0.34,
+   "three#2": 0.4,
+   "pausing#0": 0.42,
+   "scientists#0": 0.38,
+   "perfectly#0": 0.62,
+   "laughed#0": 0.55,
+   "1944#0": 0.4,
+   "1953#0": 0.45
+  }
+ },
+ "manual_fixes": {
+  "F.#0": [
+   9.81,
+   10.04
+  ],
+  "Skinner#0": [
+   10.1,
+   10.42
+  ],
+  "trained#0": [
+   10.48,
+   10.84
+  ],
+  "Project#0": [
+   34.84,
+   35.16
+  ],
+  "Pigeon#0": [
+   35.18,
+   35.46
+  ]
+ }
+}

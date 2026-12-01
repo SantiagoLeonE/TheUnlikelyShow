@@ -1,0 +1,72 @@
+{
+ "master_lufs": -14.2,
+ "true_peak_dbtp": -1.8,
+ "rms_dbfs": -17.9,
+ "limiter_max_gr_db": -0.53,
+ "voice_speech_lufs": -14.2,
+ "below_voice_db_fullband": {
+  "music": 16.4,
+  "ambience": 18.1,
+  "sfx": 14.2
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.3,
+  "ambience": 20.1,
+  "sfx": 14.3
+ },
+ "word_margin_db": {
+  "median": 13.0,
+  "p10": 9.5,
+  "min": 7.5,
+  "worst": [
+   [
+    "it",
+    7.5
+   ],
+   [
+    "ablaze.",
+    7.6
+   ],
+   [
+    "began",
+    7.8
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 15,
+  "150-250": 18,
+  "250-4k": 58,
+  ">4k": 9
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   10.2
+  ],
+  [
+   "context",
+   13.3
+  ],
+  [
+   "ultimatum",
+   14.6
+  ],
+  [
+   "nine/guns",
+   10.7
+  ],
+  [
+   "bombardment",
+   11.3
+  ],
+  [
+   "toll",
+   14.8
+  ],
+  [
+   "hamoud/final",
+   14.4
+  ]
+ ]
+}

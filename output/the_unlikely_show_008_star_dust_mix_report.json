@@ -1,0 +1,89 @@
+{
+ "master_lufs": -14.2,
+ "true_peak_dbtp": -1.8,
+ "rms_dbfs": -17.6,
+ "limiter_max_gr_db": -0.56,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.1,
+  "ambience": 17.8,
+  "sfx": 16.1
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.0,
+  "ambience": 21.5,
+  "sfx": 15.1
+ },
+ "word_margin_db": {
+  "median": 13.1,
+  "p10": 9.0,
+  "min": 7.1,
+  "worst": [
+   [
+    "of",
+    7.1
+   ],
+   [
+    "word:",
+    7.6
+   ],
+   [
+    "word.",
+    7.7
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 18,
+  "150-250": 22,
+  "250-4k": 50,
+  ">4k": 9
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   9.2
+  ],
+  [
+   "context",
+   13.4
+  ],
+  [
+   "radio",
+   14.0
+  ],
+  [
+   "santiago",
+   11.1
+  ],
+  [
+   "years",
+   15.4
+  ],
+  [
+   "climbers",
+   14.6
+  ],
+  [
+   "diagram",
+   16.3
+  ],
+  [
+   "descent/cloud",
+   13.0
+  ],
+  [
+   "survived/field",
+   15.6
+  ],
+  [
+   "final",
+   10.8
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

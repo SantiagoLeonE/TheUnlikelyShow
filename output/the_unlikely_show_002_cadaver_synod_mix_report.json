@@ -1,0 +1,76 @@
+{
+ "master_lufs": -14.2,
+ "true_peak_dbtp": -1.2,
+ "rms_dbfs": -18.1,
+ "limiter_max_gr_db": -3.49,
+ "voice_speech_lufs": -14.3,
+ "below_voice_db_fullband": {
+  "music": 16.0,
+  "ambience": 17.0,
+  "sfx": 12.0
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 18.0,
+  "ambience": 19.6,
+  "sfx": 12.4
+ },
+ "word_margin_db": {
+  "median": 10.8,
+  "p10": 7.2,
+  "min": 6.1,
+  "worst": [
+   [
+    "the",
+    6.1
+   ],
+   [
+    "Stephen.",
+    6.2
+   ],
+   [
+    "at",
+    6.3
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 13,
+  "150-250": 17,
+  "250-4k": 62,
+  ">4k": 8
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   10.6
+  ],
+  [
+   "crypt",
+   14.4
+  ],
+  [
+   "exhume/court",
+   10.9
+  ],
+  [
+   "charge/verdict",
+   12.4
+  ],
+  [
+   "punish/river",
+   9.2
+  ],
+  [
+   "revolt/cell",
+   9.1
+  ],
+  [
+   "rebury",
+   9.7
+  ],
+  [
+   "decree/rule",
+   12.5
+  ]
+ ]
+}

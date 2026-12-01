@@ -1,0 +1,84 @@
+{
+ "master_lufs": -14.2,
+ "true_peak_dbtp": -1.2,
+ "rms_dbfs": -17.9,
+ "limiter_max_gr_db": -5.28,
+ "voice_speech_lufs": -14.3,
+ "below_voice_db_fullband": {
+  "music": 16.5,
+  "ambience": 17.2,
+  "sfx": 11.7
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 18.1,
+  "ambience": 19.6,
+  "sfx": 11.5
+ },
+ "word_margin_db": {
+  "median": 11.1,
+  "p10": 7.3,
+  "min": 6.0,
+  "worst": [
+   [
+    "A",
+    6.0
+   ],
+   [
+    "for",
+    6.1
+   ],
+   [
+    "by",
+    6.5
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 15,
+  "150-250": 19,
+  "250-4k": 58,
+  ">4k": 8
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   9.0
+  ],
+  [
+   "context",
+   14.3
+  ],
+  [
+   "units",
+   11.9
+  ],
+  [
+   "takeoff/engines",
+   9.1
+  ],
+  [
+   "glide",
+   12.9
+  ],
+  [
+   "captain/gimli",
+   13.3
+  ],
+  [
+   "race",
+   10.1
+  ],
+  [
+   "slip/touchdown",
+   11.4
+  ],
+  [
+   "survive",
+   7.6
+  ],
+  [
+   "closing",
+   11.6
+  ]
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "before_s": 45.794,
+ "after_s": 44.244,
+ "removed_s": 1.55,
+ "cuts": 18,
+ "gaps": [
+  {
+   "after": "pigeons",
+   "sentence_end": false,
+   "silence_before_s": 0.4,
+   "silence_after_s": 0.4
+  },
+  {
+   "after": "missile.",
+   "sentence_end": true,
+   "silence_before_s": 0.38,
+   "silence_after_s": 0.28
+  },
+  {
+   "after": "job?",
+   "sentence_end": true,
+   "silence_before_s": 0.36,
+   "silence_after_s": 0.22
+  },
+  {
+   "after": "it.",
+   "sentence_end": true,
+   "silence_before_s": 0.42,
+   "silence_after_s": 0.3
+  },
+  {
+   "after": "Two.",
+   "sentence_end": true,
+   "silence_before_s": 0.3,
+   "silence_after_s": 0.22
+  },
+  {
+   "after": "dangerous.",
+   "sentence_end": true,
+   "silence_before_s": 0.34,
+   "silence_after_s": 0.26
+  },
+  {
+   "after": "ships.",
+   "sentence_end": true,
+   "silence_before_s": 0.34,
+   "silence_after_s": 0.26
+  },
+  {
+   "after": "three.",
+   "sentence_end": true,
+   "silence_before_s": 0.34,
+   "silence_after_s": 0.26
+  },
+  {
+   "after": "target.",
+   "sentence_end": true,
+   "silence_before_s": 0.28,
+   "silence_after_s": 0.22
+  },
+  {
+   "after": "off-center,",
+   "sentence_end": false,
+   "silence_before_s": 0.22,
+   "silence_after_s": 0.16
+  },
+  {
+   "after": "steering.",
+   "sentence_end": true,
+   "silence_before_s": 0.34,
+   "silence_after_s": 0.28
+  },
+  {
+   "after": "three?",
+   "sentence_end": true,
+   "silence_before_s": 0.4,
+   "silence_after_s": 0.26
+  },
+  {
+   "after": "pausing.",
+   "sentence_end": true,
+   "silence_before_s": 0.42,
+   "silence_after_s": 0.3
+  },
+  {
+   "after": "scientists.",
+   "sentence_end": true,
+   "silence_before_s": 0.38,
+   "silence_after_s": 0.25
+  },
+  {
+   "after": "perfectly",
+   "sentence_end": false,
+   "silence_before_s": 0.57,
+   "silence_after_s": 0.52
+  },
+  {
+   "after": "laughed.",
+   "sentence_end": true,
+   "silence_before_s": 0.56,
+   "silence_after_s": 0.52
+  },
+  {
+   "after": "1944.",
+   "sentence_end": true,
+   "silence_before_s": 0.4,
+   "silence_after_s": 0.26
+  },
+  {
+   "after": "ORCON,",
+   "sentence_end": false,
+   "silence_before_s": 0.2,
+   "silence_after_s": 0.16
+  },
+  {
+   "after": "1953.",
+   "sentence_end": true,
+   "silence_before_s": 0.45,
+   "silence_after_s": 0.42
+  },
+  {
+   "after": "bomb",
+   "sentence_end": false,
+   "silence_before_s": 0.15,
+   "silence_after_s": 0.15
+  }
+ ]
+}

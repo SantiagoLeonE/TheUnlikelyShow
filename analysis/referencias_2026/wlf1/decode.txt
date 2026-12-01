@@ -1,0 +1,2 @@
+errores: ninguno
+cuadros: 2257

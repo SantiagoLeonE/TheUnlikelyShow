@@ -1,0 +1,322 @@
+{
+ "general": {
+  "cuadros": 2258,
+  "segundos": 75.27,
+  "cortes": 52,
+  "pct_cuadros_camara_moviendose": 85.6,
+  "pct_cuadros_con_zoom": 80.3,
+  "brillo_medio": 0.479,
+  "contraste_medio": 0.213,
+  "saturacion_media": 0.463,
+  "movimientos": 28,
+  "duracion_mediana_movimiento_cuadros": 23
+ },
+ "cortes_en_cuadro": [
+  515,
+  516,
+  517,
+  518,
+  666,
+  667,
+  938,
+  1005,
+  1010,
+  1222,
+  1227,
+  1534,
+  1694,
+  1793,
+  2030,
+  2031,
+  2032,
+  2033,
+  2035,
+  2038,
+  2049,
+  2066,
+  2067,
+  2068,
+  2073,
+  2074,
+  2075,
+  2082,
+  2083,
+  2084,
+  2088,
+  2096,
+  2097,
+  2098,
+  2099,
+  2100,
+  2102,
+  2103,
+  2105,
+  2106,
+  2110,
+  2113,
+  2117,
+  2118,
+  2119,
+  2120,
+  2121,
+  2122,
+  2176,
+  2177,
+  2198,
+  2200
+ ],
+ "movimientos": [
+  {
+   "inicio": 8,
+   "fin": 153,
+   "cuadros": 146,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 6.89,
+   "zoom_total_pct": 6.87,
+   "pico_en": "43% del tramo"
+  },
+  {
+   "inicio": 157,
+   "fin": 260,
+   "cuadros": 104,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 280.63,
+   "zoom_total_pct": 16.97,
+   "pico_en": "82% del tramo"
+  },
+  {
+   "inicio": 264,
+   "fin": 268,
+   "cuadros": 5,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 0.68,
+   "zoom_total_pct": 0.73,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 273,
+   "fin": 514,
+   "cuadros": 242,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 329.56,
+   "zoom_total_pct": 18.7,
+   "pico_en": "38% del tramo"
+  },
+  {
+   "inicio": 519,
+   "fin": 530,
+   "cuadros": 12,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 281.48,
+   "zoom_total_pct": -60.45,
+   "pico_en": "9% del tramo"
+  },
+  {
+   "inicio": 546,
+   "fin": 570,
+   "cuadros": 25,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 8.94,
+   "zoom_total_pct": -19.97,
+   "pico_en": "54% del tramo"
+  },
+  {
+   "inicio": 614,
+   "fin": 696,
+   "cuadros": 83,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 295.48,
+   "zoom_total_pct": 66.13,
+   "pico_en": "62% del tramo"
+  },
+  {
+   "inicio": 701,
+   "fin": 1115,
+   "cuadros": 415,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 207.59,
+   "zoom_total_pct": -267.37,
+   "pico_en": "22% del tramo"
+  },
+  {
+   "inicio": 1122,
+   "fin": 1145,
+   "cuadros": 24,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 0.32,
+   "zoom_total_pct": 0.84,
+   "pico_en": "52% del tramo"
+  },
+  {
+   "inicio": 1149,
+   "fin": 1198,
+   "cuadros": 50,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 45.16,
+   "zoom_total_pct": 25.63,
+   "pico_en": "24% del tramo"
+  },
+  {
+   "inicio": 1221,
+   "fin": 1229,
+   "cuadros": 9,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 2.57,
+   "zoom_total_pct": 0.57,
+   "pico_en": "25% del tramo"
+  },
+  {
+   "inicio": 1233,
+   "fin": 1237,
+   "cuadros": 5,
+   "tipo": "paneo/deriva",
+   "px_por_cuadro_max": 0.13,
+   "zoom_total_pct": 0.15,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 1241,
+   "fin": 1259,
+   "cuadros": 19,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 0.19,
+   "zoom_total_pct": 0.94,
+   "pico_en": "56% del tramo"
+  },
+  {
+   "inicio": 1263,
+   "fin": 1271,
+   "cuadros": 9,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 0.13,
+   "zoom_total_pct": 0.3,
+   "pico_en": "50% del tramo"
+  },
+  {
+   "inicio": 1275,
+   "fin": 1279,
+   "cuadros": 5,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 0.16,
+   "zoom_total_pct": 0.19,
+   "pico_en": "0% del tramo"
+  },
+  {
+   "inicio": 1302,
+   "fin": 1639,
+   "cuadros": 338,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 346.22,
+   "zoom_total_pct": 65.49,
+   "pico_en": "2% del tramo"
+  },
+  {
+   "inicio": 1643,
+   "fin": 1821,
+   "cuadros": 179,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 597.7,
+   "zoom_total_pct": 42.19,
+   "pico_en": "29% del tramo"
+  },
+  {
+   "inicio": 1825,
+   "fin": 2029,
+   "cuadros": 205,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 481.81,
+   "zoom_total_pct": -100.48,
+   "pico_en": "42% del tramo"
+  },
+  {
+   "inicio": 2034,
+   "fin": 2065,
+   "cuadros": 32,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 85.79,
+   "zoom_total_pct": -35.07,
+   "pico_en": "87% del tramo"
+  },
+  {
+   "inicio": 2069,
+   "fin": 2072,
+   "cuadros": 4,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 18.23,
+   "zoom_total_pct": 1.97,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 2076,
+   "fin": 2081,
+   "cuadros": 6,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 34.96,
+   "zoom_total_pct": -5.75,
+   "pico_en": "60% del tramo"
+  },
+  {
+   "inicio": 2085,
+   "fin": 2095,
+   "cuadros": 11,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 9.32,
+   "zoom_total_pct": 1.67,
+   "pico_en": "50% del tramo"
+  },
+  {
+   "inicio": 2101,
+   "fin": 2116,
+   "cuadros": 16,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 62.45,
+   "zoom_total_pct": -8.76,
+   "pico_en": "67% del tramo"
+  },
+  {
+   "inicio": 2123,
+   "fin": 2145,
+   "cuadros": 23,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 464.4,
+   "zoom_total_pct": -58.58,
+   "pico_en": "27% del tramo"
+  },
+  {
+   "inicio": 2149,
+   "fin": 2159,
+   "cuadros": 11,
+   "tipo": "paneo/deriva",
+   "px_por_cuadro_max": 1.08,
+   "zoom_total_pct": 0.3,
+   "pico_en": "30% del tramo"
+  },
+  {
+   "inicio": 2168,
+   "fin": 2175,
+   "cuadros": 8,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 191.79,
+   "zoom_total_pct": 32.52,
+   "pico_en": "86% del tramo"
+  },
+  {
+   "inicio": 2179,
+   "fin": 2224,
+   "cuadros": 46,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 437.11,
+   "zoom_total_pct": 32.64,
+   "pico_en": "44% del tramo"
+  },
+  {
+   "inicio": 2228,
+   "fin": 2257,
+   "cuadros": 30,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 1.91,
+   "zoom_total_pct": 1.51,
+   "pico_en": "62% del tramo"
+  }
+ ]
+}

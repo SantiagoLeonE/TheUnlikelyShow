@@ -1,0 +1,400 @@
+{
+ "before_v2": {
+  "narration_file_s": 45.79,
+  "speech_span_s": 45.6,
+  "words": 103,
+  "pace_wps_incl_pauses": 2.26,
+  "silence_total_s": 6.89,
+  "silence_count": 21,
+  "silence_mean_s": 0.328,
+  "silence_max_s": 0.54,
+  "sentence_pause_mean_s": 0.342,
+  "sentence_pause_max_s": 0.56,
+  "gaps_bed_drop_db_mean": 28.6,
+  "gaps_bed_drop_db_max": 47.8,
+  "full_interruptions": 18,
+  "mix_below_-50dBFS_pct_of_speech_span": 9.4,
+  "music_in_gaps_dbfs_median": -72.3,
+  "music_in_speech_dbfs_median": -36.2,
+  "word_margin_db": {
+   "median": 13.5,
+   "min": 6.2,
+   "worst": [
+    [
+     "Steer",
+     6.2
+    ],
+    [
+     "at",
+     6.5
+    ],
+    [
+     "was",
+     7.1
+    ]
+   ]
+  },
+  "gaps": [
+   {
+    "after": "pigeons",
+    "gap_s": 0.4,
+    "bed_drop_db": 42.8,
+    "music_dbfs": -78.1,
+    "amb_dbfs": -94.7,
+    "interruption": true
+   },
+   {
+    "after": "missile.",
+    "gap_s": 0.38,
+    "bed_drop_db": 35.1,
+    "music_dbfs": -79.2,
+    "amb_dbfs": -96.9,
+    "interruption": true
+   },
+   {
+    "after": "job?",
+    "gap_s": 0.36,
+    "bed_drop_db": 20.6,
+    "music_dbfs": -71.2,
+    "amb_dbfs": -83.4,
+    "interruption": true
+   },
+   {
+    "after": "it.",
+    "gap_s": 0.42,
+    "bed_drop_db": 28.8,
+    "music_dbfs": -72.9,
+    "amb_dbfs": -92.1,
+    "interruption": true
+   },
+   {
+    "after": "Two.",
+    "gap_s": 0.3,
+    "bed_drop_db": 47.8,
+    "music_dbfs": -78.8,
+    "amb_dbfs": -86.4,
+    "interruption": true
+   },
+   {
+    "after": "dangerous.",
+    "gap_s": 0.34,
+    "bed_drop_db": 23.6,
+    "music_dbfs": -54.8,
+    "amb_dbfs": -57.9,
+    "interruption": true
+   },
+   {
+    "after": "ships.",
+    "gap_s": 0.34,
+    "bed_drop_db": 17.8,
+    "music_dbfs": -49.6,
+    "amb_dbfs": -60.5,
+    "interruption": true
+   },
+   {
+    "after": "three.",
+    "gap_s": 0.34,
+    "bed_drop_db": 33.9,
+    "music_dbfs": -67.6,
+    "amb_dbfs": -93.5,
+    "interruption": true
+   },
+   {
+    "after": "target.",
+    "gap_s": 0.28,
+    "bed_drop_db": 26.1,
+    "music_dbfs": -60.3,
+    "amb_dbfs": -79.0,
+    "interruption": true
+   },
+   {
+    "after": "off-center,",
+    "gap_s": 0.22,
+    "bed_drop_db": 12.2,
+    "music_dbfs": -44.4,
+    "amb_dbfs": -56.6,
+    "interruption": true
+   },
+   {
+    "after": "steering.",
+    "gap_s": 0.34,
+    "bed_drop_db": 37.4,
+    "music_dbfs": -66.5,
+    "amb_dbfs": -90.7,
+    "interruption": true
+   },
+   {
+    "after": "three?",
+    "gap_s": 0.4,
+    "bed_drop_db": 32.0,
+    "music_dbfs": -74.3,
+    "amb_dbfs": -89.1,
+    "interruption": true
+   },
+   {
+    "after": "pausing.",
+    "gap_s": 0.42,
+    "bed_drop_db": 42.5,
+    "music_dbfs": -78.5,
+    "amb_dbfs": -95.4,
+    "interruption": true
+   },
+   {
+    "after": "scientists.",
+    "gap_s": 0.38,
+    "bed_drop_db": 38.6,
+    "music_dbfs": -74.4,
+    "amb_dbfs": -91.3,
+    "interruption": true
+   },
+   {
+    "after": "perfectly",
+    "gap_s": 0.57,
+    "bed_drop_db": 29.4,
+    "music_dbfs": -95.6,
+    "amb_dbfs": -77.5,
+    "interruption": true
+   },
+   {
+    "after": "laughed.",
+    "gap_s": 0.56,
+    "bed_drop_db": -4.9,
+    "music_dbfs": -189.3,
+    "amb_dbfs": -79.1,
+    "interruption": false
+   },
+   {
+    "after": "1944.",
+    "gap_s": 0.4,
+    "bed_drop_db": 40.2,
+    "music_dbfs": -71.7,
+    "amb_dbfs": -91.2,
+    "interruption": true
+   },
+   {
+    "after": "ORCON,",
+    "gap_s": 0.2,
+    "bed_drop_db": 31.5,
+    "music_dbfs": -67.3,
+    "amb_dbfs": -77.7,
+    "interruption": true
+   },
+   {
+    "after": "1953.",
+    "gap_s": 0.45,
+    "bed_drop_db": 37.3,
+    "music_dbfs": -77.4,
+    "amb_dbfs": -94.1,
+    "interruption": true
+   },
+   {
+    "after": "bomb",
+    "gap_s": 0.15,
+    "bed_drop_db": 0.0,
+    "music_dbfs": -32.9,
+    "amb_dbfs": -33.1,
+    "interruption": false
+   }
+  ],
+  "mp4": {
+   "integrated_lufs": -14.1,
+   "true_peak_dbtp": -1.6,
+   "lra_lu": 3.0
+  }
+ },
+ "after_revised": {
+  "narration_file_s": 44.24,
+  "speech_span_s": 44.05,
+  "words": 103,
+  "pace_wps_incl_pauses": 2.34,
+  "silence_total_s": 5.34,
+  "silence_count": 21,
+  "silence_mean_s": 0.254,
+  "silence_max_s": 0.5,
+  "sentence_pause_mean_s": 0.26,
+  "sentence_pause_max_s": 0.52,
+  "gaps_bed_drop_db_mean": 0.5,
+  "gaps_bed_drop_db_max": 5.0,
+  "full_interruptions": 0,
+  "mix_below_-50dBFS_pct_of_speech_span": 0.0,
+  "music_in_gaps_dbfs_median": -36.9,
+  "music_in_speech_dbfs_median": -35.6,
+  "word_margin_db": {
+   "median": 12.8,
+   "min": 6.3,
+   "worst": [
+    [
+     "at",
+     6.3
+    ],
+    [
+     "Steer",
+     6.4
+    ],
+    [
+     "was",
+     7.1
+    ]
+   ]
+  },
+  "gaps": [
+   {
+    "after": "pigeons",
+    "gap_s": 0.4,
+    "bed_drop_db": -3.9,
+    "music_dbfs": -37.3,
+    "amb_dbfs": -36.4,
+    "interruption": false
+   },
+   {
+    "after": "missile.",
+    "gap_s": 0.28,
+    "bed_drop_db": 2.3,
+    "music_dbfs": -37.0,
+    "amb_dbfs": -37.8,
+    "interruption": false
+   },
+   {
+    "after": "job?",
+    "gap_s": 0.22,
+    "bed_drop_db": 0.1,
+    "music_dbfs": -39.5,
+    "amb_dbfs": -39.5,
+    "interruption": false
+   },
+   {
+    "after": "it.",
+    "gap_s": 0.3,
+    "bed_drop_db": -1.4,
+    "music_dbfs": -32.6,
+    "amb_dbfs": -35.8,
+    "interruption": false
+   },
+   {
+    "after": "Two.",
+    "gap_s": 0.22,
+    "bed_drop_db": 1.6,
+    "music_dbfs": -36.6,
+    "amb_dbfs": -30.2,
+    "interruption": false
+   },
+   {
+    "after": "dangerous.",
+    "gap_s": 0.26,
+    "bed_drop_db": 0.4,
+    "music_dbfs": -35.4,
+    "amb_dbfs": -34.0,
+    "interruption": false
+   },
+   {
+    "after": "ships.",
+    "gap_s": 0.26,
+    "bed_drop_db": -0.6,
+    "music_dbfs": -31.9,
+    "amb_dbfs": -37.3,
+    "interruption": false
+   },
+   {
+    "after": "three.",
+    "gap_s": 0.26,
+    "bed_drop_db": -2.6,
+    "music_dbfs": -29.6,
+    "amb_dbfs": -42.1,
+    "interruption": false
+   },
+   {
+    "after": "target.",
+    "gap_s": 0.22,
+    "bed_drop_db": 1.3,
+    "music_dbfs": -34.5,
+    "amb_dbfs": -41.7,
+    "interruption": false
+   },
+   {
+    "after": "off-center,",
+    "gap_s": 0.16,
+    "bed_drop_db": 2.1,
+    "music_dbfs": -32.7,
+    "amb_dbfs": -43.3,
+    "interruption": false
+   },
+   {
+    "after": "steering.",
+    "gap_s": 0.28,
+    "bed_drop_db": 5.0,
+    "music_dbfs": -33.7,
+    "amb_dbfs": -44.1,
+    "interruption": false
+   },
+   {
+    "after": "three?",
+    "gap_s": 0.26,
+    "bed_drop_db": 2.2,
+    "music_dbfs": -38.9,
+    "amb_dbfs": -35.9,
+    "interruption": false
+   },
+   {
+    "after": "pausing.",
+    "gap_s": 0.3,
+    "bed_drop_db": 3.5,
+    "music_dbfs": -40.2,
+    "amb_dbfs": -42.3,
+    "interruption": false
+   },
+   {
+    "after": "scientists.",
+    "gap_s": 0.25,
+    "bed_drop_db": 0.2,
+    "music_dbfs": -36.9,
+    "amb_dbfs": -38.4,
+    "interruption": false
+   },
+   {
+    "after": "perfectly",
+    "gap_s": 0.52,
+    "bed_drop_db": 0.5,
+    "music_dbfs": -85.7,
+    "amb_dbfs": -38.6,
+    "interruption": false
+   },
+   {
+    "after": "laughed.",
+    "gap_s": 0.52,
+    "bed_drop_db": -3.7,
+    "music_dbfs": -177.4,
+    "amb_dbfs": -41.0,
+    "interruption": false
+   },
+   {
+    "after": "1944.",
+    "gap_s": 0.26,
+    "bed_drop_db": 2.0,
+    "music_dbfs": -32.7,
+    "amb_dbfs": -40.0,
+    "interruption": false
+   },
+   {
+    "after": "ORCON,",
+    "gap_s": 0.16,
+    "bed_drop_db": 2.3,
+    "music_dbfs": -38.4,
+    "amb_dbfs": -39.0,
+    "interruption": false
+   },
+   {
+    "after": "1953.",
+    "gap_s": 0.42,
+    "bed_drop_db": -2.5,
+    "music_dbfs": -41.4,
+    "amb_dbfs": -47.9,
+    "interruption": false
+   }
+  ],
+  "mp4": {
+   "integrated_lufs": -14.1,
+   "true_peak_dbtp": -1.4,
+   "lra_lu": 3.0
+  }
+ }
+}

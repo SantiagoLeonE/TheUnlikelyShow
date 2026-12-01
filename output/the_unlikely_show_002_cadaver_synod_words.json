@@ -1,0 +1,854 @@
+{
+ "words": [
+  {
+   "text": "A",
+   "type": "word",
+   "start": 0.117,
+   "end": 0.233
+  },
+  {
+   "text": "pope",
+   "type": "word",
+   "start": 0.292,
+   "end": 0.564
+  },
+  {
+   "text": "once",
+   "type": "word",
+   "start": 0.623,
+   "end": 0.798
+  },
+  {
+   "text": "put",
+   "type": "word",
+   "start": 0.876,
+   "end": 0.992
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 1.051,
+   "end": 1.226
+  },
+  {
+   "text": "dead",
+   "type": "word",
+   "start": 1.265,
+   "end": 1.459
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 1.518,
+   "end": 1.693
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 1.732,
+   "end": 1.868
+  },
+  {
+   "text": "trial.",
+   "type": "word",
+   "start": 1.926,
+   "end": 2.315
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 2.899,
+   "end": 2.957
+  },
+  {
+   "text": "defendant?",
+   "type": "word",
+   "start": 2.977,
+   "end": 3.463
+  },
+  {
+   "text": "Another",
+   "type": "word",
+   "start": 3.872,
+   "end": 4.241
+  },
+  {
+   "text": "pope.",
+   "type": "word",
+   "start": 4.339,
+   "end": 4.631
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 5.117,
+   "end": 5.234
+  },
+  {
+   "text": "897,",
+   "type": "word",
+   "start": 5.428,
+   "end": 6.206
+  },
+  {
+   "text": "Pope",
+   "type": "word",
+   "start": 6.44,
+   "end": 6.615
+  },
+  {
+   "text": "Formosus",
+   "type": "word",
+   "start": 6.712,
+   "end": 7.354
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 7.413,
+   "end": 7.51
+  },
+  {
+   "text": "been",
+   "type": "word",
+   "start": 7.549,
+   "end": 7.724
+  },
+  {
+   "text": "dead",
+   "type": "word",
+   "start": 7.763,
+   "end": 8.016
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 8.055,
+   "end": 8.133
+  },
+  {
+   "text": "nine",
+   "type": "word",
+   "start": 8.308,
+   "end": 8.58
+  },
+  {
+   "text": "months,",
+   "type": "word",
+   "start": 8.677,
+   "end": 9.028
+  },
+  {
+   "text": "but",
+   "type": "word",
+   "start": 9.3,
+   "end": 9.397
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 9.436,
+   "end": 9.514
+  },
+  {
+   "text": "new",
+   "type": "word",
+   "start": 9.572,
+   "end": 9.747
+  },
+  {
+   "text": "pope,",
+   "type": "word",
+   "start": 9.786,
+   "end": 10.059
+  },
+  {
+   "text": "Stephen,",
+   "type": "word",
+   "start": 10.331,
+   "end": 10.72
+  },
+  {
+   "text": "wasn't",
+   "type": "word",
+   "start": 10.993,
+   "end": 11.284
+  },
+  {
+   "text": "done",
+   "type": "word",
+   "start": 11.323,
+   "end": 11.498
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 11.537,
+   "end": 11.635
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 11.674,
+   "end": 11.829
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 12.102,
+   "end": 12.199
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 12.238,
+   "end": 12.393
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 12.432,
+   "end": 12.51
+  },
+  {
+   "text": "body",
+   "type": "word",
+   "start": 12.549,
+   "end": 12.763
+  },
+  {
+   "text": "dug",
+   "type": "word",
+   "start": 12.919,
+   "end": 13.113
+  },
+  {
+   "text": "up,",
+   "type": "word",
+   "start": 13.211,
+   "end": 13.366
+  },
+  {
+   "text": "dressed",
+   "type": "word",
+   "start": 13.639,
+   "end": 13.93
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 13.969,
+   "end": 14.086
+  },
+  {
+   "text": "papal",
+   "type": "word",
+   "start": 14.145,
+   "end": 14.397
+  },
+  {
+   "text": "robes,",
+   "type": "word",
+   "start": 14.514,
+   "end": 14.844
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 15.039,
+   "end": 15.117
+  },
+  {
+   "text": "seated",
+   "type": "word",
+   "start": 15.292,
+   "end": 15.565
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 15.623,
+   "end": 15.701
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 15.759,
+   "end": 15.837
+  },
+  {
+   "text": "throne",
+   "type": "word",
+   "start": 15.876,
+   "end": 16.304
+  },
+  {
+   "text": "before",
+   "type": "word",
+   "start": 16.343,
+   "end": 16.596
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 16.654,
+   "end": 16.732
+  },
+  {
+   "text": "church",
+   "type": "word",
+   "start": 16.791,
+   "end": 17.024
+  },
+  {
+   "text": "court.",
+   "type": "word",
+   "start": 17.141,
+   "end": 17.433
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 17.783,
+   "end": 17.88
+  },
+  {
+   "text": "even",
+   "type": "word",
+   "start": 17.977,
+   "end": 18.211
+  },
+  {
+   "text": "gave",
+   "type": "word",
+   "start": 18.25,
+   "end": 18.405
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 18.444,
+   "end": 18.522
+  },
+  {
+   "text": "corpse",
+   "type": "word",
+   "start": 18.58,
+   "end": 18.833
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 18.892,
+   "end": 18.97
+  },
+  {
+   "text": "lawyer,",
+   "type": "word",
+   "start": 19.047,
+   "end": 19.437
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 19.709,
+   "end": 19.728
+  },
+  {
+   "text": "deacon,",
+   "type": "word",
+   "start": 19.903,
+   "end": 20.293
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 20.429,
+   "end": 20.526
+  },
+  {
+   "text": "answer",
+   "type": "word",
+   "start": 20.623,
+   "end": 20.915
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 20.954,
+   "end": 21.11
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 21.129,
+   "end": 21.285
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 21.635,
+   "end": 21.732
+  },
+  {
+   "text": "charge?",
+   "type": "word",
+   "start": 21.771,
+   "end": 22.16
+  },
+  {
+   "text": "That",
+   "type": "word",
+   "start": 22.433,
+   "end": 22.53
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 22.588,
+   "end": 22.647
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 22.666,
+   "end": 22.822
+  },
+  {
+   "text": "broken",
+   "type": "word",
+   "start": 22.841,
+   "end": 23.23
+  },
+  {
+   "text": "church",
+   "type": "word",
+   "start": 23.289,
+   "end": 23.542
+  },
+  {
+   "text": "law",
+   "type": "word",
+   "start": 23.658,
+   "end": 23.95
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 23.989,
+   "end": 24.048
+  },
+  {
+   "text": "become",
+   "type": "word",
+   "start": 24.087,
+   "end": 24.398
+  },
+  {
+   "text": "pope.",
+   "type": "word",
+   "start": 24.515,
+   "end": 24.826
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 25.098,
+   "end": 25.196
+  },
+  {
+   "text": "verdict?",
+   "type": "word",
+   "start": 25.234,
+   "end": 25.585
+  },
+  {
+   "text": "Guilty.",
+   "type": "word",
+   "start": 26.168,
+   "end": 26.596
+  },
+  {
+   "text": "They",
+   "type": "word",
+   "start": 26.869,
+   "end": 26.985
+  },
+  {
+   "text": "cut",
+   "type": "word",
+   "start": 27.044,
+   "end": 27.18
+  },
+  {
+   "text": "off",
+   "type": "word",
+   "start": 27.238,
+   "end": 27.394
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 27.433,
+   "end": 27.55
+  },
+  {
+   "text": "three",
+   "type": "word",
+   "start": 27.589,
+   "end": 27.783
+  },
+  {
+   "text": "fingers",
+   "type": "word",
+   "start": 27.919,
+   "end": 28.289
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 28.328,
+   "end": 28.445
+  },
+  {
+   "text": "used",
+   "type": "word",
+   "start": 28.522,
+   "end": 28.678
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 28.717,
+   "end": 28.775
+  },
+  {
+   "text": "give",
+   "type": "word",
+   "start": 28.814,
+   "end": 28.989
+  },
+  {
+   "text": "blessings,",
+   "type": "word",
+   "start": 29.028,
+   "end": 29.534
+  },
+  {
+   "text": "canceled",
+   "type": "word",
+   "start": 29.807,
+   "end": 30.157
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 30.176,
+   "end": 30.332
+  },
+  {
+   "text": "papacy,",
+   "type": "word",
+   "start": 30.371,
+   "end": 30.857
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 31.071,
+   "end": 31.227
+  },
+  {
+   "text": "threw",
+   "type": "word",
+   "start": 31.285,
+   "end": 31.519
+  },
+  {
+   "text": "him",
+   "type": "word",
+   "start": 31.558,
+   "end": 31.674
+  },
+  {
+   "text": "into",
+   "type": "word",
+   "start": 31.713,
+   "end": 31.888
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 31.927,
+   "end": 32.005
+  },
+  {
+   "text": "Tiber.",
+   "type": "word",
+   "start": 32.063,
+   "end": 32.433
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 32.871,
+   "end": 33.085
+  },
+  {
+   "text": "backfired.",
+   "type": "word",
+   "start": 33.143,
+   "end": 33.805
+  },
+  {
+   "text": "Within",
+   "type": "word",
+   "start": 34.077,
+   "end": 34.33
+  },
+  {
+   "text": "months,",
+   "type": "word",
+   "start": 34.505,
+   "end": 34.836
+  },
+  {
+   "text": "Rome",
+   "type": "word",
+   "start": 35.128,
+   "end": 35.381
+  },
+  {
+   "text": "turned",
+   "type": "word",
+   "start": 35.536,
+   "end": 35.828
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 35.887,
+   "end": 35.984
+  },
+  {
+   "text": "Stephen.",
+   "type": "word",
+   "start": 36.101,
+   "end": 36.47
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 36.743,
+   "end": 36.82
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 36.859,
+   "end": 37.015
+  },
+  {
+   "text": "jailed",
+   "type": "word",
+   "start": 37.093,
+   "end": 37.443
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 37.735,
+   "end": 37.813
+  },
+  {
+   "text": "strangled.",
+   "type": "word",
+   "start": 38.007,
+   "end": 38.494
+  },
+  {
+   "text": "Formosus",
+   "type": "word",
+   "start": 38.883,
+   "end": 39.466
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 39.525,
+   "end": 39.7
+  },
+  {
+   "text": "pulled",
+   "type": "word",
+   "start": 39.739,
+   "end": 39.992
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 40.031,
+   "end": 40.147
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 40.186,
+   "end": 40.264
+  },
+  {
+   "text": "river",
+   "type": "word",
+   "start": 40.303,
+   "end": 40.653
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 40.673,
+   "end": 40.77
+  },
+  {
+   "text": "reburied",
+   "type": "word",
+   "start": 40.887,
+   "end": 41.412
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 41.451,
+   "end": 41.568
+  },
+  {
+   "text": "St.",
+   "type": "word",
+   "start": 41.607,
+   "end": 41.762
+  },
+  {
+   "text": "Peter's.",
+   "type": "word",
+   "start": 41.86,
+   "end": 42.288
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 42.56,
+   "end": 42.696
+  },
+  {
+   "text": "898,",
+   "type": "word",
+   "start": 42.891,
+   "end": 43.494
+  },
+  {
+   "text": "Pope",
+   "type": "word",
+   "start": 43.786,
+   "end": 43.98
+  },
+  {
+   "text": "John",
+   "type": "word",
+   "start": 44.058,
+   "end": 44.272
+  },
+  {
+   "text": "IX",
+   "type": "word",
+   "start": 44.311,
+   "end": 44.72
+  },
+  {
+   "text": "banned",
+   "type": "word",
+   "start": 44.895,
+   "end": 45.264
+  },
+  {
+   "text": "trials",
+   "type": "word",
+   "start": 45.323,
+   "end": 45.731
+  },
+  {
+   "text": "against",
+   "type": "word",
+   "start": 45.77,
+   "end": 46.062
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 46.101,
+   "end": 46.198
+  },
+  {
+   "text": "dead.",
+   "type": "word",
+   "start": 46.237,
+   "end": 46.49
+  },
+  {
+   "text": "Apparently,",
+   "type": "word",
+   "start": 46.762,
+   "end": 47.288
+  },
+  {
+   "text": "someone",
+   "type": "word",
+   "start": 47.502,
+   "end": 47.833
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 47.891,
+   "end": 48.008
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 48.047,
+   "end": 48.105
+  },
+  {
+   "text": "make",
+   "type": "word",
+   "start": 48.144,
+   "end": 48.3
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 48.338,
+   "end": 48.494
+  },
+  {
+   "text": "rule",
+   "type": "word",
+   "start": 48.552,
+   "end": 48.747
+  }
+ ],
+ "edit": {
+  "cuts": 21,
+  "tempo": 1.028,
+  "keep_after": {
+   "trial#0": 0.6,
+   "defendant#0": 0.42,
+   "pope#1": 0.5,
+   "verdict#0": 0.6,
+   "tiber#0": 0.45,
+   "dead#1": 0.6,
+   "court#0": 0.36,
+   "him#1": 0.36,
+   "strangled#0": 0.4
+  },
+  "default_pause": 0.28
+ }
+}

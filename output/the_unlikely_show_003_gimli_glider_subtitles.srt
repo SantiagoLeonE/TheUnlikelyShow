@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:01,767
+A passenger jet ran out of fuel
+
+2
+00:00:01,767 --> 00:00:03,567
+at 41,000 feet
+
+3
+00:00:03,567 --> 00:00:06,133
+because pounds were mistaken for kilograms.
+
+4
+00:00:06,133 --> 00:00:08,000
+July 1983.
+
+5
+00:00:08,000 --> 00:00:10,133
+On a brand-new Boeing 767,
+
+6
+00:00:10,133 --> 00:00:11,767
+the fuel gauges weren't working,
+
+7
+00:00:11,767 --> 00:00:14,400
+so the crew had to calculate the fuel by hand.
+
+8
+00:00:14,400 --> 00:00:16,167
+But the jet used kilograms,
+
+9
+00:00:16,167 --> 00:00:18,367
+and they used the number for pounds.
+
+10
+00:00:18,367 --> 00:00:20,000
+It took off with less than half
+
+11
+00:00:20,000 --> 00:00:21,233
+the fuel it needed.
+
+12
+00:00:21,233 --> 00:00:23,367
+Over Ontario, one engine died.
+
+13
+00:00:23,367 --> 00:00:24,300
+Then the other.
+
+14
+00:00:24,300 --> 00:00:25,533
+Sixty-nine people.
+
+15
+00:00:25,533 --> 00:00:27,300
+One giant glider.
+
+16
+00:00:27,300 --> 00:00:29,667
+Luckily, the captain flew gliders for fun.
+
+17
+00:00:29,667 --> 00:00:32,867
+And the co-pilot knew an old air base nearby: Gimli.
+
+18
+00:00:32,867 --> 00:00:34,533
+Unfortunately, its runway
+
+19
+00:00:34,533 --> 00:00:35,867
+was now a racetrack,
+
+20
+00:00:35,867 --> 00:00:37,700
+hosting a car race that day.
+
+21
+00:00:37,700 --> 00:00:40,333
+Too high, the captain flew the jet sideways
+
+22
+00:00:40,333 --> 00:00:41,567
+to drop faster.
+
+23
+00:00:41,567 --> 00:00:43,233
+The nose gear collapsed,
+
+24
+00:00:43,233 --> 00:00:45,833
+and all sixty-nine people survived.
+
+25
+00:00:45,833 --> 00:00:48,467
+The plane flew for 25 more years.
+
+26
+00:00:48,467 --> 00:00:49,433
+Its nickname?
+
+27
+00:00:49,433 --> 00:00:50,700
+The Gimli Glider.

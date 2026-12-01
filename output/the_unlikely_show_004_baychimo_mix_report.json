@@ -1,0 +1,80 @@
+{
+ "master_lufs": -14.1,
+ "true_peak_dbtp": -1.8,
+ "rms_dbfs": -17.9,
+ "limiter_max_gr_db": -0.46,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.6,
+  "ambience": 18.3,
+  "sfx": 14.3
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 16.9,
+  "ambience": 20.4,
+  "sfx": 14.3
+ },
+ "word_margin_db": {
+  "median": 12.5,
+  "p10": 8.7,
+  "min": 7.0,
+  "worst": [
+   [
+    "to",
+    7.0
+   ],
+   [
+    "for",
+    7.1
+   ],
+   [
+    "her",
+    7.6
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 18,
+  "150-250": 18,
+  "250-4k": 54,
+  ">4k": 9
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   11.3
+  ],
+  [
+   "1931",
+   12.1
+  ],
+  [
+   "blizzard/gone",
+   13.2
+  ],
+  [
+   "sunk/hadnt",
+   17.3
+  ],
+  [
+   "hunter/furs",
+   14.0
+  ],
+  [
+   "back/traders",
+   10.1
+  ],
+  [
+   "storm",
+   12.3
+  ],
+  [
+   "1969",
+   12.3
+  ],
+  [
+   "vanish/end",
+   12.4
+  ]
+ ]
+}
