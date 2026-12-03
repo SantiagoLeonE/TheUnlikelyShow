@@ -117,12 +117,13 @@ function mirror() {
   });
 }
 
-function coatStand() {
+function coatStand(withCoat = true) {
   return obj((f) => {
     // turned-wood stand with the captain's greatcoat and the cap — the story object, already in the room
     f.part(smooth([[930, 560, true], [946, 560, true], [948, 1500, true], [928, 1500, true]]), C.woodDk, { hi: box(934, 570, 4, 920) });
     f.part(smooth([[870, 1500], [1010, 1500], [1000, 1524, true], [880, 1524, true]]), C.woodDk);
     f.part(smooth([[900, 600], [980, 596], [984, 610], [896, 614]]), C.wood);
+    if (!withCoat) return;
     // greatcoat hanging (shoulders on the hook, long fall, buttons)
     const coat = [[884, 610], [938, 596], [992, 612], [1016, 700], [1020, 900], [1036, 1260, true], [846, 1268, true], [860, 900], [862, 700]];
     f.part(smooth(coat), PAL.coat, { shade: smooth([[884, 610], [938, 596], [920, 640], [900, 900], [906, 1266], [846, 1268], [860, 900], [862, 700]]),
@@ -177,17 +178,19 @@ function catSleeping() {
   });
 }
 
-export function taller(key = "A") {
-  const v = voigt(key, "civil", "tired");
-  const parts = [windowSet(), shelves(), mirror(), coatStand(), bench(), catSleeping()];
+export function taller(key = "A", o = {}) {
+  // o.actor: {svg, defs} placed standing on the rug (E1 animation); o.coat=false: empty coat stand; o.camera: SVG transform
+  const v = o.actor ? { svg: "", defs: "" } : voigt(key, "civil", "tired");
+  const parts = [windowSet(), shelves(), mirror(), coatStand(o.coat !== false), bench(), catSleeping()];
   const fg = frontLayer();
-  const defs = commonDefs + parts.map((p) => p.defs).join("") + v.defs +
+  const defs = commonDefs + parts.map((p) => p.defs).join("") + v.defs + (o.actor?.defs ?? "") +
     `<clipPath id="winClip"><rect x="92" y="252" width="286" height="556"/></clipPath>
      <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe2a0" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></linearGradient>
      <radialGradient id="lampGlow"><stop offset="0" stop-color="#ffcf7a" stop-opacity="0.75"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
      <radialGradient id="vign" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stop-color="#2a1a2e" stop-opacity="0"/><stop offset="1" stop-color="#2a1a2e" stop-opacity="0.55"/></radialGradient>
      <linearGradient id="warm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb860" stop-opacity="0.16"/><stop offset="1" stop-color="#6a3a6a" stop-opacity="0.12"/></linearGradient>`;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${defs}</defs>
+<g transform="${o.camera ?? ""}">
 <!-- BACK -->${backLayer()}${floorLayer()}
 <!-- sunlight patch on the floor + beam -->
 <path d="M 120 1250 L 470 1240 L 700 1600 L 260 1640 Z" fill="#ffd98a" opacity="0.32" filter="url(#soft)"/>
@@ -199,14 +202,16 @@ ${Array.from({ length: 40 }, (_, i) => { const t = (i * 37) % 100 / 100, u = (i 
 <ellipse cx="940" cy="1520" rx="120" ry="18" fill="#2a1a2e" opacity="0.3" filter="url(#soft4)"/>
 ${parts[3].svg}
 <ellipse cx="400" cy="1450" rx="210" ry="26" fill="#2a1a2e" opacity="0.35" filter="url(#soft4)"/>
-<g transform="translate(108 520) scale(0.97)">${v.svg}</g>
+${o.actor ? "" : `<g transform="translate(108 520) scale(0.97)">${v.svg}</g>`}
 <ellipse cx="390" cy="1570" rx="300" ry="24" fill="#2a1a2e" opacity="0.32" filter="url(#soft4)"/>
 ${parts[4].svg}
 <ellipse cx="270" cy="1658" rx="120" ry="12" fill="#2a1a2e" opacity="0.3" filter="url(#soft4)"/>
 ${parts[5].svg}
 <circle cx="605" cy="1220" r="170" fill="url(#lampGlow)" style="mix-blend-mode:screen"/>
+${o.actor ? o.actor.svg : ""}
 <rect width="${W}" height="${H}" fill="url(#warm)"/>
 <!-- FRONT (blurred) -->${fg}
+</g>
 <rect width="${W}" height="${H}" fill="url(#vign)"/>
 <rect width="${W}" height="${H}" filter="url(#grain)" opacity="0.7"/>
 </svg>`;

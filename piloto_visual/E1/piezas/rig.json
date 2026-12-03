@@ -1,0 +1,886 @@
+{
+  "personaje": "Wilhelm Voigt D",
+  "caja": {
+    "ancho": 600,
+    "alto": 1000,
+    "suelo_y": 960
+  },
+  "spec": {
+    "hh": 322,
+    "neck": 12,
+    "torso": 232,
+    "legs": 250,
+    "sw": 158,
+    "hw": 134,
+    "arm": 24,
+    "leg": 32,
+    "handK": 1.1,
+    "L1": 116,
+    "L2": 108,
+    "depth": 124
+  },
+  "estilo": {
+    "outer": 13,
+    "inner": 4.5,
+    "rim": "#fff0c8",
+    "rimOpacity": 0.6
+  },
+  "parametros": {
+    "p": "postura continua −1 (civil encorvado) … +1 (capitán erguido): mueve hombros, cuello, cabeza, inclinación y rodillas",
+    "view": "front | q3 | profile | back — intercambio de vista (en movimiento rápido, con un cuadro de transición)",
+    "expr": "expresión: lid, low, eyeK, pup, ps, bN, bF, st, sq interpolables; mouth intercambiable",
+    "armN / armF": "objetivo de muñeca (IK de dos huesos, codo elegido por vista) + forma de mano + rotación",
+    "cap": "head | none | {at, rot, k, view} (gorra en las manos)",
+    "bob / lean / sq": "rebote, inclinación global y squash del cuerpo"
+  },
+  "jerarquia": {
+    "raiz": "cadera",
+    "hijos": {
+      "cadera": [
+        "pierna_lejana",
+        "pierna_cercana",
+        "torso"
+      ],
+      "torso": [
+        "cuello",
+        "brazo_lejano",
+        "brazo_cercano",
+        "sable"
+      ],
+      "cuello": [
+        "cabeza"
+      ],
+      "cabeza": [
+        "ojos",
+        "cejas",
+        "nariz",
+        "bigote",
+        "boca",
+        "gorra"
+      ],
+      "brazo_cercano": [
+        "mano_cercana"
+      ],
+      "brazo_lejano": [
+        "mano_lejana"
+      ]
+    }
+  },
+  "notas": "Cabeza, manos, gorra, sable y prendas son piezas rígidas dibujadas. Brazos y piernas son tubos dibujados entre articulaciones (estilo 'bendy limbs'): se doblan sin romper el contorno. El orden de pintura cambia por vista (ver 'orden').",
+  "orden": {
+    "civil_front": [
+      "pierna_lejana",
+      "pierna_cercana",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_lejano",
+      "mano_lejana",
+      "brazo_cercano",
+      "zapato",
+      "mano_cercana"
+    ],
+    "civil_q3": [
+      "pierna_lejana",
+      "brazo_lejano",
+      "mano_lejana",
+      "pierna_cercana",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_cercano",
+      "zapato",
+      "mano_cercana"
+    ],
+    "civil_profile": [
+      "brazo_lejano",
+      "mano_lejana",
+      "pierna_lejana",
+      "pierna_cercana",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_cercano",
+      "zapato",
+      "mano_cercana"
+    ],
+    "civil_back": [
+      "pierna_lejana",
+      "pierna_cercana",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_lejano",
+      "mano_lejana",
+      "brazo_cercano",
+      "zapato",
+      "mano_cercana"
+    ],
+    "uniform_front": [
+      "pierna_lejana",
+      "pierna_cercana",
+      "torso",
+      "sable",
+      "cuello",
+      "cabeza",
+      "brazo_lejano",
+      "mano_lejana",
+      "brazo_cercano",
+      "mano_cercana"
+    ],
+    "uniform_q3": [
+      "pierna_lejana",
+      "sable",
+      "brazo_lejano",
+      "mano_lejana",
+      "pierna_cercana",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_cercano",
+      "mano_cercana"
+    ],
+    "uniform_profile": [
+      "brazo_lejano",
+      "mano_lejana",
+      "sable",
+      "pierna_lejana",
+      "pierna_cercana",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_cercano",
+      "mano_cercana"
+    ],
+    "uniform_back": [
+      "pierna_lejana",
+      "pierna_cercana",
+      "sable",
+      "torso",
+      "cuello",
+      "cabeza",
+      "brazo_lejano",
+      "mano_lejana",
+      "brazo_cercano",
+      "mano_cercana"
+    ]
+  },
+  "poses_referencia": {
+    "civil_front": {
+      "cadera": [
+        294,
+        710
+      ],
+      "centro_hombros": [
+        300,
+        518
+      ],
+      "centro_cabeza": [
+        300,
+        397
+      ],
+      "inclinacion_cabeza": 0,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        376,
+        560
+      ],
+      "codo_cercano": [
+        426,
+        665
+      ],
+      "muneca_cercana": [
+        398,
+        769
+      ],
+      "hombro_lejano": [
+        224,
+        560
+      ],
+      "codo_lejano": [
+        174,
+        665
+      ],
+      "muneca_lejana": [
+        202,
+        769
+      ]
+    },
+    "civil_q3": {
+      "cadera": [
+        294,
+        710
+      ],
+      "centro_hombros": [
+        346,
+        524
+      ],
+      "centro_cabeza": [
+        410,
+        439
+      ],
+      "inclinacion_cabeza": 17,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        384,
+        558
+      ],
+      "codo_cercano": [
+        369,
+        673
+      ],
+      "muneca_cercana": [
+        427,
+        764
+      ],
+      "hombro_lejano": [
+        291,
+        558
+      ],
+      "codo_lejano": [
+        261,
+        670
+      ],
+      "muneca_lejana": [
+        306,
+        768
+      ]
+    },
+    "civil_profile": {
+      "cadera": [
+        294,
+        710
+      ],
+      "centro_hombros": [
+        356,
+        524
+      ],
+      "centro_cabeza": [
+        436,
+        439
+      ],
+      "inclinacion_cabeza": 17,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        358,
+        546
+      ],
+      "codo_cercano": [
+        347,
+        662
+      ],
+      "muneca_cercana": [
+        409,
+        750
+      ],
+      "hombro_lejano": [
+        346,
+        542
+      ],
+      "codo_lejano": [
+        319,
+        655
+      ],
+      "muneca_lejana": [
+        368,
+        751
+      ]
+    },
+    "civil_back": {
+      "cadera": [
+        294,
+        710
+      ],
+      "centro_hombros": [
+        300,
+        518
+      ],
+      "centro_cabeza": [
+        300,
+        397
+      ],
+      "inclinacion_cabeza": 0,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        224,
+        560
+      ],
+      "codo_cercano": [
+        174,
+        665
+      ],
+      "muneca_cercana": [
+        202,
+        769
+      ],
+      "hombro_lejano": [
+        376,
+        560
+      ],
+      "codo_lejano": [
+        426,
+        665
+      ],
+      "muneca_lejana": [
+        398,
+        769
+      ]
+    },
+    "uniform_front": {
+      "cadera": [
+        300,
+        710
+      ],
+      "centro_hombros": [
+        300,
+        454
+      ],
+      "centro_cabeza": [
+        300,
+        275
+      ],
+      "inclinacion_cabeza": 0,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        376,
+        476
+      ],
+      "codo_cercano": [
+        437,
+        575
+      ],
+      "muneca_cercana": [
+        420,
+        682
+      ],
+      "hombro_lejano": [
+        224,
+        476
+      ],
+      "codo_lejano": [
+        163,
+        575
+      ],
+      "muneca_lejana": [
+        180,
+        682
+      ]
+    },
+    "uniform_q3": {
+      "cadera": [
+        300,
+        710
+      ],
+      "centro_hombros": [
+        282,
+        452
+      ],
+      "centro_cabeza": [
+        284,
+        273
+      ],
+      "inclinacion_cabeza": -16,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        332,
+        472
+      ],
+      "codo_cercano": [
+        298,
+        583
+      ],
+      "muneca_cercana": [
+        340,
+        682
+      ],
+      "hombro_lejano": [
+        211,
+        472
+      ],
+      "codo_lejano": [
+        169,
+        580
+      ],
+      "muneca_lejana": [
+        204,
+        682
+      ]
+    },
+    "uniform_profile": {
+      "cadera": [
+        300,
+        710
+      ],
+      "centro_hombros": [
+        282,
+        452
+      ],
+      "centro_cabeza": [
+        290,
+        273
+      ],
+      "inclinacion_cabeza": -16,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        284,
+        474
+      ],
+      "codo_cercano": [
+        250,
+        585
+      ],
+      "muneca_cercana": [
+        291,
+        684
+      ],
+      "hombro_lejano": [
+        272,
+        470
+      ],
+      "codo_lejano": [
+        230,
+        578
+      ],
+      "muneca_lejana": [
+        265,
+        680
+      ]
+    },
+    "uniform_back": {
+      "cadera": [
+        300,
+        710
+      ],
+      "centro_hombros": [
+        300,
+        454
+      ],
+      "centro_cabeza": [
+        300,
+        275
+      ],
+      "inclinacion_cabeza": 0,
+      "cinturon_y": 687,
+      "hombro_cercano": [
+        224,
+        476
+      ],
+      "codo_cercano": [
+        163,
+        575
+      ],
+      "muneca_cercana": [
+        180,
+        682
+      ],
+      "hombro_lejano": [
+        376,
+        476
+      ],
+      "codo_lejano": [
+        437,
+        575
+      ],
+      "muneca_lejana": [
+        420,
+        682
+      ]
+    }
+  },
+  "piezas": {
+    "civil_front": {
+      "pierna_lejana": "civil_front/pierna_lejana.svg",
+      "pierna_cercana": "civil_front/pierna_cercana.svg",
+      "torso": "civil_front/torso.svg",
+      "cuello": "civil_front/cuello.svg",
+      "cabeza": "civil_front/cabeza.svg",
+      "brazo_lejano": "civil_front/brazo_lejano.svg",
+      "mano_lejana": "civil_front/mano_lejana.svg",
+      "brazo_cercano": "civil_front/brazo_cercano.svg",
+      "zapato": "civil_front/zapato.svg",
+      "mano_cercana": "civil_front/mano_cercana.svg"
+    },
+    "civil_q3": {
+      "pierna_lejana": "civil_q3/pierna_lejana.svg",
+      "brazo_lejano": "civil_q3/brazo_lejano.svg",
+      "mano_lejana": "civil_q3/mano_lejana.svg",
+      "pierna_cercana": "civil_q3/pierna_cercana.svg",
+      "torso": "civil_q3/torso.svg",
+      "cuello": "civil_q3/cuello.svg",
+      "cabeza": "civil_q3/cabeza.svg",
+      "brazo_cercano": "civil_q3/brazo_cercano.svg",
+      "zapato": "civil_q3/zapato.svg",
+      "mano_cercana": "civil_q3/mano_cercana.svg"
+    },
+    "civil_profile": {
+      "brazo_lejano": "civil_profile/brazo_lejano.svg",
+      "mano_lejana": "civil_profile/mano_lejana.svg",
+      "pierna_lejana": "civil_profile/pierna_lejana.svg",
+      "pierna_cercana": "civil_profile/pierna_cercana.svg",
+      "torso": "civil_profile/torso.svg",
+      "cuello": "civil_profile/cuello.svg",
+      "cabeza": "civil_profile/cabeza.svg",
+      "brazo_cercano": "civil_profile/brazo_cercano.svg",
+      "zapato": "civil_profile/zapato.svg",
+      "mano_cercana": "civil_profile/mano_cercana.svg"
+    },
+    "civil_back": {
+      "pierna_lejana": "civil_back/pierna_lejana.svg",
+      "pierna_cercana": "civil_back/pierna_cercana.svg",
+      "torso": "civil_back/torso.svg",
+      "cuello": "civil_back/cuello.svg",
+      "cabeza": "civil_back/cabeza.svg",
+      "brazo_lejano": "civil_back/brazo_lejano.svg",
+      "mano_lejana": "civil_back/mano_lejana.svg",
+      "brazo_cercano": "civil_back/brazo_cercano.svg",
+      "zapato": "civil_back/zapato.svg",
+      "mano_cercana": "civil_back/mano_cercana.svg"
+    },
+    "uniform_front": {
+      "pierna_lejana": "uniform_front/pierna_lejana.svg",
+      "pierna_cercana": "uniform_front/pierna_cercana.svg",
+      "torso": "uniform_front/torso.svg",
+      "sable": "uniform_front/sable.svg",
+      "cuello": "uniform_front/cuello.svg",
+      "cabeza": "uniform_front/cabeza.svg",
+      "brazo_lejano": "uniform_front/brazo_lejano.svg",
+      "mano_lejana": "uniform_front/mano_lejana.svg",
+      "brazo_cercano": "uniform_front/brazo_cercano.svg",
+      "mano_cercana": "uniform_front/mano_cercana.svg"
+    },
+    "uniform_q3": {
+      "pierna_lejana": "uniform_q3/pierna_lejana.svg",
+      "sable": "uniform_q3/sable.svg",
+      "brazo_lejano": "uniform_q3/brazo_lejano.svg",
+      "mano_lejana": "uniform_q3/mano_lejana.svg",
+      "pierna_cercana": "uniform_q3/pierna_cercana.svg",
+      "torso": "uniform_q3/torso.svg",
+      "cuello": "uniform_q3/cuello.svg",
+      "cabeza": "uniform_q3/cabeza.svg",
+      "brazo_cercano": "uniform_q3/brazo_cercano.svg",
+      "mano_cercana": "uniform_q3/mano_cercana.svg"
+    },
+    "uniform_profile": {
+      "brazo_lejano": "uniform_profile/brazo_lejano.svg",
+      "mano_lejana": "uniform_profile/mano_lejana.svg",
+      "sable": "uniform_profile/sable.svg",
+      "pierna_lejana": "uniform_profile/pierna_lejana.svg",
+      "pierna_cercana": "uniform_profile/pierna_cercana.svg",
+      "torso": "uniform_profile/torso.svg",
+      "cuello": "uniform_profile/cuello.svg",
+      "cabeza": "uniform_profile/cabeza.svg",
+      "brazo_cercano": "uniform_profile/brazo_cercano.svg",
+      "mano_cercana": "uniform_profile/mano_cercana.svg"
+    },
+    "uniform_back": {
+      "pierna_lejana": "uniform_back/pierna_lejana.svg",
+      "pierna_cercana": "uniform_back/pierna_cercana.svg",
+      "sable": "uniform_back/sable.svg",
+      "torso": "uniform_back/torso.svg",
+      "cuello": "uniform_back/cuello.svg",
+      "cabeza": "uniform_back/cabeza.svg",
+      "brazo_lejano": "uniform_back/brazo_lejano.svg",
+      "mano_lejana": "uniform_back/mano_lejana.svg",
+      "brazo_cercano": "uniform_back/brazo_cercano.svg",
+      "mano_cercana": "uniform_back/mano_cercana.svg"
+    }
+  },
+  "intercambios": {
+    "cabezas": {
+      "front": "intercambios/cabeza_front.svg",
+      "front_gorra": "intercambios/cabeza_front_gorra.svg",
+      "q3": "intercambios/cabeza_q3.svg",
+      "q3_gorra": "intercambios/cabeza_q3_gorra.svg",
+      "profile": "intercambios/cabeza_profile.svg",
+      "profile_gorra": "intercambios/cabeza_profile_gorra.svg",
+      "back": "intercambios/cabeza_back.svg",
+      "back_gorra": "intercambios/cabeza_back_gorra.svg"
+    },
+    "gorras": {
+      "front": "intercambios/gorra_front.svg",
+      "q3": "intercambios/gorra_q3.svg",
+      "profile": "intercambios/gorra_profile.svg",
+      "back": "intercambios/gorra_back.svg"
+    },
+    "manos": {
+      "open": "intercambios/mano_open.svg",
+      "open_guante": "intercambios/mano_open_guante.svg",
+      "relaxed": "intercambios/mano_relaxed.svg",
+      "relaxed_guante": "intercambios/mano_relaxed_guante.svg",
+      "flat": "intercambios/mano_flat.svg",
+      "flat_guante": "intercambios/mano_flat_guante.svg",
+      "fist": "intercambios/mano_fist.svg",
+      "fist_guante": "intercambios/mano_fist_guante.svg",
+      "grip": "intercambios/mano_grip.svg",
+      "grip_guante": "intercambios/mano_grip_guante.svg",
+      "pinch": "intercambios/mano_pinch.svg",
+      "pinch_guante": "intercambios/mano_pinch_guante.svg",
+      "point": "intercambios/mano_point.svg",
+      "point_guante": "intercambios/mano_point_guante.svg",
+      "hip": "intercambios/mano_hip.svg",
+      "hip_guante": "intercambios/mano_hip_guante.svg"
+    },
+    "ojos": {
+      "tired": "intercambios/ojo_tired.svg",
+      "worry": "intercambios/ojo_worry.svg",
+      "surprise": "intercambios/ojo_surprise.svg",
+      "proud": "intercambios/ojo_proud.svg",
+      "stern": "intercambios/ojo_stern.svg",
+      "doubt": "intercambios/ojo_doubt.svg",
+      "scheme": "intercambios/ojo_scheme.svg",
+      "joy": "intercambios/ojo_joy.svg",
+      "neutral": "intercambios/ojo_neutral.svg"
+    }
+  },
+  "expresiones": {
+    "tired": {
+      "lid": 0.5,
+      "low": 0,
+      "eyeK": 1,
+      "pup": [
+        0.3,
+        0.25
+      ],
+      "ps": 1,
+      "bN": [
+        -8,
+        10
+      ],
+      "bF": [
+        -8,
+        10
+      ],
+      "mouth": "flat",
+      "st": [
+        0,
+        0
+      ],
+      "sq": [
+        1,
+        1
+      ]
+    },
+    "worry": {
+      "lid": 0.1,
+      "low": 0,
+      "eyeK": 1.16,
+      "pup": [
+        0.6,
+        -0.2
+      ],
+      "ps": 0.55,
+      "bN": [
+        -40,
+        12
+      ],
+      "bF": [
+        -36,
+        12
+      ],
+      "mouth": "wobble",
+      "st": [
+        -5,
+        5
+      ],
+      "sq": [
+        0.96,
+        1.03
+      ],
+      "sweat": true,
+      "fx": "wobble"
+    },
+    "surprise": {
+      "lid": 0,
+      "low": 0,
+      "eyeK": 1.48,
+      "pup": [
+        0.15,
+        -0.05
+      ],
+      "ps": 0.4,
+      "bN": [
+        -52,
+        -44
+      ],
+      "bF": [
+        -50,
+        -42
+      ],
+      "mouth": "o",
+      "st": [
+        0,
+        -20
+      ],
+      "sq": [
+        0.93,
+        1.1
+      ],
+      "fx": "shock"
+    },
+    "proud": {
+      "lid": 0.24,
+      "low": 0.16,
+      "eyeK": 1.04,
+      "pup": [
+        0.85,
+        0.05
+      ],
+      "ps": 0.95,
+      "bN": [
+        -4,
+        -40
+      ],
+      "bF": [
+        8,
+        6
+      ],
+      "mouth": "smirk",
+      "st": [
+        -15,
+        -10
+      ],
+      "sq": [
+        1.04,
+        0.99
+      ],
+      "sparkle": true
+    },
+    "stern": {
+      "lid": 0.16,
+      "low": 0.1,
+      "eyeK": 1,
+      "pup": [
+        0.75,
+        0.05
+      ],
+      "ps": 0.72,
+      "bN": [
+        28,
+        -20
+      ],
+      "bF": [
+        26,
+        -18
+      ],
+      "mouth": "shout",
+      "st": [
+        8,
+        -14
+      ],
+      "sq": [
+        1.06,
+        0.96
+      ],
+      "vein": true,
+      "fx": "shout"
+    },
+    "doubt": {
+      "lid": 0.3,
+      "low": 0.08,
+      "eyeK": 1.02,
+      "pup": [
+        -0.5,
+        0.1
+      ],
+      "ps": 0.8,
+      "bN": [
+        -30,
+        6
+      ],
+      "bF": [
+        12,
+        10
+      ],
+      "mouth": "wobble",
+      "st": [
+        6,
+        2
+      ],
+      "sq": [
+        1,
+        1
+      ]
+    },
+    "scheme": {
+      "lid": 0.42,
+      "low": 0.2,
+      "eyeK": 1,
+      "pup": [
+        -0.7,
+        0.15
+      ],
+      "ps": 0.85,
+      "bN": [
+        14,
+        -8
+      ],
+      "bF": [
+        16,
+        -6
+      ],
+      "mouth": "smirk",
+      "st": [
+        -12,
+        -6
+      ],
+      "sq": [
+        1.02,
+        0.99
+      ]
+    },
+    "joy": {
+      "lid": 0.32,
+      "low": 0.42,
+      "eyeK": 1.06,
+      "pup": [
+        0.4,
+        0
+      ],
+      "ps": 0.9,
+      "bN": [
+        -24,
+        -18
+      ],
+      "bF": [
+        -22,
+        -16
+      ],
+      "mouth": "grin",
+      "st": [
+        0,
+        -16
+      ],
+      "sq": [
+        1.04,
+        0.98
+      ]
+    },
+    "neutral": {
+      "lid": 0.18,
+      "low": 0,
+      "eyeK": 1.04,
+      "pup": [
+        0.5,
+        0.05
+      ],
+      "ps": 0.85,
+      "bN": [
+        0,
+        0
+      ],
+      "bF": [
+        0,
+        0
+      ],
+      "mouth": "flat",
+      "st": [
+        0,
+        0
+      ],
+      "sq": [
+        1,
+        1
+      ]
+    }
+  }
+}
