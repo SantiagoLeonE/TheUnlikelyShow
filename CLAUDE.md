@@ -10,6 +10,8 @@ This folder produces Shorts for the YouTube channel **The Unlikely Show**.
   1. `CLAUDE.md` (this file)
   2. `.claude/skills/shorts-animados-3d/SKILL.md`
   3. `.claude/skills/shorts-animados-3d/CANAL_THE_UNLIKELY_SHOW.md`
+  3b. `piloto_visual/LENGUAJE_VISUAL_V1_CONGELADO.md` — frozen visual language LV-1 (from #011; never edit
+      `piloto_visual/E0/` or `E1/`; verify with `sha256sum -c CONGELADO_V1.sha256`)
   4. `MEMORIA_EVOLUTIVA_CANAL.md` — consolidated standards (E), recommendations (R), experiments (X)
   5. `HISTORIAL_SHORTS.md` — one entry per Short
   6. the relevant audits in `AUDITORIAS/` (at least sections C, E and H of every audit)
@@ -21,6 +23,8 @@ This folder produces Shorts for the YouTube channel **The Unlikely Show**.
   approval) and update `REGISTRO_DE_IDEAS.md` (idea bank, with status per idea).
 - Key decisions (do not ask again):
   - Content in **English (US)**; style **2D cartoon characters in 3D environments** (Three.js + Remotion).
+    **Since 2026-12-03 (user approved E1): the look is the frozen visual language LV-1** (hand-drawn variable-weight
+    plum line, big-head caricature at 0.39, bendy-limb rig, layered illustrated sets). Visual-development phase closed.
   - **English subtitles mandatory**, never duplicating on-screen figures.
   - **ElevenLabs** narration at **2.8–3.4 words/s** (natural and clear over fast), pace obtained at generation time,
     dramatic pauses kept. Check `account_get_usage` first; never retry a generation call. Channel voice: "Hey Its Brad"

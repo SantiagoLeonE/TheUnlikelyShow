@@ -1,6 +1,6 @@
 # E0 — Propuestas de Wilhelm Voigt y taller (piloto visual, separado de producción)
 
-Estado: **para revisión del usuario.** No toca `shorts-caricatura/`, `Root.tsx`, reglas ni ramas. Sin commit.
+Estado: **APROBADO por el usuario el 2026-12-03 y CONGELADO (LV-1, ver `../LENGUAJE_VISUAL_V1_CONGELADO.md`).** Antes: para revisión del usuario. No toca `shorts-caricatura/`, `Root.tsx`, reglas ni ramas. Sin commit.
 
 ## Entregables (`render/`)
 - `E0_comparativa_ABC.png` — las 3 propuestas lado a lado, civil + capitán, misma escala.

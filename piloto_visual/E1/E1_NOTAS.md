@@ -1,6 +1,6 @@
 # E1 — Voigt D: hoja maestra, piezas, rig y pruebas de movimiento
 
-Estado: **para revisión del usuario.** Separado de producción: no toca `shorts-caricatura/`, `Root.tsx`, reglas, ramas
+Estado: **E1 COMPLETADO (2026-12-03).** Las dos pruebas fueron aprobadas por el usuario; el piloto final de integración (9 s, espejo) pasó el control de calidad: ver `E1_PILOTO_ESPEJO_INFORME.md`. Línea base visual congelada (LV-1, `../LENGUAJE_VISUAL_V1_CONGELADO.md`; sumas en `../CONGELADO_V1.sha256`). Fase de desarrollo visual cerrada.
 ni Shorts anteriores. Sin commit. Sin voz ni créditos.
 
 ## Entregables
@@ -50,6 +50,6 @@ Regenerar: `node src/sheet.mjs`, `node src/parts.mjs`, `node src/anim.mjs all` (
 - Las manos con guante son correctas pero simples; el pulgar del puño aún se lee poco a tamaño pequeño.
 - El estiramiento de brazos en la vista frontal es visible (decisión de estilo cartoon); si no gusta, la alternativa es
   una postura con la gorra más baja.
-- Sin sonido (no pedido en E1). El espejo con reflejo del personaje llega en el piloto de 9 s.
+- Sin sonido (no pedido en E1). El espejo con reflejo del personaje: hecho en el piloto de 9 s (`render/E1_piloto_espejo.mp4`).
 - La «sorpresa» conserva un instante la gota de sudor de «preocupado» al pasar de una a otra (2–3 cuadros).
 - El taller de E0 recibió solo opciones nuevas (actor, perchero vacío, cámara); su imagen aprobada no cambia.

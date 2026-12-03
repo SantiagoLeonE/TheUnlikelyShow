@@ -71,6 +71,7 @@ el número es `HIPÓTESIS` calibrable.
 | E12 | **Validación técnica real del render**: número de cuadros = esperado, decodificación completa sin errores (`ffmpeg -v error`), pistas y duración correctas. Nunca fiarse del código de salida de Remotion. | #001: Remotion devolvió 0 después de un fallo de FFmpeg | paso automático del lanzador después de cada render |
 | E13 | **Detección de errores de FFmpeg**: buscar `Error`, `FFmpeg quit` y códigos de error en el log del render; si aparecen, verificar el archivo antes de seguir y anotarlo en la auditoría. | #001: `0xC0000142` (fallo al iniciar un proceso, con poca memoria) | búsqueda en el log + E12. Con poca memoria: `--concurrency=2` y cerrar programas |
 | E15 | **Portada personalizada en cada Short** (REGLA aprobada por el usuario el 2026-11-23). Es una fase propia después del render final: portada principal y alternativa a 2160x3840, construidas con la escena y los personajes del Short. El texto se dibuja con código, en inglés, con 3–6 palabras en 2 líneas (3 como máximo), blanco con contorno negro y las palabras clave en amarillo o rojo. Se escriben dos frases candidatas y se elige una, fiel a los hechos. Reglas en `CANAL_THE_UNLIKELY_SHOW.md` §12b. | Decisión del usuario (referencia: principio de portadas de un canal de divulgación; no se copia su estilo). Antes, en #001–#005, la portada era un fotograma con un texto mínimo, a 1080x1920. | Sección «Portada» de la auditoría. Hoja de legibilidad `scripts/cover_check.py`: la frase se lee a 108x192. Fidelidad de la frase, 2160x3840, JPG < 2 MB, MP4 sin cambios. |
+| E16 | **Lenguaje visual congelado LV-1** (REGLA aprobada por el usuario el 2026-12-03 al aprobar E1 y cerrar la fase experimental). Desde #011, personajes, escenarios, trazo, paleta, luz y animación de personajes siguen `piloto_visual/LENGUAJE_VISUAL_V1_CONGELADO.md`. `piloto_visual/E0/` y `E1/` no se editan (SHA-256 + solo lectura); la producción copia el kit. Cambiarlo requiere aprobación → LV-2. | Piloto visual E0 (4 propuestas, elegida D) → E1 (hoja maestra, 117 piezas, rig, 2 pruebas de movimiento) | `sha256sum -c CONGELADO_V1.sha256` sin errores; apartado «Fidelidad a LV-1» de la auditoría con fotos lado a lado de la hoja maestra y el taller |
 | E14 | **La voz del canal se fija escuchándola** (cumplido 2026-11-21: Brad, aprobada para el plan gratuito): una prueba de 3–4 voces la elige un humano; hasta entonces la voz actual es provisional. | #001: elegida entre 3 resultados sin escucharla | registro en `CANAL_THE_UNLIKELY_SHOW.md` §14 con la fecha de aprobación |
 
 ## 2. Recomendaciones (aplicar salvo motivo)
@@ -332,6 +333,12 @@ efectos sutiles y breves (nivel #004), la voz siempre dominante.
 Ninguno.
 
 ## Registro de cambios
+
+- 2026-12-03 — **Fase de desarrollo visual cerrada.** El usuario aprobó E1 (Voigt D: hoja maestra, rig, pruebas de giro
+  e interacción con la gorra). Nuevo estándar **E16: lenguaje visual congelado LV-1** (`piloto_visual/LENGUAJE_VISUAL_V1_CONGELADO.md`;
+  169 archivos fijados en `piloto_visual/CONGELADO_V1.sha256`, solo lectura). Pointer añadido en CANAL §4 y `CLAUDE.md`.
+  El piloto de 9 s previsto tras E1 no se hizo. Pendiente: ruta técnica de LV-1 en `shorts-caricatura/` (decisión del plan de #011).
+  Sin cambios en auditorías anteriores.
 
 - 2026-12-01 — Incorpora #010 (`AUDITORIAS/SHORT_010_AUDITORIA.md`, 8,2/10): X7, X13 (PATRÓN-4), X18 (PATRÓN-6: Brad 2,04–2,46 p/s), X22 (PATRÓN-3), X23, X26, X27, X29, X32 (PATRÓN-3), X33 (PATRÓN-3), X34 (PATRÓN-2), X35 (PATRÓN-2), X36 con datos de #010; X37–X39 nuevos (tiempo con luz, plano sobre el hombro calculado, parámetros continuos), HIPÓTESIS; paradoja tardía → PATRÓN-4; personas pequeñas → PATRÓN-6; cámara que atraviesa objetos → PATRÓN-4; cambio de pose de un cuadro → PATRÓN-2; 3 errores nuevos (OBS-1, incl. el código fuente ausente); 5 técnicas nuevas; propuestas 21–24 pendientes. Sin cambios en auditorías anteriores.
 
