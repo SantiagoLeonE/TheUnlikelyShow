@@ -12,6 +12,8 @@ This folder produces Shorts for the YouTube channel **The Unlikely Show**.
   3. `.claude/skills/shorts-animados-3d/CANAL_THE_UNLIKELY_SHOW.md`
   3b. `piloto_visual/LENGUAJE_VISUAL_V1_CONGELADO.md` — frozen visual language LV-1 (from #011; never edit
       `piloto_visual/E0/` or `E1/`; verify with `sha256sum -c CONGELADO_V1.sha256`)
+  3c. `RUTA_EDITORIAL_SHORTS_011_020.md` — approved editorial route for Shorts #011–#020 (mandatory for any Short
+      in that range; see the editorial-route rule below)
   4. `MEMORIA_EVOLUTIVA_CANAL.md` — consolidated standards (E), recommendations (R), experiments (X)
   5. `HISTORIAL_SHORTS.md` — one entry per Short
   6. the relevant audits in `AUDITORIAS/` (at least sections C, E and H of every audit)
@@ -40,6 +42,17 @@ This folder produces Shorts for the YouTube channel **The Unlikely Show**.
     2 lines (3 at most), white with a black outline and key words in yellow/red. Write two candidate phrases, pick
     the stronger one, stay true to the facts, and don't simply repeat the title. Size 2160x3840 and readable as a
     small thumbnail. It never replaces or delays the first-second hook. Rules: `CANAL_THE_UNLIKELY_SHOW.md` §12b.
+- **Editorial route #011–#020 (user decision, 2026-12-04):** `RUTA_EDITORIAL_SHORTS_011_020.md` decides which story
+  belongs to each number (#011 Halifax I-029 · #012 Ann Hodges I-024 · #013 Emu War I-006 · #014 Citicorp I-018 ·
+  #015 Okene I-030 · #016 Great Stink I-008 · #017 Mars Climate Orbiter I-004 · #018 Pig War I-016 · #019 Flight 19
+  I-031 · #020 Hanoi rats I-005).
+  1. Never substitute, reorder or skip a story without the user's express authorization.
+  2. Don't ask again which story the next Short is when the route already defines it.
+  3. Check `REGISTRO_DE_IDEAS.md` for its ID and status; research the story when its turn comes (not before).
+  4. You may warn the user if research reveals serious rigor or visual-viability problems. If a story cannot be
+     produced responsibly, present the evidence and alternatives and wait for the user's decision — never replace it
+     on your own.
+  5. The route's preliminary hooks are references, not approved scripts.
 - **Publishing schedule (user decision, 2026-11-24):** `America/Bogota` — YouTube Shorts 12:00 p.m., TikTok 3:00 p.m.
   (three hours later). Claude prepares the package but never publishes or schedules. Rules: `CANAL_THE_UNLIKELY_SHOW.md` §12c.
 - **YouTube metadata via VidIQ (user decision, from #009, 2026-11-30):** Claude does NOT write the YouTube title,
