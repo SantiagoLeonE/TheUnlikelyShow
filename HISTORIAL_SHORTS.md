@@ -16,6 +16,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 008 | This Plane Vanished in 1947. The Mountain Gave It Back. | Star Dust, BSAA CS-59, Andes, 2 ago 1947 (aviación / misterio) | 2026-11-26 | 46,3 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,8 / 10 | [SHORT_008](AUDITORIAS/SHORT_008_AUDITORIA.md) |
 | 009 | (título: PENDING VIDiQ) — «A WHOLE LAKE DOWN THE DRAIN» | Lake Peigneur, Jefferson Island, Luisiana, 20 nov 1980 (desastre / geología) | 2026-11-30 | 48,7 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_009](AUDITORIAS/SHORT_009_AUDITORIA.md) |
 | 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
+| 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 
 ---
 
@@ -362,3 +363,26 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Lo peor:** el tiburón como poses clave sin transiciones; «sank» a 5,6 dB de margen; paradoja verbal a 2,5 s.
 - **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).
 
+## #011 — Halifax Explosion (2026-12-05) — primer Short en el lenguaje visual LV-1
+
+- **Historia (ruta editorial #011, I-029):** el 6-dic-1917 el Mont-Blanc (casi 3.000 t de explosivos) choca con el Imo en el puerto
+  de Halifax; el combustible de cubierta se incendia, la tripulación abandona el barco, que arde ~20 min y deriva al muelle 6 mientras
+  la gente mira (solo un puñado de oficiales navales conocía el peligro); a las 9:04 la explosión arrasa Richmond; ~2.000 muertos;
+  Boston envía un tren de socorro esa noche (una ventisca lo retrasa hasta el 8 de diciembre); en 1918 Halifax regala a Boston un
+  árbol de Navidad; el regalo se retomó en 1971 y continúa.
+- **Archivos:** `output/the_unlikely_show_011_halifax_explosion.mp4` + `_script.md` (v1), `_script_v2.md`, `_script_v3.md` (aprobado),
+  `_narration_raw_elevenlabs.mp3`, `_narration.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`, `_stems/`,
+  `_camera_measure.json`, `_qa.md`, `_cover(.png/.jpg)`, `_cover_ALT(.png/.jpg)`, `_cover_notes.md`, `_cover_check.jpg`, `_publish.md`,
+  `the_unlikely_show_011_vidiq_brief.md`, `the_unlikely_show_011_preproduction.md`.
+- **Fuente editable:** `shorts-caricatura/src/videos/halifax/` (escena SVG pura `scene.mjs`, `people.mjs`, `sets.mjs`, `cover.mjs`;
+  composiciones `Halifax` y `HalifaxCover`); kit LV-1 copiado en `src/lv1/`; lanzador `RENDERIZAR_TUS011.bat`; fotos rápidas
+  `scripts/stills_011.mjs`; sonido `sonido/*_011.py`.
+- **Investigación:** `INVESTIGACION_011_HALIFAX_EXPLOSION.md` (+ verificaciones de v2/v3 en los guiones).
+- **Voz:** Brad, `eleven_v4`, conector MCP (cuenta nueva), **una generación** (682 créditos; quedan ≈ 9.318), **sin editar** (49,7 s, 2,23 p/s).
+- **Nuevo:** LV-1 nativo en Remotion (SVG por capas con paralaje + rig LV-1); 14 personajes nuevos con el sistema LV-1; render de
+  1.497 cuadros en 2 min; 0 saltos de pose; explosión en el hueco sin voz con el ataque a nivel completo (X21) y margen mínimo 8,7 dB.
+- **Puntuaciones:** hook 8,5 · rigor 9,5 · narrativa 8,5 · visual 7,5 · engagement 8 · personajes 8 · cámara 8 · entornos 7,5 ·
+  voz 7,5 · mezcla 8,5 · efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,1**.
+- **Lo mejor:** la columna del cuadro 0 y el rebobinado; el reloj musical que se acelera hasta el destello; el árbol final.
+- **Lo peor:** exteriores sencillos con cielos vacíos; saturación baja (paleta LV-1); el giro de los marineros en un cuadro.
+- **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).

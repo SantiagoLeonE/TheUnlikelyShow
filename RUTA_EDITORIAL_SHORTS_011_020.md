@@ -21,7 +21,7 @@
 
 | Short | Historia | ID | Categoría | Estado (2026-12-04) |
 |---|---|---|---|---|
-| #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | seleccionada; investigación y preproducción preliminares; **guion v1 pendiente de aprobación**; producción no iniciada |
+| #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | **producida** (2026-12-05; guion v3 aprobado; 8,1/10; no publicada) |
 | #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | seleccionada; sin investigar |
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | seleccionada; sin investigar |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | seleccionada; sin investigar |
@@ -58,8 +58,8 @@ investigación de cada Short.
 10. **Fuentes:** Parks Canada; Maritime Museum of the Atlantic; Nova Scotia Archives (Remembrance Book); Gobierno de Nueva
     Escocia (*Tree for Boston*); Canadian Register of Historic Places; Guinness; informe de la expedición de socorro de
     Massachusetts (NS Legislature).
-11. **Estado:** seleccionada; investigación y preproducción preliminares hechas; **guion v1 pendiente de aprobación**;
-    producción audiovisual no iniciada; sin voz ni créditos gastados.
+11. **Estado:** **producida** (2026-12-05): guion v3 aprobado, `output/the_unlikely_show_011_halifax_explosion.mp4`,
+    auditoría `AUDITORIAS/SHORT_011_AUDITORIA.md` (8,1/10); no publicada.
 12. **Riesgos y observaciones:**
     - La comparación «la mayor explosión antes de las armas nucleares» es un título de Guinness, no un hecho independiente:
       no se usa en la narración.
@@ -283,3 +283,4 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | Fecha | Cambio | Decisión |
 |---|---|---|
 | 2026-12-04 | Creación de la ruta #011–#020 | usuario |
+| 2026-12-05 | Estado: #011 producido (sin cambio de historias ni de orden) | — |

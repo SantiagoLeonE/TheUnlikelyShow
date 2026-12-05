@@ -1,0 +1,555 @@
+{
+ "source": "faster-whisper small.en (no prompt) aligned to v3 + waveform snap; UNEDITED take",
+ "words": [
+  {
+   "text": "This",
+   "start": 0.05,
+   "end": 0.28
+  },
+  {
+   "text": "ship",
+   "start": 0.28,
+   "end": 0.5
+  },
+  {
+   "text": "exploded",
+   "start": 0.5,
+   "end": 1.26
+  },
+  {
+   "text": "after",
+   "start": 1.26,
+   "end": 1.68
+  },
+  {
+   "text": "burning",
+   "start": 1.68,
+   "end": 1.98
+  },
+  {
+   "text": "for",
+   "start": 1.98,
+   "end": 2.24
+  },
+  {
+   "text": "nearly",
+   "start": 2.24,
+   "end": 2.56
+  },
+  {
+   "text": "twenty",
+   "start": 2.56,
+   "end": 3.02
+  },
+  {
+   "text": "minutes.",
+   "start": 3.02,
+   "end": 3.62
+  },
+  {
+   "text": "In",
+   "start": 4.37,
+   "end": 4.48
+  },
+  {
+   "text": "1917,",
+   "start": 4.48,
+   "end": 5.66
+  },
+  {
+   "text": "two",
+   "start": 5.95,
+   "end": 6.16
+  },
+  {
+   "text": "ships",
+   "start": 6.16,
+   "end": 6.5
+  },
+  {
+   "text": "collided",
+   "start": 6.5,
+   "end": 7.04
+  },
+  {
+   "text": "in",
+   "start": 7.04,
+   "end": 7.34
+  },
+  {
+   "text": "Halifax",
+   "start": 7.34,
+   "end": 7.68
+  },
+  {
+   "text": "Harbour.",
+   "start": 7.68,
+   "end": 8.32
+  },
+  {
+   "text": "One",
+   "start": 8.93,
+   "end": 9.16
+  },
+  {
+   "text": "carried",
+   "start": 9.16,
+   "end": 9.56
+  },
+  {
+   "text": "almost",
+   "start": 9.56,
+   "end": 10.03
+  },
+  {
+   "text": "three",
+   "start": 10.15,
+   "end": 10.46
+  },
+  {
+   "text": "thousand",
+   "start": 10.61,
+   "end": 11.1
+  },
+  {
+   "text": "tons",
+   "start": 11.1,
+   "end": 11.38
+  },
+  {
+   "text": "of",
+   "start": 11.38,
+   "end": 11.66
+  },
+  {
+   "text": "explosives.",
+   "start": 11.66,
+   "end": 12.48
+  },
+  {
+   "text": "Only",
+   "start": 13.04,
+   "end": 13.26
+  },
+  {
+   "text": "a",
+   "start": 13.26,
+   "end": 13.44
+  },
+  {
+   "text": "handful",
+   "start": 13.44,
+   "end": 13.82
+  },
+  {
+   "text": "of",
+   "start": 13.82,
+   "end": 14.12
+  },
+  {
+   "text": "naval",
+   "start": 14.12,
+   "end": 14.26
+  },
+  {
+   "text": "officers",
+   "start": 14.26,
+   "end": 14.78
+  },
+  {
+   "text": "knew",
+   "start": 14.78,
+   "end": 15.1
+  },
+  {
+   "text": "the",
+   "start": 15.1,
+   "end": 15.28
+  },
+  {
+   "text": "danger.",
+   "start": 15.28,
+   "end": 15.78
+  },
+  {
+   "text": "Fuel",
+   "start": 16.31,
+   "end": 16.6
+  },
+  {
+   "text": "spilled",
+   "start": 16.6,
+   "end": 17.14
+  },
+  {
+   "text": "across",
+   "start": 17.14,
+   "end": 17.48
+  },
+  {
+   "text": "the",
+   "start": 17.48,
+   "end": 17.72
+  },
+  {
+   "text": "deck",
+   "start": 17.72,
+   "end": 17.96
+  },
+  {
+   "text": "and",
+   "start": 17.96,
+   "end": 18.28
+  },
+  {
+   "text": "caught",
+   "start": 18.28,
+   "end": 18.54
+  },
+  {
+   "text": "fire.",
+   "start": 18.54,
+   "end": 19.08
+  },
+  {
+   "text": "The",
+   "start": 19.57,
+   "end": 19.68
+  },
+  {
+   "text": "crew",
+   "start": 19.68,
+   "end": 19.98
+  },
+  {
+   "text": "abandoned",
+   "start": 19.98,
+   "end": 20.56
+  },
+  {
+   "text": "ship.",
+   "start": 20.56,
+   "end": 20.95
+  },
+  {
+   "text": "The",
+   "start": 21.67,
+   "end": 21.74
+  },
+  {
+   "text": "burning",
+   "start": 21.74,
+   "end": 22.04
+  },
+  {
+   "text": "ship",
+   "start": 22.04,
+   "end": 22.34
+  },
+  {
+   "text": "drifted",
+   "start": 22.34,
+   "end": 22.74
+  },
+  {
+   "text": "to",
+   "start": 22.74,
+   "end": 23.08
+  },
+  {
+   "text": "Pier",
+   "start": 23.08,
+   "end": 23.24
+  },
+  {
+   "text": "Six",
+   "start": 23.24,
+   "end": 23.66
+  },
+  {
+   "text": "as",
+   "start": 23.66,
+   "end": 24.08
+  },
+  {
+   "text": "crowds",
+   "start": 24.08,
+   "end": 24.48
+  },
+  {
+   "text": "watched.",
+   "start": 24.48,
+   "end": 25.15
+  },
+  {
+   "text": "At",
+   "start": 25.95,
+   "end": 26.06
+  },
+  {
+   "text": "9:04,",
+   "start": 26.06,
+   "end": 26.95
+  },
+  {
+   "text": "the",
+   "start": 27.15,
+   "end": 27.26
+  },
+  {
+   "text": "blast",
+   "start": 27.26,
+   "end": 27.6
+  },
+  {
+   "text": "devastated",
+   "start": 27.6,
+   "end": 28.42
+  },
+  {
+   "text": "the",
+   "start": 28.42,
+   "end": 28.64
+  },
+  {
+   "text": "Richmond",
+   "start": 28.64,
+   "end": 28.94
+  },
+  {
+   "text": "neighborhood.",
+   "start": 28.94,
+   "end": 29.57
+  },
+  {
+   "text": "It",
+   "start": 30.04,
+   "end": 30.14
+  },
+  {
+   "text": "hurled",
+   "start": 30.14,
+   "end": 30.48
+  },
+  {
+   "text": "the",
+   "start": 30.48,
+   "end": 30.72
+  },
+  {
+   "text": "anchor",
+   "start": 30.72,
+   "end": 30.96
+  },
+  {
+   "text": "shaft",
+   "start": 30.96,
+   "end": 31.36
+  },
+  {
+   "text": "about",
+   "start": 31.36,
+   "end": 31.68
+  },
+  {
+   "text": "two",
+   "start": 31.68,
+   "end": 32.04
+  },
+  {
+   "text": "and",
+   "start": 32.04,
+   "end": 32.18
+  },
+  {
+   "text": "a",
+   "start": 32.18,
+   "end": 32.24
+  },
+  {
+   "text": "half",
+   "start": 32.24,
+   "end": 32.48
+  },
+  {
+   "text": "miles.",
+   "start": 32.48,
+   "end": 33.17
+  },
+  {
+   "text": "Nearly",
+   "start": 33.67,
+   "end": 33.9
+  },
+  {
+   "text": "two",
+   "start": 33.9,
+   "end": 34.4
+  },
+  {
+   "text": "thousand",
+   "start": 34.4,
+   "end": 34.9
+  },
+  {
+   "text": "people",
+   "start": 34.9,
+   "end": 35.24
+  },
+  {
+   "text": "died.",
+   "start": 35.24,
+   "end": 35.77
+  },
+  {
+   "text": "Boston",
+   "start": 36.43,
+   "end": 36.76
+  },
+  {
+   "text": "sent",
+   "start": 36.76,
+   "end": 37.04
+  },
+  {
+   "text": "a",
+   "start": 37.04,
+   "end": 37.18
+  },
+  {
+   "text": "relief",
+   "start": 37.18,
+   "end": 37.48
+  },
+  {
+   "text": "train",
+   "start": 37.48,
+   "end": 37.78
+  },
+  {
+   "text": "that",
+   "start": 37.78,
+   "end": 38.02
+  },
+  {
+   "text": "night.",
+   "start": 38.02,
+   "end": 38.37
+  },
+  {
+   "text": "A",
+   "start": 38.89,
+   "end": 38.98
+  },
+  {
+   "text": "blizzard",
+   "start": 38.98,
+   "end": 39.36
+  },
+  {
+   "text": "delayed",
+   "start": 39.36,
+   "end": 39.74
+  },
+  {
+   "text": "it",
+   "start": 39.74,
+   "end": 40.02
+  },
+  {
+   "text": "until",
+   "start": 40.02,
+   "end": 40.28
+  },
+  {
+   "text": "December",
+   "start": 40.28,
+   "end": 40.66
+  },
+  {
+   "text": "8.",
+   "start": 40.66,
+   "end": 41.2
+  },
+  {
+   "text": "In",
+   "start": 41.92,
+   "end": 42.02
+  },
+  {
+   "text": "1918,",
+   "start": 42.02,
+   "end": 43.01
+  },
+  {
+   "text": "Halifax",
+   "start": 43.26,
+   "end": 43.56
+  },
+  {
+   "text": "sent",
+   "start": 43.56,
+   "end": 44.02
+  },
+  {
+   "text": "Boston",
+   "start": 44.02,
+   "end": 44.5
+  },
+  {
+   "text": "a",
+   "start": 44.5,
+   "end": 44.72
+  },
+  {
+   "text": "Christmas",
+   "start": 44.72,
+   "end": 44.96
+  },
+  {
+   "text": "tree.",
+   "start": 44.96,
+   "end": 45.42
+  },
+  {
+   "text": "The",
+   "start": 45.9,
+   "end": 45.98
+  },
+  {
+   "text": "tradition",
+   "start": 45.98,
+   "end": 46.3
+  },
+  {
+   "text": "resumed",
+   "start": 46.3,
+   "end": 46.76
+  },
+  {
+   "text": "in",
+   "start": 46.76,
+   "end": 46.96
+  },
+  {
+   "text": "1971",
+   "start": 46.96,
+   "end": 47.74
+  },
+  {
+   "text": "and",
+   "start": 47.74,
+   "end": 48.15
+  },
+  {
+   "text": "continues",
+   "start": 48.32,
+   "end": 48.86
+  },
+  {
+   "text": "today.",
+   "start": 48.86,
+   "end": 49.39
+  }
+ ]
+}

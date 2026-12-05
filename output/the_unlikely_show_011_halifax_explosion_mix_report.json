@@ -1,0 +1,89 @@
+{
+ "master_lufs": -14.3,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -17.8,
+ "limiter_max_gr_db": -0.81,
+ "voice_speech_lufs": -13.9,
+ "below_voice_db_fullband": {
+  "music": 16.0,
+  "ambience": 17.7,
+  "sfx": 15.2
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 18.0,
+  "ambience": 21.6,
+  "sfx": 17.6
+ },
+ "word_margin_db": {
+  "median": 12.8,
+  "p10": 8.8,
+  "min": 6.9,
+  "worst": [
+   [
+    "The",
+    6.9
+   ],
+   [
+    "night.",
+    7.5
+   ],
+   [
+    "8.",
+    7.5
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 19,
+  "150-250": 21,
+  "250-4k": 51,
+  ">4k": 9
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   12.2
+  ],
+  [
+   "collide",
+   13.4
+  ],
+  [
+   "cargo/navy",
+   11.4
+  ],
+  [
+   "fire/boat",
+   11.0
+  ],
+  [
+   "watch",
+   10.5
+  ],
+  [
+   "blast",
+   15.4
+  ],
+  [
+   "anchor",
+   17.2
+  ],
+  [
+   "died",
+   13.2
+  ],
+  [
+   "train",
+   11.6
+  ],
+  [
+   "tree",
+   15.0
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

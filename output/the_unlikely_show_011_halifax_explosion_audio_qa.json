@@ -1,0 +1,198 @@
+{
+ "011": {
+  "narration_file_s": 49.68,
+  "speech_span_s": 49.35,
+  "words": 110,
+  "pace_wps_incl_pauses": 2.23,
+  "silence_total_s": 8.48,
+  "silence_count": 19,
+  "silence_mean_s": 0.446,
+  "silence_max_s": 0.76,
+  "sentence_pause_mean_s": 0.601,
+  "sentence_pause_max_s": 0.8,
+  "gaps_bed_drop_db_mean": -0.7,
+  "gaps_bed_drop_db_max": 4.1,
+  "full_interruptions": 0,
+  "mix_below_-50dBFS_pct_of_speech_span": 0.0,
+  "music_in_gaps_dbfs_median": -35.0,
+  "music_in_speech_dbfs_median": -34.5,
+  "word_margin_db": {
+   "median": 13.6,
+   "min": 8.7,
+   "worst": [
+    [
+     "At",
+     8.7
+    ],
+    [
+     "the",
+     8.7
+    ],
+    [
+     "and",
+     8.7
+    ]
+   ]
+  },
+  "gaps": [
+   {
+    "after": "minutes.",
+    "gap_s": 0.75,
+    "bed_drop_db": -2.1,
+    "music_dbfs": -38.0,
+    "amb_dbfs": -35.3,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "1917,",
+    "gap_s": 0.29,
+    "bed_drop_db": 1.5,
+    "music_dbfs": -35.6,
+    "amb_dbfs": -32.5,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "Harbour.",
+    "gap_s": 0.61,
+    "bed_drop_db": -1.1,
+    "music_dbfs": -35.0,
+    "amb_dbfs": -32.4,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "explosives.",
+    "gap_s": 0.56,
+    "bed_drop_db": -0.9,
+    "music_dbfs": -33.5,
+    "amb_dbfs": -33.1,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "danger.",
+    "gap_s": 0.53,
+    "bed_drop_db": -0.6,
+    "music_dbfs": -33.1,
+    "amb_dbfs": -33.6,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "fire.",
+    "gap_s": 0.49,
+    "bed_drop_db": -2.3,
+    "music_dbfs": -35.0,
+    "amb_dbfs": -37.9,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "ship.",
+    "gap_s": 0.72,
+    "bed_drop_db": -0.3,
+    "music_dbfs": -33.2,
+    "amb_dbfs": -29.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "watched.",
+    "gap_s": 0.8,
+    "bed_drop_db": -7.3,
+    "music_dbfs": -180.6,
+    "amb_dbfs": -36.3,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "9:04,",
+    "gap_s": 0.2,
+    "bed_drop_db": 4.1,
+    "music_dbfs": -47.3,
+    "amb_dbfs": -35.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "neighborhood.",
+    "gap_s": 0.47,
+    "bed_drop_db": -2.4,
+    "music_dbfs": -38.6,
+    "amb_dbfs": -36.2,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "miles.",
+    "gap_s": 0.5,
+    "bed_drop_db": 0.3,
+    "music_dbfs": -152.8,
+    "amb_dbfs": -36.5,
+    "interruption": false,
+    "declared_silence": true
+   },
+   {
+    "after": "died.",
+    "gap_s": 0.66,
+    "bed_drop_db": -1.6,
+    "music_dbfs": -183.7,
+    "amb_dbfs": -35.1,
+    "interruption": false,
+    "declared_silence": true
+   },
+   {
+    "after": "night.",
+    "gap_s": 0.52,
+    "bed_drop_db": -1.0,
+    "music_dbfs": -32.1,
+    "amb_dbfs": -37.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "8.",
+    "gap_s": 0.72,
+    "bed_drop_db": -3.1,
+    "music_dbfs": -34.9,
+    "amb_dbfs": -33.7,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "1918,",
+    "gap_s": 0.25,
+    "bed_drop_db": 0.5,
+    "music_dbfs": -32.1,
+    "amb_dbfs": -42.4,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "tree.",
+    "gap_s": 0.48,
+    "bed_drop_db": 1.6,
+    "music_dbfs": -36.3,
+    "amb_dbfs": -41.8,
+    "interruption": false,
+    "declared_silence": false
+   },
+   {
+    "after": "and",
+    "gap_s": 0.17,
+    "bed_drop_db": 2.1,
+    "music_dbfs": -34.4,
+    "amb_dbfs": -49.2,
+    "interruption": false,
+    "declared_silence": false
+   }
+  ],
+  "mp4": {
+   "integrated_lufs": -14.3,
+   "true_peak_dbtp": -2.2,
+   "lra_lu": 2.8
+  }
+ }
+}
