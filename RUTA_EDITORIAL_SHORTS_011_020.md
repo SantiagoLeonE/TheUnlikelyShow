@@ -22,7 +22,7 @@
 | Short | Historia | ID | Categoría | Estado (2026-12-04) |
 |---|---|---|---|---|
 | #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | **producida y aprobada por el usuario** (2026-12-05; guion v3; 8,1/10; no publicada) |
-| #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **en investigación / guion v1 pendiente de aprobación** (2026-12-05) |
+| #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **producida** (2026-12-06; guion V2 revisado aprobado; escucha del usuario pendiente) |
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | seleccionada; sin investigar |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | seleccionada; sin investigar |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | seleccionada; sin investigar |
@@ -86,7 +86,7 @@ investigación de cada Short.
 9. **Diferencia:** historia doméstica y cercana después de un desastre a gran escala; ciencia desde un objeto pequeño.
 10. **Fuentes por investigar:** Encyclopedia of Alabama; Alabama Museum of Natural History (custodio del meteorito);
     prensa de 1954; publicaciones de meteorítica.
-11. **Estado:** investigada (2026-12-05) → `INVESTIGACION_012_ANN_HODGES.md`; guion v1 `output/the_unlikely_show_012_ann_hodges_script_v1.md` **pendiente de aprobación**; sin voz ni producción.
+11. **Estado:** **producida** (2026-12-06): guion V2 revisado aprobado por el usuario, `output/the_unlikely_show_012_ann_hodges.mp4` (40,1 s), auditoría `AUDITORIAS/SHORT_012_AUDITORIA.md` (8,1/10); escucha del usuario, VidIQ y publicación pendientes. Investigación: `INVESTIGACION_012_ANN_HODGES.md`.
 12. **Riesgos:**
     - El registro la llama «el único caso documentado de una persona golpeada por un meteorito»: es un superlativo que debe
       verificarse antes de usarlo.
@@ -285,3 +285,4 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | 2026-12-04 | Creación de la ruta #011–#020 | usuario |
 | 2026-12-05 | Estado: #011 producido (sin cambio de historias ni de orden) | — |
 | 2026-12-05 | Estado: #011 aprobado por el usuario; #012 investigado, guion v1 en revisión (sin cambio de historias ni de orden) | usuario / — |
+| 2026-12-06 | Estado: #012 producido con el guion V2 revisado aprobado (sin cambio de historias ni de orden); sigue el #013 | usuario / — |

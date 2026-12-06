@@ -17,6 +17,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 009 | (título: PENDING VIDiQ) — «A WHOLE LAKE DOWN THE DRAIN» | Lake Peigneur, Jefferson Island, Luisiana, 20 nov 1980 (desastre / geología) | 2026-11-30 | 48,7 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_009](AUDITORIAS/SHORT_009_AUDITORIA.md) |
 | 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
+| 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito); escucha del usuario pendiente | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
 
 ---
 
@@ -393,3 +394,32 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Lo mejor:** la columna del cuadro 0 y el rebobinado; el reloj musical que se acelera hasta el destello; el árbol final.
 - **Lo peor:** exteriores sencillos con cielos vacíos; saturación baja (paleta LV-1); el giro de los marineros en un cuadro.
 - **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).
+
+## #012 — Ann Hodges, meteorito de Sylacauga (2026-12-06) — segundo Short en LV-1
+
+- **Historia (ruta editorial #012, I-024):** el 30-nov-1954 un meteorito atraviesa el techo de una casa alquilada cerca de
+  Sylacauga (Alabama), rebota en una radio de consola y golpea a Ann Hodges mientras duerme la siesta. NASA lo llama el primer caso
+  documentado en EE. UU. de una persona herida por un objeto extraterrestre. La Fuerza Aérea se lleva la piedra para analizarla;
+  las ofertas informadas superan los 5.000 $; la casera la reclama porque cayó en su propiedad; cuando termina la disputa ya no hay
+  compradores; la piedra acaba en el museo de Alabama; un granjero encuentra un segundo fragmento al día siguiente y lo vende a la
+  Smithsonian. Ann no obtuvo beneficio de su meteorito.
+- **Archivos:** `output/the_unlikely_show_012_ann_hodges.mp4` + `_script_v1.md` (histórica), `_script_v2.md` (V2 revisada,
+  aprobada), `_narration_raw_elevenlabs.mp3`, `_narration.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`,
+  `_stems/`, `_camera_measure.json`, `_qa.md`, `_cover(.png/.jpg)`, `_cover_ALT(.png/.jpg)`, `_cover_notes.md`, `_cover_check.jpg`,
+  `_publish.md`, `the_unlikely_show_012_vidiq_brief.md`, `the_unlikely_show_012_preproduction.md`,
+  `the_unlikely_show_012_nose_AB_sheet.png` (hoja A/B de narices), `the_unlikely_show_012_cast_sheet.png`.
+- **Fuente editable:** `shorts-caricatura/src/videos/hodges/` (`scene.mjs`, `people.mjs`, `sets.mjs`, `cover.mjs`, `castsheet.mjs`;
+  composiciones `Hodges` y `HodgesCover`); lanzador `RENDERIZAR_TUS012.bat`; fotos `scripts/stills_012.mjs` (+ `sheet_012.py`);
+  sonido `sonido/*_012.py`.
+- **Investigación:** `INVESTIGACION_012_ANN_HODGES.md` (§7 = reverificación de la V2).
+- **Voz:** Brad, `eleven_v4`, conector MCP, **una generación** (584 créditos; el contador de la cuenta pasó de 0 a 584), **sin
+  editar** (39,8 s, 2,6 p/s).
+- **Nuevo:** interiores por capas (salón de 1954, cocina, dos museos); corte de la casa a dos aguas con la trayectoria trazada;
+  0 cambios de vista dentro de un plano (sin giros de un cuadro); hoja A/B de narices (producción con la A); control de
+  fotosensibilidad del lapso de tiempo.
+- **Puntuaciones:** hook 8,5 · rigor 9,5 · narrativa 8,5 · visual 8 · engagement 8 · personajes 7,5 · cámara 8 · entornos 8 ·
+  voz 7,5 · mezcla 8,5 · efectos 7 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,1**.
+- **Lo mejor:** el techo que estalla en el cuadro 0; el fundido del exterior al corte de la casa con la trayectoria; el salón.
+- **Lo peor:** repertorio corto de acciones (grupos de pie); golpes bajo las palabras (efectos a 16,3 dB); narices aún prominentes.
+- **Pendiente:** escucha del usuario; decisión sobre la hoja A/B de narices; título/descripción/etiquetas con VidIQ; publicación
+  por el usuario (sin monetizar).

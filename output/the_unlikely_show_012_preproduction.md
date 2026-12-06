@@ -1,7 +1,12 @@
 # The Unlikely Show #012 — Preproducción · Ann Hodges (meteorito de Sylacauga, 1954)
 
 - **Fecha:** 2026-12-05.
-- **Estado:** investigación completa y guion v1 **pendiente de aprobación**. **No se ha generado voz, no se han gastado créditos ni
+- **Estado final (2026-12-06):** guion V2 revisado aprobado y **producido** → `the_unlikely_show_012_ann_hodges.mp4` (40,1 s),
+  auditoría `../AUDITORIAS/SHORT_012_AUDITORIA.md`. Lo de abajo es el plan previo a la producción (se conserva como historia).
+- **Estado (actualizado 2026-12-05, revisión del usuario):** la v1 **no se aprobó**; el usuario pidió correcciones. Ahora el
+  **guion v2 está pendiente de aprobación** (`the_unlikely_show_012_ann_hodges_script_v2.md`). Los cambios de enfoque están en
+  el §11; las secciones 1–10 se conservan como estaban al redactar la v1.
+- Estado anterior: investigación completa y guion v1 **pendiente de aprobación**. **No se ha generado voz, no se han gastado créditos ni
   ha empezado la producción.** Tampoco hay commit ni push.
 - Documentos: `../INVESTIGACION_012_ANN_HODGES.md` (fuente de verdad) · `the_unlikely_show_012_ann_hodges_script_v1.md`.
 
@@ -53,7 +58,7 @@
 | La policía, el alcalde y un geólogo del USGS lo identificaron de forma provisional; un helicóptero de la USAF; la Fuerza Aérea se lo llevó | D |
 | Ofertas de hasta 5.000 $ | D |
 | La propietaria de la casa demandó por el meteorito | D |
-| El pleito fue tan intenso que impidió el análisis químico y microscópico (nota de los editores de *Meteoritics*) | D |
+| El pleito fue tan intenso que impidió el análisis químico y microscópico (nota de los editores de *Meteoritics*) | D, solo para esos análisis; **retirada del guion en la v2** (no se generaliza) |
 | Acuerdo privado antes del juicio | D |
 | Cuando pudieron vender, no quedaban compradores; Ann no obtuvo beneficio | D |
 | En 1956 pasó al Alabama Museum of Natural History, donde sigue | D |
@@ -198,3 +203,52 @@ La frase opcional del autocine (+10) solo entra si la toma dura 46 s o menos. Si
 4. **La frase opcional del autocine Comet:** solo en la imagen (recomendado) o también en la narración, si la toma lo permite.
 5. **Narices:** la elección A/B se presentará en la hoja de personajes durante la producción. Mientras no se apruebe B, se usa A
    (LV-1).
+
+---
+
+## 11. Cambios de enfoque por la v2 (2026-12-05)
+
+**Decisiones del usuario (no se vuelven a preguntar):** final «Ann made no profit from her meteorite.»; 500 $ fuera del guion;
+Comet Drive-In solo en la imagen; hook «A meteorite hit her while she napped. Then her landlady sued to claim it.»; se elimina
+la frase de los científicos.
+
+**Progresión nueva** (sustituye a la del §4):
+1. Golpeada mientras dormía y demandada (hook).
+2. Techo, radio, golpe.
+3. Primer caso documentado en EE. UU.
+4. La Fuerza Aérea se la lleva para analizarla.
+5. Ofertas informadas de más de 5.000 $.
+6. La casera reclama la piedra porque cayó en su propiedad (casa alquilada a los Hodges).
+7. El pleito se alarga; cuando puede vender, no hay compradores.
+8. La piedra va a un museo de Alabama.
+9. Un granjero encuentra un segundo fragmento y lo vende a la Smithsonian (dos destinos, sin comparar ganancias).
+10. Ann no obtuvo beneficio de su meteorito.
+
+**Potencial visual por frase (sustituye a la tabla del §6):**
+
+| # | Frase v2 | Imagen propuesta | Potencial |
+|---|---|---|---|
+| 0 | (cuadro 0) | Resultado primero: polvo cayendo del agujero del techo, la piedra negra en el suelo, Ann incorporándose del sofá entre las colchas; rebobinado de ≈ 0,8 s | ★★★★★ |
+| 1 | A meteorite hit her while she napped. Then her landlady sued to claim it. | Ann sujetándose la cadera junto a la radio rota → corte de idea: casera con sombrero y abogado con maletín señalando la piedra (genéricos) | ★★★★★ |
+| 2 | Alabama, 1954. The rock crashed through the roof, bounced off a radio, and struck Ann Hodges. | Exterior de la casa de madera con pinos y **el cartel del autocine Comet al otro lado de la carretera** (solo imagen); entrada por la ventana; trayectoria documentada (techo → techo interior → tapa de la radio → rebote → golpe a través de las colchas). Golpe en el hueco tras «napped.» | ★★★★★ |
+| 3 | NASA calls it the first documented U.S. meteorite injury. | Un policía con la piedra en la mano; el agujero del techo deja ver el cielo | ★★★ |
+| 4 | The Air Force took it for testing. | Helicóptero de la USAF en el patio de la escuela; dos oficiales guardan la piedra en una caja de muestras (insignias genéricas) | ★★★★ |
+| 5 | Offers reportedly topped five thousand dollars. | Sobres y telegramas que se apilan junto al marido en el porche (sin cifras legibles que repitan la voz) | ★★★★ |
+| 6 | The landlady claimed it was hers because it fell on her property. | La casera en el jardín señala el agujero del techo de *su* casa; el abogado abre un libro de leyes | ★★★★ |
+| 7 | By the time the fight ended, the buyers were gone. | Calendario o pila de papeles que crece (paso del tiempo); luego el porche vacío y el buzón sin cartas | ★★★★ |
+| 8 | Her rock went to an Alabama museum. | Vitrina del museo de Alabama con la piedra (sin rótulos reales legibles) | ★★★ |
+| 9 | A farmer found a second piece the next day and sold it to the Smithsonian. | Camino de tierra: carro de leña, **una mula se espanta** (P1), el granjero baja y mira la piedra; luego otra vitrina, más grande y lejana | ★★★★★ |
+| 10 | Ann made no profit from her meteorite. | Vuelta al salón: la radio rota y el haz de luz del agujero; empuje lento hacia el sofá vacío. Silencio musical | ★★★★ |
+
+**Duración (V2 revisada, 2026-12-06):** 104 palabras habladas, 575 caracteres → ≈ 47,0 s con la toma real del #011
+(110 palabras en 49,68 s). Sin frase opcional; «the next day» se conserva.
+Créditos previstos: ≈ 575 cuando se apruebe (plan con ≈ 9.318
+disponibles; se comprobará `account_get_usage` antes).
+
+**Riesgos que cambian:**
+- «Made no profit»: alcance limitado a la piedra (registros del museo, UA); EoA habla de «a few hundred dollars» del episodio.
+  Ver script v2 §5, nota 1.
+- «Went to an Alabama museum»: sin causa ni «donated» (UA y EoA no coinciden del todo; INVESTIGACION §7.4).
+- La frase de los científicos desaparece, así que también desaparece su plano (caja con candado).
+
+**Decisión pendiente:** solo la aprobación del guion v2 (o sus cambios).

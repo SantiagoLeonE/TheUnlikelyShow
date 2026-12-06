@@ -135,3 +135,63 @@ material editorial, pero obliga a mantener dos repositorios.
 **No recomendado:**
 - Subir `node_modules`, `out/` o los WAV, que se pueden regenerar.
 - Usar Git LFS: el plan gratuito tiene una cuota de 1 GB y no hace falta.
+
+---
+
+## 6. Actualización 2026-12-05 (noche): estado real de Git y plan seguro de recuperación
+
+Inspección **solo de lectura** (no se ejecutó ningún reset, rebase, gc, commit ni push; no se tocó `.gitignore` ni el área de
+preparación).
+
+### 6.1 Estado
+
+| Dato | Valor |
+|---|---|
+| `origin/main` | `cd0d747bca098ebff0c0e385f41bbf08f3e28146` |
+| HEAD local | `04df8fc8` — **3 commits sin subir**, todos del usuario |
+| `eb2b0aaa` (19:41) | 18.402 cambios: 18.400 añadidos, 1 borrado (el submódulo `.claude/skills/shorts-animados-3d`, que pasa a 137 archivos normales) y `.gitignore` vaciado |
+| `61141dec` (21:41) | 17 archivos: **todos los cambios de la fase 1** (cierre del #011, inventario, investigación, guion v1 y preproducción del #012, `reconcile_audio_011.py`) |
+| `04df8fc8` (21:54) | vuelve a poner `shorts-caricatura/` en `.gitignore` |
+| Árbol de trabajo antes de esta tarea | limpio: no quedaba nada de la fase 1 sin confirmar |
+| Archivos > 100 MB (en `eb2b0aaa`) | `node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64/chrome-headless-shell.exe` (193,5 MiB) · `node_modules/.cache/webpack/remotion-production-4.0.522/e997ac55…/0.pack` (157,5 MiB) · `…/10.pack` (155,5 MiB) |
+| Tamaño de `eb2b0aaa` | 18.400 archivos añadidos, 3,34 GiB nominales; objetos únicos que no están en `origin/main`: 17.857 (2,32 GiB sin comprimir, **1,53 GiB comprimidos**) |
+| `node_modules` | **sí**: 17.107 archivos (0,94 GiB) |
+| Otros pesados | `out/` (507 archivos; cinco MP4 de 65–78 MB), WAV de `sonido/` y `voz_*` |
+
+**Atención — `04df8fc8` no arregla el problema:**
+- `.gitignore` solo afecta a archivos **no** seguidos. Los 18.264 archivos de `shorts-caricatura/` siguen dentro de HEAD
+  (comprobado: `src/Root.tsx` sigue seguido).
+- Los tres archivos de más de 100 MB siguen en la historia (`eb2b0aaa`). **Un `git push` de `main` seguiría fallando.**
+- Detalle: el submódulo de la skill en `origin/main` no tiene `.gitmodules` y la carpeta local no tiene `.git`: ese enlace no
+  se podía clonar. Guardar la skill como archivos normales (23 MB, 137 archivos, ninguno > 5 MB) es lo correcto.
+
+### 6.2 Respaldo selectivo medido
+
+Simulación sobre el disco con la lista blanca del §5: **456 archivos, 5,09 MB**, ninguno de más de 2 MB.
+
+### 6.3 Plan seguro (solo con autorización expresa del usuario; Claude no lo ejecuta por su cuenta)
+
+Ningún paso toca los archivos del disco. Los commits actuales quedan guardados en una rama de respaldo.
+
+1. **Red de seguridad:** `git branch respaldo/commits-locales-2026-12-05 04df8fc8`. Solo crea un puntero; conserva los 3 commits
+   enteros. Opcional: un ZIP fuera del repositorio con `shorts-caricatura/src`, `scripts`, `sonido/*.py` y `package*.json`.
+2. **Mover `main` al remoto sin tocar el disco:** `git reset origin/main` (modo mixto). La rama vuelve a `cd0d747b`; el área de
+   preparación queda como en `cd0d747b`; **el árbol de trabajo no cambia**. Todo lo de `61141dec`, de esta tarea y el `.gitignore`
+   actual aparecen como cambios sin confirmar.
+3. **Skill:** `git rm --cached .claude/skills/shorts-animados-3d` (quita el enlace roto del submódulo solo del índice; la carpeta
+   sigue en el disco).
+4. **`.gitignore`:** sustituir la línea `shorts-caricatura/` por la lista blanca del §5.
+5. `git add -A` y **comprobar antes del commit**:
+   - `git diff --cached --stat | tail -1` (≈ 600 archivos entre documentación, skill y código);
+   - ningún `node_modules/`, `out/`, `.wav`, `.mp3` en `git diff --cached --name-only`;
+   - ningún archivo > 50 MB en lo preparado.
+6. Commit(s) y `git push`. Se subirían unos 30 MB (5 MB de código + 23 MB de la skill + documentación).
+7. Comprobar con un clon limpio en otra carpeta que `shorts-caricatura/src` y la documentación están.
+8. **Solo después, y si el usuario quiere:** borrar la rama de respaldo y compactar (`git gc`) para recuperar los ≈ 3,8 GB del
+   paquete local. Esto sí es irreversible, por eso va al final y por separado.
+
+**Por qué este plan:** no reescribe nada publicado (los 3 commits nunca se subieron), no borra archivos del disco, conserva una
+copia completa de los commits y deja que el usuario revise lo preparado antes de confirmar.
+
+**Alternativa sin mover `main`:** crear una rama nueva desde `origin/main` con un `git worktree` aparte y copiar allí los
+archivos de la lista blanca. Más pasos y más fácil de equivocarse; no recomendada.

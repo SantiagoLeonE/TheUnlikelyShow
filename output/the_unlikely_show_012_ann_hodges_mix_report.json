@@ -1,0 +1,85 @@
+{
+ "master_lufs": -14.3,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -17.9,
+ "limiter_max_gr_db": -0.89,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 15.9,
+  "ambience": 17.8,
+  "sfx": 16.3
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.8,
+  "ambience": 20.6,
+  "sfx": 21.8
+ },
+ "word_margin_db": {
+  "median": 13.4,
+  "p10": 9.6,
+  "min": 7.9,
+  "worst": [
+   [
+    "it",
+    7.9
+   ],
+   [
+    "gone.",
+    8.3
+   ],
+   [
+    "five",
+    8.3
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 16,
+  "150-250": 20,
+  "250-4k": 57,
+  ">4k": 7
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   14.0
+  ],
+  [
+   "impact",
+   13.3
+  ],
+  [
+   "nasa/airforce",
+   12.1
+  ],
+  [
+   "offers",
+   11.9
+  ],
+  [
+   "claim",
+   13.9
+  ],
+  [
+   "buyers gone",
+   14.7
+  ],
+  [
+   "museum",
+   13.5
+  ],
+  [
+   "farmer/smithsonian",
+   11.1
+  ],
+  [
+   "no profit",
+   19.8
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

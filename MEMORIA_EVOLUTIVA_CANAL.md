@@ -132,8 +132,12 @@ el número es `HIPÓTESIS` calibrable.
 | X37 | **El paso del tiempo se cuenta solo con luz, cielo, clima, estado del mar y desgaste** (13 presets + un lapso día/noche que gira el sol y apaga las latas), sin contadores ni marcas (decisión del usuario para #010). | ¿se siente el tiempo sin voz? escucha/visionado del usuario | **#010 (OBS-1):** 13 luces, lapso de 3,3 s con 2,5 ciclos, Poon más delgado al final. HIPÓTESIS |
 | X38 | **Plano sobre el hombro calculado sobre la línea objetivo→personaje** (la cámara sigue la recta barco→Poon y se retira d metros) en vez de coordenadas fijas. | fotos | **#010 (OBS-1):** con coordenadas fijas el barco quedaba a 22° del personaje (fuera de cuadro); calculado, ambos en cuadro. HIPÓTESIS |
 | X39 | **Todo parámetro que cambia colores o poses dentro de una toma debe ser continuo** (nada de `x > 0.5 ? a : b` en cielo, agua, nubes, sol, postura). | detector de saltos | **#010 (OBS-1):** 4 saltos del v1 venían de umbrales; continuos → 0. HIPÓTESIS |
-| X40 | **LV-1 nativo en Remotion** (escena SVG pura por capas con paralaje + rig LV-1; la misma función alimenta fotos rápidas en Chrome y el render final) para un Short completo. | puntuación, saltos, tiempo de render, escucha/visionado del usuario | **#011 (OBS-1):** 1.497 cuadros en 124 s (frente a ~30 min en Three.js); fotos de revisión en ~1 s; 0 saltos de pose; exteriores más sencillos y saturación 0,18. HIPÓTESIS |
-| X41 | **Precisión de la cámara 2D:** las transformaciones de capa deben ir con 4–5 decimales; redondear el zoom a 0,01 produce saltos escalonados en acercamientos lentos. Con un empuje lento (~2 %/s) desde el inicio de cada toma, la cámara nunca se para. | detector de saltos + `medir_30fps.py` | **#011 (OBS-1):** 23 saltos → 0; cámara 78 % → 84,2 %. HIPÓTESIS |
+| X40 | **LV-1 nativo en Remotion** (escena SVG pura por capas con paralaje + rig LV-1; la misma función alimenta fotos rápidas en Chrome y el render final) para un Short completo. | puntuación, saltos, tiempo de render, escucha/visionado del usuario | **#011 (OBS-1):** 1.497 cuadros en 124 s (frente a ~30 min en Three.js); fotos de revisión en ~1 s; 0 saltos de pose; exteriores más sencillos y saturación 0,18. **#012:** 1.203 cuadros en ~2 min por render, 4 renders completos; interiores ricos con el mismo sistema. **PATRÓN-2** |
+| X41 | **Precisión de la cámara 2D:** las transformaciones de capa deben ir con 4–5 decimales; redondear el zoom a 0,01 produce saltos escalonados en acercamientos lentos. Con un empuje lento (~2 %/s) desde el inicio de cada toma, la cámara nunca se para. | detector de saltos + `medir_30fps.py` | **#011 (OBS-1):** 23 saltos → 0; cámara 78 % → 84,2 %. **#012:** 79,7 % → 84,1 % al dar recorrido a 4 planos casi quietos. **PATRÓN-2** |
+| X42 | **Ningún cambio de vista ni de espejo dentro de un plano**: las vueltas de cabeza se hacen con mirada e inclinación; si un personaje debe girar, se corta o se usan las vistas intermedias. | detector de saltos + revisión de giros | **#012 (OBS-1):** 0 giros de un cuadro por diseño en 13 planos (en #011, 1). HIPÓTESIS |
+| X43 | **Interiores por capas** (techo en perspectiva, pared con friso, ventana con vista exterior, muebles, primer plano desenfocado, haz de luz con polvo) como escenario principal. | puntuación de entornos / visionado del usuario | **#012 (OBS-1):** entornos 8 (en #011, 7,5). HIPÓTESIS |
+| X44 | **Lapsos de tiempo con luz limitada**: variación de brillo ≤ ~0,02 por cuadro (medida con `medir_30fps.py`), ciclos a velocidad constante; los flashes, ≤ 3 por segundo y suavizados. | `medir_30fps.py` (cortes) + fotosensibilidad | **#012 (OBS-1):** 3 ciclos completos rápidos se medían como cortes (0,61 → 0,30 en 0,3 s); suavizado → 0,018/cuadro, 0 cortes. HIPÓTESIS |
+| X45 | **Tiempos de palabra: Whisper + forma de onda**, no las marcas de ElevenLabs; refinar con la forma de onda los bloques donde el ASR escribe cifras. | margen por palabra (ventana de la palabra) | **#012 (OBS-1):** ElevenLabs 0,2–0,5 s tarde; «five» caía en la pausa (1,9 dB aparentes) → ataque real, 8,9 dB. HIPÓTESIS |
 | X31 | (Benchmark, 1 canal) Montaje de ~1 s por plano y pregunta final a los comentarios. | — | **no se adopta** (rompe la identidad 2.5D y E6); solo hipótesis. Las portadas de las 4 referencias son fotogramas con subtítulo: su éxito no dice nada sobre E15 |
 
 ## 4. Errores que se repiten
@@ -183,6 +187,8 @@ Contador por Short. Un error que aparece en 2 Shorts o más se marca como `PATR�
 | Código fuente del proyecto ausente del disco (tras un cambio de `.gitignore` para el push) | #010 (restaurado del commit `06f687ab`) | OBS-1 → respaldar `shorts-caricatura/` sin `node_modules`/`out` |
 | Zoom de cámara redondeado (0,01) → saltos escalonados en toda la toma | #011 v1 | OBS-1 → X41 |
 | Giro de personaje resuelto con un espejo de un cuadro (los marineros se dan la vuelta para huir) | #011 | OBS-1 (relacionado con «cambio de pose de un cuadro»: LV-1 tiene vistas, falta la transición de giro en el rig de producción) |
+| Lapso día/noche con ciclos completos rápidos (parpadeo; riesgo de fotosensibilidad) | #012 v3 | OBS-1 → X44 |
+| Cifras habladas que el ASR escribe en número desalinean las palabras («five thousand» → «$5 ,000») | #012 v1 | OBS-1 → X45 |
 
 ## 5. Técnicas que funcionan (conservar)
 
@@ -317,6 +323,9 @@ Tras #011 (observación del USUARIO, 2026-12-05; **propuesta visual pendiente de
     - **Sin aprobación expresa del usuario:** la variante B no entra en producción, y no se tocan E0, E1 ni el kit LV-1 congelado.
     - Si se aprueba, se aplica como parámetro del personaje en la copia de producción, documentado como posible LV-1.1 o LV-2.
     - Evidencia: #011 (OBS-1, opinión del usuario).
+    - **2026-12-06 (#012):** hoja A/B entregada (`output/the_unlikely_show_012_nose_AB_sheet.png`; Ann, marido, casera, abogado,
+      aviador y granjero en ¾, frente y otra expresión). La B escala la misma pieza ~0,8 sobre su raíz, solo en la copia de
+      producción de `people.mjs` (opción `noseB`). El #012 usa la **A**. Pendiente de la decisión del usuario.
 26. **Dos medidas del margen por palabra y el pico medido en el MP4.**
     - Los informes deben decir siempre la etapa (WAV o MP4) y el método del margen: ventana de 400 ms o ventana de la palabra.
     - Las comparaciones entre Shorts solo valen con el mismo método.
@@ -354,6 +363,13 @@ efectos sutiles y breves (nivel #004), la voz siempre dominante.
 Ninguno.
 
 ## Registro de cambios
+
+- 2026-12-06 — Incorpora #012 (`AUDITORIAS/SHORT_012_AUDITORIA.md`, 8,1/10), segundo Short en LV-1: X40 (LV-1 nativo en Remotion)
+  y X41 (precisión y empuje de la cámara) → PATRÓN-2 (#011 + #012: render de ~2 min, cámara 84,2 % / 84,1 %); X42–X45 nuevos
+  (sin cambios de vista dentro del plano, interiores por capas, lapsos con luz limitada, tiempos con Whisper + forma de onda),
+  HIPÓTESIS; 2 errores nuevos (OBS-1); propuesta 25 con la hoja A/B entregada (pendiente). Brad: 104 palabras en 39,8 s (2,6 p/s,
+  frases cortas) → dato para X18. ElevenLabs: el contador pasó de 0 a 584 con el #012; los 682 del #011 nunca aparecieron.
+  Sin reglas nuevas. Sin cambios en auditorías anteriores.
 
 - 2026-12-05 (cierre #011) — Revisión humana del #011: **aprobado por el usuario**. Mejora notable en la animación de personajes;
   el usuario ve potencial en LV-1; las narices le parecen demasiado prominentes → propuesta 25 (pendiente, comparación A/B en el #012).

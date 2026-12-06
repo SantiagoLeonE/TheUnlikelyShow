@@ -33,7 +33,9 @@
 
 ## 1. Estado
 
-- **v1 PENDIENTE DE APROBACIÓN DEL USUARIO** (2026-12-05).
+- **v1 NO APROBADA — versión histórica.** El usuario la revisó el 2026-12-05 y pidió correcciones; la sustituye
+  `the_unlikely_show_012_ann_hodges_script_v2.md`. En particular, **no reutilizar** «The fight got so intense, scientists
+  couldn't even study it» (generalización retirada).
 - **Sin voz ni créditos gastados.** Sin personajes finales, escenarios, animación ni render.
 - Historia asignada por la ruta editorial: #012, I-024.
 - Investigación: `../INVESTIGACION_012_ANN_HODGES.md`. Preproducción: `the_unlikely_show_012_preproduction.md`.

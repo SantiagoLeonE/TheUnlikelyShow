@@ -8,6 +8,8 @@
   - **I:** incierto (las fuentes se contradicen).
   - **M:** mito, error o exageración.
 - **El guion solo usa hechos D.**
+- **Actualización 2026-12-05 (revisión del usuario de la v1):** fuentes reconsultadas y hallazgos nuevos en el **§7**. Nada de lo
+  anterior se borra; donde cambia un nivel o un uso, el §7 lo dice.
 - **«Leído»** quiere decir que la página o el documento se abrió completo. **«Sin acceso»** quiere decir que la página rechazó la
   lectura automática; entonces la fuente solo cuenta a través de quien la cita.
 
@@ -112,7 +114,7 @@
 | Antes | El marido (E. Hulitt Hodges) **contrató a un abogado** para recuperar la piedra de la Fuerza Aérea | D (P1) |
 | ¿Hubo juicio? | No. Acuerdo **privado y extrajudicial antes del juicio**; Guy renunció a su reclamación | **D** (P5, P6). «The court agreed» (P7) es **M** o confusión |
 | ¿Cuánto? | **500 $** (P6, P7, P9, P10); P5 solo dice «modest». Sentido del pago: los Hodges a Guy (P10; P7 «sold back»; P6 «in exchange for $500»; P9 «Guy received») | **R**: varias fuentes secundarias coinciden, pero ninguna primaria ni institucional leída da la cifra. **No se usa en V1** |
-| ¿Mucha tensión? | La nota de los editores de *Meteoritics* habla de un pleito «so intense and so incessant» que hizo imposible el análisis químico y microscópico | **D** (P1). Es una pelea **legal**: no hay que dramatizarla como una pelea física |
+| ¿Mucha tensión? | La nota de los editores de *Meteoritics* habla de un pleito «so intense and so incessant» que hizo imposible el análisis químico y microscópico | **D** (P1), pero solo para esos análisis de ese artículo. **No se generaliza a «los científicos no pudieron estudiarla»** (retirada de la v2 por decisión del usuario; ver §7). Es una pelea **legal**: no hay que dramatizarla |
 | ¿Ofertas? | «Reported offers of as much as $5,000» (P1); el marido habló de «as high as $5,500» (P5); P3 dice «$5,000+» | D (5.000) |
 | ¿Por qué no se vendió? | Cuando los Hodges pudieron vender, no había compradores | **D** (P3; P5: las ofertas se acabaron en 1956) |
 | ¿Ganó dinero Ann? | Según los registros del museo, solo recibió dinero para pagar deudas causadas por el meteorito: «made no profit and asked for none» (P3). P5 dice que ganó «at most only a few hundred dollars» con todo el episodio | **D** (sin beneficio por la piedra) |
@@ -160,6 +162,7 @@
 | «El meteorito le arruinó la vida» | sin causalidad | tratamiento respetuoso |
 | Diálogos, pensamientos o reacciones inventadas | — | prohibido. Lo único documentado es que dijo haber pensado que había explotado el calentador de gas o se había caído la chimenea (P1). Tampoco se usa como frase atribuida |
 | «Moretón con forma de piña o de balón» | R | no se usa |
+| «The fight got so intense, scientists couldn't even study it» (v1) | generalización | Retirada en la v2 por decisión del usuario: P1 sí describe e identifica la piedra; la nota de los editores se refiere a análisis concretos (§3.4, §7) |
 | «Rebotó y la golpeó mientras dormía» | matiz | P1: hacía la siesta, oyó la explosión y se incorporó; el golpe llegó a través de las colchas. Narración: «napping» |
 
 ---
@@ -189,3 +192,76 @@
   - unos 200 periodistas y curiosos en el patio al anochecer (P5, R; dato de multitud).
 - **McKinney:** carro de leña, **mulas** (una se espanta), camino de tierra, piedra piramidal negra.
 - **Hoy:** vitrina del museo de Alabama; vitrina de la Smithsonian.
+
+---
+
+## 7. Reverificación para la v2 (2026-12-05)
+
+Fuentes reconsultadas para las frases que cambian. Lecturas automáticas del día:
+
+| Fuente | Resultado |
+|---|---|
+| P2 NASA | leída; «Page Last Updated: Feb 14, 2025». Confirma literalmente: «It was the first documented case of a person being injured by an extraterrestrial object in the United States.» También: «Well-documented stories of meteorites causing injuries or deaths are rare.» Da «8-pound» (redondeo; P1: 8,5 lb) |
+| P3 UA News | leída de nuevo (C. Butler-Burnette, 29-nov-2022) |
+| P4 Arctos ALMNH:Geo:20 | leída; número de acceso **G2008.0001** (no se interpreta como fecha de ingreso); sin peso, precio ni forma de adquisición en la vista |
+| P5 Encyclopedia of Alabama | leída de nuevo (J. C. Hall, 17-ago-2007, act. 1-dic-2023) |
+| P11 Smithsonian Magazine, «1954 extraterrestrial bruiser…» | **sin acceso (403)**. Lo que el usuario indica que dice (acuerdo de 500 $ pagado a Birdie Guy) se registra como *según el usuario*, sin verificar |
+| P1 Swindel y Jones 1954 | no se volvió a descargar: se leyó completa en la fase 1 (8 páginas) y no hay frase nueva que dependa de un detalle no revisado |
+
+### 7.1 Cadena de custodia (frase «The Air Force took it for testing»)
+
+- P3: «The police chief confiscated the rock» (sin nombre).
+- P5: el jefe de policía W. D. Ashcraft y el alcalde Ed Howard acudieron; se la enseñaron al geólogo George Swindel; esa noche
+  la entregaron a oficiales de **Maxwell Field** (Montgomery), que la llevaron a la inteligencia de la Fuerza Aérea **«for
+  analysis»**; los especialistas la identificaron como meteorito y la enviaron a la **Smithsonian**, cuyos conservadores no
+  querían devolverla; volvió a Alabama cuando intervino el congresista **Kenneth Roberts**.
+- P3: «For months the 8.5-pound meteorite passed among authorities and finally back to Ann and her husband.»
+- **Conclusión:** policía → Fuerza Aérea (análisis e identificación) → Smithsonian → regreso por intervención política: **D**
+  (P1, P3, P5). La v2 narra solo el eslabón de la Fuerza Aérea con su propósito («for testing»); la policía va en imagen.
+
+### 7.2 La casera y su argumento
+
+- P5: Birdie Guy era la dueña de la casa «in which the Hodges lived as renters»; ante los gastos de reparar la casa, su abogado
+  le dijo que el precedente legal daba los meteoritos al dueño del terreno; demandó por la posesión; los Hodges amenazaron con
+  contrademandar por las lesiones; antes del juicio hubo «a modest private settlement» y Guy renunció a su reclamación.
+- P5 llama a la disputa «a year-long legal battle»; P3: «dragged on».
+- **Nuevo:** la reparación del techo como motivo pasa de R (P9) a **D** (P5). No se narra.
+- **500 $:** sigue **R** (P6, P7, P9, P10 y, según el usuario, P11). P3 y P5 no dan cifra. **Fuera del guion** (decisión del
+  usuario).
+
+### 7.3 Ofertas
+
+- P1: «reported offers of as much as $5,000»; P5: el marido rechazó una oferta de la Smithsonian que consideró insuficiente,
+  «claiming he had received other offers as high as $5,500»; P3 (Bogan): «offers in the $5,000+ range».
+- **Conclusión:** D como **ofertas informadas o declaradas**, no como dinero recibido → «Offers reportedly topped five
+  thousand dollars.»
+
+### 7.4 Transferencia al museo y beneficio (frase final)
+
+- P3: «Transaction records… show the Hodges received money only to reimburse them for debts incurred due to the meteorite
+  strike»; «Ann Hodges made no profit and asked for none.»
+- P5: «she donated the meteorite to the Alabama Museum of Natural History» (por 1956); «earned at most only a few hundred
+  dollars from the incident that had made her famous» (cita *Life*, *I've Got a Secret* y la prensa, sin atribuir el dinero).
+- **Matiz nuevo (I):** P3 contiene dos ideas que no encajan del todo con P5:
+  1. hubo un pago del museo, aunque solo para cubrir deudas (P5 dice «donated»);
+  2. Bogan cree, por la correspondencia, que Ann **rechazó** ofertas de 5.000 $ o más para dársela al museo, mientras que el texto
+     de P3 y P5 dicen que, al acabar el pleito, ya no había compradores.
+- **Impacto en el guion:** la v2 dice «went to an Alabama museum» (sin «so», «gave» ni «donated») y «no profit from her
+  meteorite» (alcance: la piedra, según los registros del museo; no los posibles ingresos mediáticos del episodio).
+
+### 7.5 Segundo fragmento
+
+- P3: «The day after she was hit, a farmer, J. McKinney, found a second fragment and soon thereafter sold it to the
+  Smithsonian»; «Officially both pieces are part of the Sylacauga Meteorite».
+- P5: **Julius K. McKinney**, granjero vecino, lo encontró el **1-dic-1954** «in the middle of a dirt road»; lo vendió a la
+  Smithsonian por lo suficiente para una pequeña granja y un coche usado (sin cifra).
+- **Nuevo:** el nombre completo «Julius K. McKinney» pasa de R a **D** (P5 se suma a P7). No se narra.
+- Peso: **3,75 lb** solo en P1 (D, primaria); P3 y P5 no lo dan.
+- **Mulas:** lo respalda el testimonio del propio McKinney publicado en **P1** (primaria), no solo Smithsonian Magazine.
+  Imagen permitida: una mula del carro se espanta y él baja a mirar. Nada de ataques ni comportamientos no descritos.
+- Relación: dos fragmentos del mismo bólido (Sylacauga), destinos distintos: el de Ann en el museo de Alabama; el de McKinney en
+  la Smithsonian (NMNH). La v2 no los mezcla.
+
+### 7.6 Discrepancia menor de nombres
+
+El marido es «Eugene» en P4 y «E. Hulitt» en P1, y «Hewlett» en P5. No se narra.
