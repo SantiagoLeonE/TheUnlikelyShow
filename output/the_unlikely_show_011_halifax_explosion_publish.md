@@ -28,8 +28,9 @@ Claude prepares this package but **does not publish or schedule anything** (CANA
 ### Pinned comment (proposal, YouTube)
 > Nova Scotia still sends Boston a Christmas tree to say thank you for 1917. Did you know where Boston's tree comes from?
 
-(Alternative: "Only a handful of naval officers knew what that ship was carrying. Should ships like that have flown a warning?" —
-avoid it if comments start blaming the victims.)
+(Alternative: "Only a handful of naval officers knew what that ship was carrying. Would you have stayed to watch the fire?" —
+avoid it if comments start blaming the victims.) *(2026-12-05: the earlier alternative, "Should ships like that have flown a
+warning?", was withdrawn because it implies the "no warning flag" claim, which is level R and discarded.)*
 
 ---
 

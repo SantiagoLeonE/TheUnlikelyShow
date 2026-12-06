@@ -1,5 +1,7 @@
 # The Unlikely Show #011 — Halifax Explosion (1917) — SCRIPT v2
 
+> **Nota de estado (2026-12-05):** versión **histórica (v2)**, no usada tal cual. El texto aprobado y producido es la **v3** (`the_unlikely_show_011_halifax_explosion_script_v3.md`). Short #011 aprobado por el usuario el 2026-12-05.
+
 ## 1. Estado
 
 - **Propuesta v2, pendiente de aprobación del usuario** (2026-12-04). El hook definitivo también queda pendiente.

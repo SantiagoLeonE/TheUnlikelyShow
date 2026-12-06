@@ -6,8 +6,8 @@
   portadas `HalifaxCover`, kit LV-1 copiado literalmente en `src/lv1/` (sumas de los originales en `src/lv1/ORIGEN_LV1.sha256`;
   `piloto_visual/` intacto).
 - **Guion:** v3 aprobado por el usuario (2026-12-05), 110 palabras. Historia de la ruta editorial #011 (I-029).
-- **Voz:** conector ElevenCreative, Brad (`Dslrhjl3ZpzrctukrQSN`), `eleven_v4`, **una generación** (682 créditos de la cuenta
-  nueva: quedan ≈ 9.318 de 10.000), **sin editar**.
+- **Voz:** conector ElevenCreative, Brad (`Dslrhjl3ZpzrctukrQSN`), `eleven_v4`, **una generación** (682 créditos **informados por la
+  generación**; el «quedan ≈ 9.318» era un **cálculo**, no un dato de la cuenta — ver §12b), **sin editar**.
 - **Publicación:** no publicado ni programado. Plan gratuito → **no monetizar**, «| elevenlabs.io». YouTube 12:00 / TikTok 15:00 (Bogotá).
 - **Escucha:** Claude no oye; la escucha final de voz y mezcla es del usuario.
 
@@ -41,10 +41,11 @@
 | Sonoridad / pico real (MP4) | **−14,3 LUFS / −2,2 dBTP**, LRA 2,8 LU | −14 / ≤ −1 |
 | Música / ambiente / efectos bajo la voz | 16,0 / 17,7 / 15,2 dB | 12–18 / ~17 / 12–16 |
 | Celular (HP 250 Hz, mono) | música 18,0 dB bajo la voz | ≤ 18 (justo) |
-| Margen mínimo por palabra | **8,7 dB** (mediana 13,6) | ≥ 6 → **cumplido** (#010: 5,6) |
+| Margen mínimo por palabra | **8,7 dB** (mediana 13,6) con la ventana de la palabra; **6,9 dB** (mediana 12,8) con la ventana de 400 ms de `_mix_report.json` | ≥ 6 → **cumplido con los dos métodos** (#010: 5,6, mismo método que 8,7) |
 | Continuidad del fondo | **0 interrupciones**; caída media en pausas −0,7 dB | 0 |
+| *Nota (2026-12-05)* | **−2,2 dBTP es el MP4** (AAC); el WAV antes de codificar da −2,6 (`_mix_report.json`). Los márgenes se miden sobre las pistas WAV con dos algoritmos distintos. Ver `output/the_unlikely_show_011_halifax_explosion_audio_reconciliation.md` | — |
 | Explosión | en el hueco sin voz de 0,74 s tras «watched.» (X21); ataque a nivel completo ahí, cola protegida | ninguna palabra tapada |
-| Silencio musical declarado | «Nearly two thousand people died.» (viento y fuego lejano siguen) | 1 |
+| Silencio musical declarado | «Nearly two thousand people died.» (viento y fuego lejano siguen); un solo recurso, cuyos dos bordes son las dos pausas marcadas `declared_silence` en `_audio_qa.json` (después de «miles.» y de «died.») | 1 |
 
 ## 4. Imagen, personajes y cámara
 
@@ -159,4 +160,41 @@ Mirar también la saturación en el celular. YouTube: VidIQ (`_vidiq_brief.md`).
 
 ## 12. Revisión humana del usuario
 
-(pendiente)
+**2026-12-05 — Short #011 APROBADO por el usuario.**
+
+Lo que dijo:
+- La animación de personajes es una **mejora notable** frente a los Shorts anteriores.
+- **LV-1 tiene mucho potencial** para la producción del canal.
+- **Las narices de los personajes sobresalen demasiado.** Propone estudiar una reducción moderada en los próximos diseños.
+  Queda como **propuesta visual pendiente de evaluación**, no como regla (memoria §7, propuesta 25). No cambia LV-1 ni E0/E1.
+- El resultado general queda aprobado.
+
+Lo que **no** consta:
+- **No hay confirmación explícita** de que el usuario escuchara en el celular cada punto de §11: la explosión después de
+  «watched.», el silencio musical, el tren y el aplauso.
+- Esa escucha detallada sigue **sin confirmar**. La aprobación general del Short no la sustituye.
+
+Sigue pendiente:
+- Título, descripción y etiquetas con VidIQ.
+- La publicación, que hace el usuario. Sin monetizar.
+
+## 12b. Créditos de ElevenLabs (auditoría, 2026-12-05)
+
+| Dato | Valor | Tipo |
+|---|---|---|
+| Coste informado por el flujo de generación del #011 (una sola generación) | 682 créditos | informado por la generación |
+| `account_get_usage` justo después de generar (2026-12-05) | `character_count` 0 / 10.000; renovación 2027-01-04 | dato de la cuenta |
+| `account_get_usage` antes del #012 (2026-12-05, tras el cierre) | `character_count` **0** / 10.000; renovación `1799084674` = 2027-01-04; plan gratuito; sin excedente | dato de la cuenta |
+| «Quedan ≈ 9.318» (auditoría e historial) | 10.000 − 682 | **estimación**, no confirmada |
+
+**Discrepancia pendiente:**
+- El contador de la cuenta no refleja los 682 créditos.
+- Lo único que cambió con la generación es la fecha de renovación: antes daba una fecha pasada (2025-04-04) y ahora da
+  2027-01-04. Eso indica que el periodo mensual empezó con la primera generación.
+- Hipótesis sin comprobar:
+  - las generaciones del flujo «Creative» se descuentan de otra bolsa;
+  - o el contador `character_count` no las incluye.
+- **Para el #012:**
+  - Planificar como si quedaran **9.318** (el caso prudente) y no 10.000.
+  - Consultar el contador otra vez antes de generar y anotar los dos valores.
+  - No se generó ninguna voz en esta tarea.

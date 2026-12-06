@@ -1,6 +1,14 @@
 # The Unlikely Show #011 — Halifax Explosion (1917) — SCRIPT v3
 
-## 1. Estado
+## 0. Estado final (nota añadida el 2026-12-05, después de la producción)
+
+- **v3 APROBADA por el usuario y USADA en la producción** del MP4 definitivo
+  `the_unlikely_show_011_halifax_explosion.mp4` (sha256 `ca027c03…f479`); narración de Brad generada una vez desde este texto.
+- **Short #011 aprobado por el usuario el 2026-12-05** (auditoría §12).
+- v1 (`…_script.md`) y v2 (`…_script_v2.md`) quedan como **versiones históricas**, no se usaron tal cual.
+- La sección 1 de abajo conserva el estado con el que se escribió esta versión (antes de la aprobación).
+
+## 1. Estado (al redactar la v3, antes de la aprobación)
 
 - **Propuesta v3, pendiente de aprobación del usuario** (2026-12-05).
 - Historia **aprobada para el #011** (`RUTA_EDITORIAL_SHORTS_011_020.md`).

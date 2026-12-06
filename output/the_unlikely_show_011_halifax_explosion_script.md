@@ -1,5 +1,7 @@
 # The Unlikely Show #011 — Halifax Explosion (1917) — SCRIPT v1 (proposal, awaiting the user's approval)
 
+> **Nota de estado (2026-12-05):** versión **histórica (v1)**, no usada tal cual. El texto aprobado y producido es la **v3** (`the_unlikely_show_011_halifax_explosion_script_v3.md`). Short #011 aprobado por el usuario el 2026-12-05.
+
 - **Status:** proposal for review (2026-12-04). The story is **not yet assigned** to #011 (the user decides).
 - **No voice generated, 0 credits spent.** ElevenLabs account verified read-only: 0 / 10,000 used (see the preproduction report §3).
 - Research: `../INVESTIGACION_011_HALIFAX_EXPLOSION.md` · Preproduction: `the_unlikely_show_011_preproduction.md`.

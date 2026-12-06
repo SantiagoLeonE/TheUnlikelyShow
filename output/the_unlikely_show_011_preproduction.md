@@ -1,6 +1,12 @@
 # The Unlikely Show #011 — Informe de preproducción (fase 1)
 
-- **Fecha:** 2026-12-04. **Estado:** propuesta para revisión. **Nada generado, renderizado, publicado ni confirmado en git.**
+> **Estado final (nota añadida el 2026-12-05):** el usuario aprobó la ruta editorial (2026-12-04) que **asignó Halifax al #011**;
+> el guion pasó por v2 y v3, la **v3 se aprobó y se produjo** (`the_unlikely_show_011_halifax_explosion.mp4`) y el Short fue
+> **aprobado por el usuario el 2026-12-05**. Lo de abajo es el informe de la fase 1 tal como se entregó. Las afirmaciones
+> «slow», «bump», «barely moving», «sin bandera de advertencia» y «gritos no oídos» quedaron **descartadas** (ver la nota de
+> `../INVESTIGACION_011_HALIFAX_EXPLOSION.md`).
+
+- **Fecha:** 2026-12-04. **Estado (en la fase 1):** propuesta para revisión. **Nada generado, renderizado, publicado ni confirmado en git.**
 - **Historia recomendada:** Halifax Explosion (I-029) — **no asignada**: la decisión es del usuario; `REGISTRO_DE_IDEAS.md` sin cambios.
 - Documentos: `../INVESTIGACION_011_HALIFAX_EXPLOSION.md` · `the_unlikely_show_011_halifax_explosion_script.md`.
 

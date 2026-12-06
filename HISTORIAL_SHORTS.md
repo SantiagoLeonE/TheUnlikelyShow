@@ -16,7 +16,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 008 | This Plane Vanished in 1947. The Mountain Gave It Back. | Star Dust, BSAA CS-59, Andes, 2 ago 1947 (aviación / misterio) | 2026-11-26 | 46,3 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 7,8 / 10 | [SHORT_008](AUDITORIAS/SHORT_008_AUDITORIA.md) |
 | 009 | (título: PENDING VIDiQ) — «A WHOLE LAKE DOWN THE DRAIN» | Lake Peigneur, Jefferson Island, Luisiana, 20 nov 1980 (desastre / geología) | 2026-11-30 | 48,7 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_009](AUDITORIAS/SHORT_009_AUDITORIA.md) |
 | 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
-| 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
+| 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 
 ---
 
@@ -338,7 +338,14 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   voz 6,5 · mezcla 8 · efectos 7,5 · música 7 · subtítulos 8 · técnica 9 → **8,1**.
 - **Lo mejor:** el remolino del cuadro 0; la galería inundada (girarse → ver el agua → huir); la cascada en el cráter.
 - **Lo peor:** voz lenta; posible mala pronunciación de «Peigneur»; personas pequeñas en dos planos abiertos; saturación baja.
-- **Pendiente:** escucha del usuario; título/descripción/etiquetas con VidIQ; publicación por el usuario (sin monetizar).
+- **Revisión del usuario (2026-12-05): APROBADO.**
+  - Animación de personajes: mejora notable.
+  - LV-1: mucho potencial.
+  - Pide estudiar narices **menos prominentes**. Es una propuesta pendiente, no una regla (memoria §7, n.º 25).
+  - No hay confirmación explícita de la escucha en el celular punto por punto.
+- **Audio:** −2,2 dBTP es el MP4 y −2,6 el WAV. El margen mínimo es 8,7 dB con la ventana de la palabra y 6,9 dB con la de
+  400 ms (`output/…_audio_reconciliation.md`).
+- **Pendiente:** título, descripción y etiquetas con VidIQ; publicación por el usuario (sin monetizar).
 
 ## #010 — Poon Lim (2026-12-01)
 
@@ -378,7 +385,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   composiciones `Halifax` y `HalifaxCover`); kit LV-1 copiado en `src/lv1/`; lanzador `RENDERIZAR_TUS011.bat`; fotos rápidas
   `scripts/stills_011.mjs`; sonido `sonido/*_011.py`.
 - **Investigación:** `INVESTIGACION_011_HALIFAX_EXPLOSION.md` (+ verificaciones de v2/v3 en los guiones).
-- **Voz:** Brad, `eleven_v4`, conector MCP (cuenta nueva), **una generación** (682 créditos; quedan ≈ 9.318), **sin editar** (49,7 s, 2,23 p/s).
+- **Voz:** Brad, `eleven_v4`, conector MCP (cuenta nueva), **una generación** (682 créditos informados por el flujo; la cuenta sigue mostrando 0 usados: ≈ 9.318 es una estimación, ver auditoría §12b), **sin editar** (49,7 s, 2,23 p/s).
 - **Nuevo:** LV-1 nativo en Remotion (SVG por capas con paralaje + rig LV-1); 14 personajes nuevos con el sistema LV-1; render de
   1.497 cuadros en 2 min; 0 saltos de pose; explosión en el hueco sin voz con el ataque a nivel completo (X21) y margen mínimo 8,7 dB.
 - **Puntuaciones:** hook 8,5 · rigor 9,5 · narrativa 8,5 · visual 7,5 · engagement 8 · personajes 8 · cámara 8 · entornos 7,5 ·

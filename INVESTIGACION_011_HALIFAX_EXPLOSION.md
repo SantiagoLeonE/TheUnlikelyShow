@@ -1,6 +1,17 @@
 # Investigación — candidata al Short #011 · Halifax Explosion (6-dic-1917)
 
-- **Estado:** investigación de preproducción (2026-12-04). **No asignada al #011**: la elección es del usuario.
+> **Estado final (nota añadida el 2026-12-05):** la historia fue **asignada al #011** por la ruta editorial aprobada
+> (2026-12-04) y **producida** con el guion **v3** (`output/the_unlikely_show_011_halifax_explosion_script_v3.md`); el Short
+> fue **aprobado por el usuario el 2026-12-05**. Este documento conserva el estado con el que se escribió.
+>
+> **⚠ Afirmaciones DESCARTADAS — no usadas en el guion final ni en el material de publicación; no reutilizar:**
+> - «slow», «bump», «barely moving», «a un nudo» (velocidad del choque) → nivel R; sin fuente institucional leída.
+> - «no llevaba bandera roja / de advertencia» → nivel R (solo fuentes secundarias).
+> - «gritos de aviso de la tripulación que no se oyeron o no se entendieron» → nivel R.
+> - (también fuera del guion: «la mayor explosión antes de las armas nucleares» como hecho independiente; es un título de Guinness).
+> Lo que sí se usó está en la tabla de verificación de la v3 (§ hechos) y en `AUDITORIAS/SHORT_011_AUDITORIA.md`.
+
+- **Estado (al redactar):** investigación de preproducción (2026-12-04). **No asignada al #011**: la elección es del usuario.
   El registro (`REGISTRO_DE_IDEAS.md`, I-029) no se ha modificado.
 - **Comparación con las otras dos reservadas** (I-030 Okene, I-031 Flight 19): `output/the_unlikely_show_011_preproduction.md` §4.
 - **Niveles:** **D** documentado · **R** repetido, poco demostrado · **I** incierto · **M** mito o exageración.

@@ -309,6 +309,19 @@ Tras #010 (propuestas de Claude, **pendientes de aprobación**; no se aplican co
 23. **Respaldo del código fuente de `shorts-caricatura/`** fuera de `.gitignore` (sin `node_modules`/`out`) o en otro repositorio. Evidencia: #010 (OBS-1, el código casi se pierde).
 24. **Narración sin editar cuando la toma cumple** (duración ≤ 50 s y pausas 0,4–0,6 s entre frases). Evidencia: #010 (OBS-1).
 
+Tras #011 (observación del USUARIO, 2026-12-05; **propuesta visual pendiente de evaluación**, no es regla ni cambia LV-1):
+25. **Narices menos prominentes.** El usuario aprobó el #011, pero las narices de los personajes le parecen demasiado grandes.
+    - **Evaluación prevista en el #012:** una sola hoja comparativa, variante A (nariz LV-1 actual) contra variante B (nariz
+      moderadamente menos prominente). Todo lo demás queda igual: cabeza, ojos, boca, contorno, paleta, cuerpo, vestuario y
+      expresiones.
+    - **Sin aprobación expresa del usuario:** la variante B no entra en producción, y no se tocan E0, E1 ni el kit LV-1 congelado.
+    - Si se aprueba, se aplica como parámetro del personaje en la copia de producción, documentado como posible LV-1.1 o LV-2.
+    - Evidencia: #011 (OBS-1, opinión del usuario).
+26. **Dos medidas del margen por palabra y el pico medido en el MP4.**
+    - Los informes deben decir siempre la etapa (WAV o MP4) y el método del margen: ventana de 400 ms o ventana de la palabra.
+    - Las comparaciones entre Shorts solo valen con el mismo método.
+    - Evidencia: #011 (OBS-1; reconciliación `output/the_unlikely_show_011_halifax_explosion_audio_reconciliation.md`).
+
 ## 7b. Mapa editorial aprobado (decisión del usuario, 2026-11-23)
 
 **Identidad editorial:** **"Wait… this actually happened?"** — historias reales y verificables, sorprendentes o
@@ -341,6 +354,14 @@ efectos sutiles y breves (nivel #004), la voz siempre dominante.
 Ninguno.
 
 ## Registro de cambios
+
+- 2026-12-05 (cierre #011) — Revisión humana del #011: **aprobado por el usuario**. Mejora notable en la animación de personajes;
+  el usuario ve potencial en LV-1; las narices le parecen demasiado prominentes → propuesta 25 (pendiente, comparación A/B en el #012).
+  Reconciliación del audio del #011: −2,2 dBTP es el MP4 y −2,6 el WAV; margen mínimo 8,7 dB (ventana de la palabra) frente a
+  6,9 dB (400 ms) → propuesta 26.
+  Créditos de ElevenLabs: el contador de la cuenta sigue en 0 tras la generación de 682 créditos; se planifica de forma prudente
+  (auditoría #011 §12b).
+  Sin reglas nuevas.
 
 - 2026-12-05 — Incorpora #011 (`AUDITORIAS/SHORT_011_AUDITORIA.md`, 8,1/10), **primer Short en el lenguaje visual LV-1** (E16):
   X7, X13 (PATRÓN-5), X18 (PATRÓN-7), X21 (PATRÓN-3), X22 (PATRÓN-4), X23, X26, X27, X33 (PATRÓN-4), X34 (PATRÓN-3) con datos de #011;
