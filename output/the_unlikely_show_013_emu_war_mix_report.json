@@ -1,0 +1,85 @@
+{
+ "master_lufs": -14.3,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -18.0,
+ "limiter_max_gr_db": -0.74,
+ "voice_speech_lufs": -14.0,
+ "below_voice_db_fullband": {
+  "music": 16.1,
+  "ambience": 17.7,
+  "sfx": 15.6
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 18.0,
+  "ambience": 20.2,
+  "sfx": 20.8
+ },
+ "word_margin_db": {
+  "median": 12.8,
+  "p10": 8.6,
+  "min": 7.0,
+  "worst": [
+   [
+    "the",
+    7.0
+   ],
+   [
+    "War.\"",
+    7.5
+   ],
+   [
+    "birds\u2026",
+    8.0
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 15,
+  "150-250": 21,
+  "250-4k": 53,
+  ">4k": 11
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   9.4
+  ],
+  [
+   "dry spell",
+   12.6
+  ],
+  [
+   "rifles",
+   13.6
+  ],
+  [
+   "request/army/pay",
+   12.6
+  ],
+  [
+   "guns open fire",
+   13.9
+  ],
+  [
+   "press/withdrawn",
+   13.7
+  ],
+  [
+   "protest/back",
+   12.1
+  ],
+  [
+   "parliament",
+   13.5
+  ],
+  [
+   "bullet bill",
+   14.8
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

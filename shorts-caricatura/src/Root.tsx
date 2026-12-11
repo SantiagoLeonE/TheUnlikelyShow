@@ -36,6 +36,9 @@ import { PoonLimCover } from "./videos/poonlim/PoonLimCover";
 import { HodgesShort } from "./videos/hodges/Hodges";
 import { HodgesCover } from "./videos/hodges/HodgesCover";
 import { TOTAL as TOTAL_012 } from "./videos/hodges/timing";
+import { TOTAL as TOTAL_013 } from "./videos/emu/timing";
+import { EmuWarShort } from "./videos/emu/EmuWar";
+import { EmuWarCover } from "./videos/emu/EmuWarCover";
 // Registra cada short nuevo aqui, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -68,6 +71,8 @@ export const Root: React.FC = () => (
     <Composition id="HalifaxCover" component={HalifaxCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ variant: "A" }} />
     <Composition id="Hodges" component={HodgesShort} durationInFrames={TOTAL_012} fps={30} width={1080} height={1920} />
     <Composition id="HodgesCover" component={HodgesCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ variant: "A" }} />
+    <Composition id="EmuWar" component={EmuWarShort} durationInFrames={TOTAL_013} fps={30} width={1080} height={1920} />
+    <Composition id="EmuWarCover" component={EmuWarCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ variant: "A" }} />
     <Composition id="Gimli" component={GimliShort} durationInFrames={TOTAL_003} fps={FPS} width={1080} height={1920} />
   </>
 );

@@ -18,7 +18,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 | 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado, APROBADO y PUBLICADO por el usuario** (plataforma y fecha no registradas), auditado; sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
-| 013 | (en guion) | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento) | 2026-12-11 (fase 1) | — | **guion V1 + nariz C en revisión**; sin voz ni producción | — | — |
+| 013 | (título: PENDING VIDiQ) — «MACHINE GUNS VS. EMUS» | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento); LV-1 + **nariz C** | 2026-12-11 | 45,1 s | **producido, pendiente de revisión del usuario**; no publicado, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_013](AUDITORIAS/SHORT_013_AUDITORIA.md) |
 
 ---
 
@@ -437,4 +437,19 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   Johnson 2006 no accesibles desde aquí), `output/the_unlikely_show_013_emu_war_preproduction.md`,
   `output/the_unlikely_show_013_emu_war_script_v1.md` (111 palabras, hook H2 29/30), propuesta de nariz C
   (`output/the_unlikely_show_013_nose_refinement_sheet.png` + `_notes.md`; estudio en `shorts-caricatura/src/videos/emu/nose_study/`).
-- **Sin voz, sin créditos, sin producción.** Pendiente: revisión del usuario del guion V1 y de la nariz C (una sola ronda).
+- **Fase 1 (histórico):** sin voz ni producción; revisión del guion V1 y de la nariz C.
+- **Producción (2026-12-11, aprobada por el usuario: guion V2 + nariz C):** `output/the_unlikely_show_013_emu_war.mp4` (45,1 s, 1.354 cuadros,
+  sha `52c54d95…`) + `_script_v2.md`, `_narration_raw_elevenlabs.mp3`, `_narration.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`,
+  `_audio_qa.json`, `_camera_measure.json`, `_stems/`, `_qa.md`, `_cover(.png/.jpg)`, `_cover_ALT(.png/.jpg)`, `_cover_notes.md`, `_cover_check.jpg`,
+  `_publish.md`, `the_unlikely_show_013_vidiq_brief.md`, `the_unlikely_show_013_visual_decisions.md`, hojas `_cast_sheet.png`, `_emu_sheet.png`, `_props_sheet.png`.
+- **Fuente editable:** `shorts-caricatura/src/videos/emu/` (`scene.mjs`, `people.mjs`, `poses.mjs`, `sets.mjs`, `cover.mjs`, `castsheet.mjs`;
+  composiciones `EmuWar` y `EmuWarCover`); lanzador `RENDERIZAR_TUS013.bat`; fotos `scripts/stills_013.mjs`; sonido `sonido/*_013.py`.
+- **Voz:** Brad, `eleven_v4`, conector, **una generación** (666 créditos; contador 584 → 1.250), sin editar (44,8 s, 2,38 p/s).
+- **Nuevo:** nariz C en todos los personajes (candidata LV-1.1, solo este Short); emú articulado (comer, alerta, paso, carrera,
+  dispersión); módulo de poses de cuerpo completo (rodilla, apuntar, cargar entre dos, contar, anotar, señalar con el cuerpo); el camión
+  como hilo visual; ráfaga en el hueco tras «fire…» con silencio musical declarado; cámara 89 %.
+- **Puntuaciones:** hook 8 · rigor 9,5 · narrativa 8,5 · visual 7,5 · engagement 8 · personajes 8 · cámara 8 · entornos 7,5 · voz 7,5 ·
+  mezcla 8,5 · efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,1**.
+- **Lo mejor:** el repertorio de acciones; la ráfaga con silencio y polvo; el rigor del remate «£24?».
+- **Lo peor:** tercio inferior amplio en exteriores; emús algo rígidos; «birds» a 2,16 s.
+- **Pendiente:** revisión del usuario (incluida la nariz C en movimiento); VidIQ; publicación por el usuario (sin monetizar).
