@@ -162,7 +162,18 @@ Nota (propuesta 26): se informan la etapa (MP4 y WAV) y los dos métodos del mar
 
 ## 12. Revisión humana del usuario
 
-Pendiente. Puntos para su escucha y visionado:
+**Actualización 2026-12-11 — cierre del #012 (la nota 8,1/10 y las mediciones de arriba no cambian):**
+- El usuario **aprobó** el Short y **lo publicó**. Plataforma y fecha de publicación: no registradas.
+- Valoración del usuario: resultado **muy bueno**; la evolución visual es positiva, pero quedan aspectos por mejorar.
+- No consta una escucha individual de cada punto de audio de abajo; la aprobación es del Short completo.
+- **Narices:** la variante **A** (la del vídeo) **no le satisface**: siguen siendo demasiado grandes y estrambóticas. La **B no está
+  aprobada**. Se pide una nariz claramente más sutil → propuesta **C** en el #013 (`output/the_unlikely_show_013_nose_refinement_sheet.png`).
+- **Animación y personajes:** quiere seguir mejorando repertorio de acciones, movimiento de cuerpo completo, gestos y expresiones,
+  interacción con objetos, anatomía y proporciones, secundarios, naturalidad de posturas, iluminación, riqueza de escenarios,
+  transiciones, cámara y calidad del hook (coincide con §6.1 y §6.4).
+- Integridad verificada el 2026-12-11: sha256 del MP4 = `cc983c79…41a1` (igual que arriba); E0/E1 y el kit LV-1 intactos.
+
+Texto original (2026-12-06) — Pendiente. Puntos para su escucha y visionado:
 1. voz y ritmo (2,6 p/s);
 2. golpes del gancho y del corte de la casa bajo las palabras;
 3. flashes;

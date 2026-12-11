@@ -5,8 +5,8 @@ anteriores. Es corta a propósito: los detalles y las mediciones están en `AUDI
 (idioma, estilo, formato, mezcla base, flujo) están en
 `.claude/skills/shorts-animados-3d/CANAL_THE_UNLIKELY_SHOW.md`; este archivo no las repite, las complementa.
 
-- **Última actualización:** 2026-12-05, después de la auditoría del Short #011 (primer Short en LV-1).
-- **Shorts incluidos:** #001–#011.
+- **Última actualización:** 2026-12-11, cierre del #012 (aprobado y publicado por el usuario) y fase 1 del #013.
+- **Shorts incluidos:** #001–#012.
 
 ---
 
@@ -326,10 +326,26 @@ Tras #011 (observación del USUARIO, 2026-12-05; **propuesta visual pendiente de
     - **2026-12-06 (#012):** hoja A/B entregada (`output/the_unlikely_show_012_nose_AB_sheet.png`; Ann, marido, casera, abogado,
       aviador y granjero en ¾, frente y otra expresión). La B escala la misma pieza ~0,8 sobre su raíz, solo en la copia de
       producción de `people.mjs` (opción `noseB`). El #012 usa la **A**. Pendiente de la decisión del usuario.
+    - **2026-12-11 (cierre #012):** el usuario dice que la **A** sigue siendo demasiado grande y estrambótica y **no aprueba la B**;
+      pide una nariz claramente más sutil. Evidencia: **PATRÓN-2** (#011 y #012, opinión del usuario). Sigue sin ser regla.
+    - **2026-12-11 (#013, fase 1):** propuesta **C** (`output/the_unlikely_show_013_nose_refinement_sheet.png` + `_notes.md`): dibujo
+      nuevo, no un escalado — puente que empieza bajo los ojos, ~0,4 del área de A de frente y en 3/4, proyección de perfil ~0,4,
+      fosas simplificadas, color mezclado 45 % hacia la piel, contorno interior más fino. Estudio aislado en
+      `shorts-caricatura/src/videos/emu/nose_study/`. **No se usa hasta que el usuario la apruebe**; si se aprueba, candidata a
+      LV-1.1 (solo la nariz), sin tocar LV-1.
 26. **Dos medidas del margen por palabra y el pico medido en el MP4.**
     - Los informes deben decir siempre la etapa (WAV o MP4) y el método del margen: ventana de 400 ms o ventana de la palabra.
     - Las comparaciones entre Shorts solo valen con el mismo método.
     - Evidencia: #011 (OBS-1; reconciliación `output/the_unlikely_show_011_halifax_explosion_audio_reconciliation.md`).
+
+Tras el cierre de #012 (observaciones del USUARIO, 2026-12-11; **no son reglas**, nivel indicado):
+27. **Repertorio de acciones y cuerpo completo.** El usuario quiere más acciones, movimiento de cuerpo completo, gestos y expresiones,
+    interacción con objetos, naturalidad de posturas y secundarios con movimiento propio. La auditoría #012 §6.1 ya lo señalaba
+    (grupos de pie que gesticulan con un brazo). Evidencia: **PATRÓN-2** (auditorías #011 §6 y #012 §6 + opinión del usuario).
+    Aplicación en #013: lista de acciones nuevas en la preproducción §11 (carrera de animales, rodilla en tierra, bajar de un
+    vehículo, cargar entre dos, apuntar, contar dinero, protesta con acciones distintas).
+28. **Anatomía y proporciones, iluminación, riqueza de escenarios, transiciones, cámara y hook**: el usuario pide seguir mejorándolos.
+    Evidencia: OBS-1 (opinión del usuario tras #012; sin defecto medido concreto). Se revisarán en la auditoría #013 con fotos.
 
 ## 7b. Mapa editorial aprobado (decisión del usuario, 2026-11-23)
 
@@ -363,6 +379,11 @@ efectos sutiles y breves (nivel #004), la voz siempre dominante.
 Ninguno.
 
 ## Registro de cambios
+
+- 2026-12-11 — **Cierre del #012:** aprobado y **publicado por el usuario** (plataforma y fecha no registradas; resultado «muy bueno»;
+  la nota 8,1/10 y las mediciones no cambian; MP4 verificado sin cambios). Propuesta 25 (narices) → PATRÓN-2: la A no satisface y la B
+  no se aprueba; propuesta C en el #013. Observaciones del usuario 27 (repertorio de acciones, PATRÓN-2) y 28 (iluminación, escenarios,
+  transiciones, cámara, hook; OBS-1). Fase 1 del #013 (investigación, guion V1, nariz C). Sin reglas nuevas.
 
 - 2026-12-06 — Incorpora #012 (`AUDITORIAS/SHORT_012_AUDITORIA.md`, 8,1/10), segundo Short en LV-1: X40 (LV-1 nativo en Remotion)
   y X41 (precisión y empuje de la cámara) → PATRÓN-2 (#011 + #012: render de ~2 min, cámara 84,2 % / 84,1 %); X42–X45 nuevos

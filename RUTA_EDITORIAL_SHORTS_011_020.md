@@ -22,8 +22,8 @@
 | Short | Historia | ID | Categoría | Estado (2026-12-04) |
 |---|---|---|---|---|
 | #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | **producida y aprobada por el usuario** (2026-12-05; guion v3; 8,1/10; no publicada) |
-| #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **producida** (2026-12-06; guion V2 revisado aprobado; escucha del usuario pendiente) |
-| #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | seleccionada; sin investigar |
+| #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **producida, aprobada y publicada por el usuario** (2026-12-06; guion V2 revisado; 8,1/10; plataforma y fecha no registradas) |
+| #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **en guion** (2026-12-11: investigación + guion V1 + nariz C en revisión) |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | seleccionada; sin investigar |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | seleccionada; sin investigar |
 | #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | seleccionada; sin investigar |
@@ -86,7 +86,7 @@ investigación de cada Short.
 9. **Diferencia:** historia doméstica y cercana después de un desastre a gran escala; ciencia desde un objeto pequeño.
 10. **Fuentes por investigar:** Encyclopedia of Alabama; Alabama Museum of Natural History (custodio del meteorito);
     prensa de 1954; publicaciones de meteorítica.
-11. **Estado:** **producida** (2026-12-06): guion V2 revisado aprobado por el usuario, `output/the_unlikely_show_012_ann_hodges.mp4` (40,1 s), auditoría `AUDITORIAS/SHORT_012_AUDITORIA.md` (8,1/10); escucha del usuario, VidIQ y publicación pendientes. Investigación: `INVESTIGACION_012_ANN_HODGES.md`.
+11. **Estado:** **producida, aprobada y publicada por el usuario** (producida 2026-12-06; cierre registrado 2026-12-11): guion V2 revisado, `output/the_unlikely_show_012_ann_hodges.mp4` (40,1 s), auditoría `AUDITORIAS/SHORT_012_AUDITORIA.md` (8,1/10). Plataforma y fecha de publicación no registradas. Investigación: `INVESTIGACION_012_ANN_HODGES.md`.
 12. **Riesgos:**
     - El registro la llama «el único caso documentado de una persona golpeada por un meteorito»: es un superlativo que debe
       verificarse antes de usarlo.
@@ -107,7 +107,10 @@ investigación de cada Short.
 9. **Diferencia:** primera historia con animales como protagonistas desde #007; tono más ligero.
 10. **Fuentes por investigar:** Australian War Memorial; National Archives of Australia; Hansard (debates parlamentarios
     de 1932); prensa australiana de la época (Trove); estudios históricos.
-11. **Estado:** seleccionada — ruta editorial #013; sin investigar.
+11. **Estado:** **en guion** (2026-12-11) — investigación `INVESTIGACION_013_EMU_WAR.md`, preproducción `output/the_unlikely_show_013_emu_war_preproduction.md`,
+    guion V1 `output/the_unlikely_show_013_emu_war_script_v1.md` (hook elegido: «Australia sent machine guns to fight birds… then pulled them
+    out, and sent them back.»), propuesta de nariz C. Pendiente de la revisión del usuario. El hook de referencia («The birds won») se
+    descartó como hecho: es una interpretación (nivel M).
 12. **Riesgos:**
     - Separar el apodo popular de «guerra» de una operación limitada de control.
     - Las cifras de munición y de emús abatidos varían entre fuentes.
@@ -286,3 +289,4 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | 2026-12-05 | Estado: #011 producido (sin cambio de historias ni de orden) | — |
 | 2026-12-05 | Estado: #011 aprobado por el usuario; #012 investigado, guion v1 en revisión (sin cambio de historias ni de orden) | usuario / — |
 | 2026-12-06 | Estado: #012 producido con el guion V2 revisado aprobado (sin cambio de historias ni de orden); sigue el #013 | usuario / — |
+| 2026-12-11 | Estado: #012 aprobado y publicado por el usuario; #013 investigado, guion V1 en revisión (sin cambio de historias ni de orden) | usuario / — |

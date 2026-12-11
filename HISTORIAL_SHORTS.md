@@ -17,7 +17,8 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 009 | (título: PENDING VIDiQ) — «A WHOLE LAKE DOWN THE DRAIN» | Lake Peigneur, Jefferson Island, Luisiana, 20 nov 1980 (desastre / geología) | 2026-11-30 | 48,7 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_009](AUDITORIAS/SHORT_009_AUDITORIA.md) |
 | 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
-| 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito); escucha del usuario pendiente | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
+| 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado, APROBADO y PUBLICADO por el usuario** (plataforma y fecha no registradas), auditado; sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
+| 013 | (en guion) | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento) | 2026-12-11 (fase 1) | — | **guion V1 + nariz C en revisión**; sin voz ni producción | — | — |
 
 ---
 
@@ -421,5 +422,19 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   voz 7,5 · mezcla 8,5 · efectos 7 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,1**.
 - **Lo mejor:** el techo que estalla en el cuadro 0; el fundido del exterior al corte de la casa con la trayectoria; el salón.
 - **Lo peor:** repertorio corto de acciones (grupos de pie); golpes bajo las palabras (efectos a 16,3 dB); narices aún prominentes.
-- **Pendiente:** escucha del usuario; decisión sobre la hoja A/B de narices; título/descripción/etiquetas con VidIQ; publicación
+- **Cierre (2026-12-11):** el usuario **aprobó y publicó** el #012 y considera el resultado muy bueno; la evolución visual le parece
+  positiva, con margen de mejora. Plataforma y fecha de publicación no registradas. No consta una escucha individual de cada elemento de
+  audio. Narices: la **A** usada en el vídeo **no le satisface** (demasiado grande); la **B** no está aprobada → propuesta **C** en el
+  #013 (`output/the_unlikely_show_013_nose_refinement_sheet.png`). MP4 sin cambios (sha256 `cc983c79…` verificado 2026-12-11).
+- **Pendiente (histórico, 2026-12-06):** escucha del usuario; decisión sobre la hoja A/B de narices; título/descripción/etiquetas con VidIQ; publicación
   por el usuario (sin monetizar).
+
+## #013 — Emu War, Australia Occidental (1932) — EN GUION (fase 1, 2026-12-11)
+
+- **Historia (ruta editorial #013, I-006):** operación de 1932 con tres militares y dos ametralladoras contra los emús del cinturón
+  triguero; retirada tras las críticas de la prensa y regreso tras la protesta de los colonos; el Parlamento la llamó «Emu war».
+- **Fase 1 entregada:** `INVESTIGACION_013_EMU_WAR.md` (Hansard de 8-11, 18-11 y 22-11-1932 y 6-12-1933 leídos; NAA, Trove y
+  Johnson 2006 no accesibles desde aquí), `output/the_unlikely_show_013_emu_war_preproduction.md`,
+  `output/the_unlikely_show_013_emu_war_script_v1.md` (111 palabras, hook H2 29/30), propuesta de nariz C
+  (`output/the_unlikely_show_013_nose_refinement_sheet.png` + `_notes.md`; estudio en `shorts-caricatura/src/videos/emu/nose_study/`).
+- **Sin voz, sin créditos, sin producción.** Pendiente: revisión del usuario del guion V1 y de la nariz C (una sola ronda).
