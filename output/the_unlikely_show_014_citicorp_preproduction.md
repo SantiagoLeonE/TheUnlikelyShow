@@ -1,6 +1,7 @@
 # The Unlikely Show #014 — Citicorp Center — PREPRODUCCIÓN (fase 1)
 
-- **Fecha:** 2026-12-11 · **Ruta:** #014 · I-018 · **Estado:** guion V1 + dirección visual, pendientes de revisión del usuario.
+- **Fecha:** 2026-12-11 · **Ruta:** #014 · I-018 · **Estado (actualizado tras la revisión consolidada):** dirección visual **aprobada en concepto**;
+  nariz C = REGLA E17; **guion V2** (`output/the_unlikely_show_014_citicorp_script_v2.md`) pendiente de aprobación. La tabla §9 sigue al V2 (ver §16).
 - **Documentos:** `INVESTIGACION_014_CITICORP_CENTER.md` · `output/the_unlikely_show_014_citicorp_script_v1.md` ·
   `output/the_unlikely_show_014_face_AC_sheet.png` (rostro A/C del personaje de muestra).
 - **Nada producido:** sin voz, sin créditos, sin personajes finales, sin escenas, sin `Root.tsx`, sin portadas.
@@ -133,3 +134,42 @@ recupera la proyección de A en 3/4 ni en perfil.
 2. **Dirección visual** (tabla §9, escenarios §10, acciones §11).
 3. Alternativa de cierre posible: sustituir la frase de 2019 por el comunicado «there is no danger» (más irónico) — recomiendo mantener 2019.
 4. Opcional: si el usuario puede pegar el texto de Online Ethics o de The New Yorker, se completa la cronología de los estudiantes (no cambia el guion).
+
+---
+
+## 16. Revisión consolidada (2026-12-11) — precisiones sobre la dirección aprobada
+
+### 16.1 Geometría estructural (corregida)
+**Seis módulos estructurales de ocho pisos cada uno**, con arriostramientos diagonales tipo chevrón que transmiten las cargas hacia las cuatro
+columnas centrales de las fachadas y el núcleo. (48 elementos de arriostramiento en seis niveles de ocho, según LeMessurier en *The New Yorker*;
+48 plantas en seis bloques de ocho pisos, según NIST 2019.) La maqueta y el corte usan exactamente esto: 6 módulos apilados sobre las 4 patas +
+núcleo; en cada cara, la V de cada módulo baja hacia la columna central. Nada inventado.
+
+### 16.2 Guion visual al V2
+
+| Frase (V2) | Imagen | Acción | Cámara | Iluminación | Sonido | Fuente |
+|---|---|---|---|---|---|---|
+| «Every night, crews opened office walls inside a brand-new skyscraper.» | **Cuadro 0:** oficina de 1978 de noche; un **panel de pared de yeso retirado** junto al ventanal deja ver una diagonal de acero y su unión atornillada; recinto de contrachapado alrededor; soldador y ayudante | el ayudante sostiene la placa con las dos manos, el soldador baja la careta y suelda; chispas | empuje lento al recinto | soldadura azul (≤ 3 destellos/s, suavizada, X44) + farolas naranjas por la ventana | soldadura, chisporroteo, ciudad lejana | Morgenstern; NIST blog |
+| «By morning, the offices looked normal again.» | **el mismo encuadre** al amanecer: pared cerrada y pintada, escritorio en orden (lámpara, teléfono de disco, carpetas, planta), luz cálida por el ventanal; un empleado entra con su café | cuelga el abrigo, se sienta, enciende la lámpara | misma posición de cámara (rima) con ligera grúa | amanecer cálido | ascensor, pájaros, máquina de escribir lejana | Morgenstern; 99PI |
+| «This is Citicorp Center, New York, 1978.» | exterior: torre plateada con la corona a 45° hacia el sur; Lexington Ave., coches de los 70 y peatones en primer término (tercio inferior lleno, X48) | peatones caminan, un taxi frena | grúa ascendente calle → corona | día | tráfico, viento | LPC |
+| «To leave room for a church, its four main columns stood midway along each side.» | ras de calle: patas centradas, esquina en voladizo sobre St. Peter's; transición a **planta esquemática** (cuadrado con 4 columnas a mitad de lado, núcleo, iglesia en la esquina) | gente sube de la plaza hundida | travelling bajo el voladizo → planta (fundido en continuidad) | sombra fresca bajo el voladizo | eco de plaza | LPC; PBS |
+| «The design called for welded joints, but builders used bolts instead.» | despacho del ingeniero (habitado, foco en la maqueta y el plano): inserto de la unión — en el plano, cordón de soldadura; en la obra, placa con tornillos | el ingeniero compara el plano con una foto de obra; golpea suavemente el plano con el lápiz | empuje al inserto de la unión | lámpara verde cálida + luz de tarde | papel, un tornillo que gira (sutil) | Morgenstern; 99PI |
+| «When its engineer calculated winds hitting the corners… the numbers worried him.» | **corte estructural**: 6 módulos con V; flechas de viento frontal (una cara) y diagonal (dos caras); el ingeniero con la regla de cálculo y papeles; en la pausa, una ráfaga | escribe, se detiene, se quita las gafas/afloja la corbata, mira la maqueta | maqueta → corte en el mismo encuadre | anochece en la ventana | lápiz, ráfaga en la pausa «…», crujido metálico sutil | Morgenstern; LPC; NIST 2020 |
+| «So welders covered more than two hundred bolted joints with steel plates.» | fachada nocturna: varias ventanas con resplandor azul en distintas plantas; dentro, recintos; una placa gruesa sube entre dos operarios; capataz marca una lista | cargar entre dos, sujetar, soldar, marcar | barrido lateral por la fachada + inserto de una unión ya cubierta | noche | soldadura, martillo, montacargas | LPC; PBS; Morgenstern |
+| «Hurricane Ella approached while the repairs were unfinished.» | sala con mapa meteorológico de época: la espiral frente a Cape Hatteras subiendo hacia el norte; teletipo; ingeniero y colega | el colega señala el mapa con todo el brazo; el ingeniero se inclina sobre la mesa | push hacia el mapa | fluorescente frío, ventana gris | teletipo, viento que sube | Morgenstern; NIST blog; IBTrACS |
+| «Then it veered out to sea.» | la espiral gira hacia el Atlántico; fuera, el cielo se abre sobre la torre (**ninguna evacuación**) | hombros que bajan; uno se sienta | grúa de la ventana a la torre | luz que vuelve | el viento cae; respiro | Morgenstern; IBTrACS |
+| «Decades later, a study of a similar tower found that head-on winds could be more demanding.» | despacho contemporáneo cálido: informe impreso con diagrama de viento **0° / 45°** y la etiqueta **«SIMILAR BUILDING MODEL»**; maqueta genérica de torre cuadrada sobre patas; por la ventana, la torre real como referencia | una ingeniera (genérica) gira la maqueta de 45° a 0° y compara con el diagrama | empuje final al diagrama → la torre en la ventana | lámpara + atardecer | teclado, una nota musical abierta | Park et al. 2019 |
+
+### 16.3 Secuencia noche / amanecer
+Misma oficina y mismo encuadre. Noche: panel abierto, contrachapado, soldador y ayudante, diagonal visible, azul de soldadura y luces urbanas.
+Amanecer: zona cerrada y limpia, escritorio en orden, luz cálida, un empleado llega. **Nunca empleados con soldadura activa.**
+
+### 16.4 Coda de 2019
+Una reevaluación técnica, no un experimento histórico: informe, diagrama 0°/45°, maqueta genérica «similar», oficina actual, torre real en la
+ventana. No se insinúa un ensayo con un modelo exacto del Citicorp Center.
+
+### 16.5 Cambios respecto al V1 que afectan a la imagen
+- Sin escena de la llamada del estudiante (el teléfono queda como objeto del despacho, sin acción narrativa).
+- Sin quiosco en huelga (la frase salió del texto hablado).
+- Sin «It» ambiguo: el mapa muestra que es el huracán el que gira.
+- Nariz C en todos los personajes (E17); el resto del rostro sin cambios.

@@ -19,7 +19,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 | 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado, APROBADO y PUBLICADO por el usuario** (plataforma y fecha no registradas), auditado; sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
 | 013 | (título: PENDING VIDiQ) — «MACHINE GUNS VS. EMUS» | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento); LV-1 + **nariz C** | 2026-12-11 | 45,1 s | **producido y APROBADO por el usuario** (2026-12-11); pendiente de publicación (la hará el usuario; fecha sin confirmar); sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_013](AUDITORIAS/SHORT_013_AUDITORIA.md) |
-| 014 | (en guion) | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo) | 2026-12-11 (fase 1) | — | **guion V1 + dirección visual en revisión**; sin voz ni producción | — | — |
+| 014 | (en guion) | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo) | 2026-12-11 (fase 1) | — | **guion V2 en revisión** (dirección visual aprobada en concepto); sin voz ni producción | — | — |
 
 ---
 

@@ -3,7 +3,7 @@
 - **Archivo final:** `output/the_unlikely_show_013_emu_war.mp4` (45,1 s, 1.354 cuadros).
 - **sha256:** `52c54d9538847b102d08abad97af50c373af998ee6188d112ca319e20deffb7e`.
 - **Historia:** ruta editorial #013, idea I-006. **Guion:** V2 aprobado por el usuario (`output/the_unlikely_show_013_emu_war_script_v2.md`); V1 conservada.
-- **Lenguaje visual:** LV-1 con la **nariz C** aprobada solo para este Short (candidata LV-1.1, no estándar del canal).
+- **Lenguaje visual:** LV-1 con la **nariz C** aprobada solo para este Short (candidata LV-1.1, no estándar del canal). *(Nota posterior: estado previo a la decisión del usuario del 2026-12-11 → la C es REGLA E17 desde el #014.)*
 - **Fuente editable:** `shorts-caricatura/src/videos/emu/` (`scene.mjs`, `people.mjs`, `poses.mjs`, `sets.mjs`, `cover.mjs`, `castsheet.mjs`;
   composiciones `EmuWar` y `EmuWarCover`). Lanzador `RENDERIZAR_TUS013.bat`. Fotos `scripts/stills_013.mjs`. Sonido `sonido/*_013.py`.
 - **Estado:** producido y **pendiente de revisión del usuario**. No publicado.

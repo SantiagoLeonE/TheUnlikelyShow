@@ -47,7 +47,7 @@ autorización expresa del usuario.
 | #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | **producida y aprobada por el usuario** (2026-12-05, guion v3, 8,1/10, no publicada) |
 | #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **publicada** por el usuario (aprobada; producida 2026-12-06; plataforma y fecha de publicación no registradas) |
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada** (2026-12-11; 8,1/10; publicación por el usuario pendiente) |
-| #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **en guion** (2026-12-11: investigación + guion V1 en revisión) |
+| #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **en guion** (2026-12-11: guion V2 en revisión; dirección visual aprobada en concepto) |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | seleccionada (sin investigar) |
 | #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | seleccionada (sin investigar) |
 | #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | seleccionada (sin investigar) |

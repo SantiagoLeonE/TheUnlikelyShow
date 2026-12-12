@@ -8,7 +8,7 @@
 - Views used in the Short: 3/4 (most shots), front-facing 3/4 flips, back. The profile view exists only on the comparison sheet.
 - Checked on the cast sheet (`output/the_unlikely_show_013_cast_sheet.png`, X34) and in the final frames at phone size.
 - **Untouched:** `piloto_visual/E0/`, `E1/`, `LENGUAJE_VISUAL_V1_CONGELADO.md`, `CONGELADO_V1.sha256` (re-checked: OK) and the frozen kit
-  copy `shorts-caricatura/src/lv1/` (identical to the originals). LV-1.1 is **not** declared a channel standard.
+  copy `shorts-caricatura/src/lv1/` (identical to the originals). LV-1.1 is **not** declared a channel standard. *(Later note: this was the state before the user's decision of 2026-12-11 — nose C became rule E17 for every Short from #014.)*
 
 ## 2. Period accuracy decisions
 - Soldiers: plain khaki service dress and khaki peaked caps **without badges, ranks or names** (no verified photo of the 1932

@@ -70,7 +70,7 @@ y sin acceso a los ensayos originales, que los vientos de esquina eran **menos**
 | Apoyos | cuatro columnas de 24 pies de lado, **centradas bajo cada fachada**, de más de 100 pies de alto, más un núcleo octogonal de ascensores | D | LPC |
 | Voladizos | 72 pies de la columna a la esquina | D | LPC, PBS |
 | Motivo | la iglesia de St. Peter's ocupaba la esquina; aceptó vender si se construía una iglesia nueva en la misma esquina, sin columnas atravesándola | D | PBS; LPC |
-| Arriostramiento | **ocho niveles de arriostramiento en V (chevrón)**, ocultos tras la fachada lisa; a veces visibles desde dentro | D | LPC |
+| Arriostramiento | **seis módulos estructurales de ocho pisos cada uno** (48 plantas de oficinas), con arriostramientos diagonales tipo chevrón que transmiten las cargas hacia las cuatro columnas centrales de las fachadas y el núcleo; ocultos tras la fachada lisa, a veces visibles desde dentro. LeMessurier describe **48 elementos de arriostramiento en seis niveles de ocho** (Morgenstern 1995, dato aportado en la revisión del usuario); el artículo NIST 2019 describe **48 plantas en seis bloques de ocho pisos** (figura 4: «8-story stacks»). El texto del LPC dice «eight tiers of V-shaped steel bracing»: se interpreta como la altura de cada módulo, no como el número de módulos. | D | LPC; NIST 2019; Morgenstern |
 | Coronación | cortada a **45°, orientada al sur** | D | LPC |
 | Fachada | aluminio anodizado brillante y vidrio reflectante, bandas horizontales | D | LPC, PBS |
 | Amortiguador | **amortiguador de masa sintonizada** en el piso 59: bloque de hormigón de 400 t, 30×30 pies, sobre película de aceite; de los primeros en un rascacielos | D | LPC, PBS |
@@ -79,7 +79,7 @@ y sin acceso a los ensayos originales, que los vientos de esquina eran **menos**
 
 ## 4. El sistema estructural, en palabras sencillas
 - La torre no se apoya en las esquinas sino en cuatro «patas» en el centro de cada lado y en el núcleo. El peso y el viento bajan por
-  grandes diagonales en V (ocho niveles apilados) que llevan las fuerzas hacia esas patas.
+  grandes diagonales en V organizadas en **seis módulos estructurales de ocho pisos cada uno**, que llevan las fuerzas hacia esas patas y el núcleo.
 - Las diagonales se unen entre sí y a las columnas en **uniones**: la clave del caso es cómo estaban hechas esas uniones.
 
 ## 5. Vientos de esquina («quartering winds»)
@@ -154,7 +154,7 @@ position to say… do something right away». → **No usar «a student saved th
 |---|---|---|
 | Rascacielos nuevo (dedicado oct-1977) reforzado en 1978 | D | LPC |
 | Cuatro columnas en el centro de cada lado, esquinas en voladizo, por la iglesia | D | LPC, PBS |
-| Ocho niveles de arriostramiento en V | D | LPC |
+| Seis módulos estructurales de ocho pisos con arriostramiento en chevrón (48 elementos según LeMessurier; 48 plantas en seis bloques según NIST) | D | LPC; NIST 2019; Morgenstern (aportado) |
 | Amortiguador de 400 t en el piso 59 | D | LPC |
 | En jun-1978 el ingeniero concluyó que había cálculos con fallos y riesgo por viento de esquina | D (como lo resume LPC) | LPC |
 | Las uniones soldadas se cambiaron por atornilladas | D (relato de LeMessurier) / R | 99PI |
@@ -210,3 +210,64 @@ del huracán que gira mar adentro; titulares de prensa ausentes (rotativas parad
 - https://en.wikipedia.org/wiki/Hurricane_Ella_(1978) (solo para localizar datos; no fuente final)
 - https://onlineethics.virginia.edu/node/41606 · https://onlineethics.virginia.edu/cases/william-lemessurier-fifty-nine-story-crisis-lesson-professional-behavior (no legibles)
 - https://www.cnn.com/2025/08/15/style/citicorp-center-new-york-skyscraper (titular «1-in-16 chance» — ejemplo de la exageración que evitamos)
+
+---
+
+## 18. Revisión consolidada (2026-12-11) — datos aportados por el usuario
+
+> Las fuentes de este apartado **no pudieron abrirse desde el entorno de Claude** (The New Yorker y Online Ethics bloquean la lectura automática).
+> Los datos fueron **aportados por el usuario en su revisión**, con sus URLs; se marcan así y no se presentan como leídos por Claude.
+
+### 18.1 Secuencia según Morgenstern (*The New Yorker*, 29-may-1995) — relato de LeMessurier y hechos técnicos
+URL: https://www.newyorker.com/magazine/1995/05/29/the-fifty-nine-story-crisis-citicorp-center
+
+| Fecha | Hecho | Tipo | Nivel |
+|---|---|---|---|
+| may-1978 | En una reunión, LeMessurier sabe que las uniones especificadas como soldadas se cambiaron por atornilladas; la oficina de Nueva York lo había aceptado durante la obra; al principio no lo considera un problema | hecho técnico relatado | D |
+| jun-1978 | Llamada de un estudiante de Nueva Jersey que pregunta por la posición de las columnas; LeMessurier le explica la solución y la relación con los vientos diagonales | recuerdo de LeMessurier | D (como recuerdo) |
+| después | Decide estudiar el viento diagonal para una clase propia; sus cálculos indican **~40 % más de tensión en ciertos arriostramientos** | relato de LeMessurier | D (como su cálculo) |
+| — | Relaciona ese aumento con las uniones atornilladas y decide revisar a fondo | relato | D |
+| 24-jul-1978 | Viaja a Nueva York y confirma que su equipo solo había considerado vientos perpendiculares | relato | D |
+| 3-ago-1978 | Presenta el plan: placas de acero de dos pulgadas sobre más de 200 uniones atornilladas | hecho | D |
+| ago–oct 1978 | 17:00–20:00 se abren paredes de yeso y se montan recintos de contrachapado; ~20:00–4:00 sueldan; después se limpia antes de que lleguen las primeras secretarias; siete días a la semana | hecho | D |
+| 8-ago-1978 | Comunicado de Citicorp: ciertas conexiones serán reforzadas; los ingenieros aseguran que no hay peligro | hecho (también en LPC) | D |
+| ago–nov 1978 | Huelga de *The New York Times* y otros diarios importantes; **hubo cobertura limitada**, no un silencio absoluto | hecho | D |
+| 1-sep-1978 | Ella frente a Cape Hatteras rumbo al norte; horas después cambia de rumbo y se aleja mar adentro | hecho | D |
+| oct-1978 | Termina la soldadura | hecho (también en LPC) | D |
+
+### 18.2 Lee DeCarolis (Online Ethics, «Who Was the Mystery Student?»)
+URL: https://onlineethics.virginia.edu/node/41606 — dato aportado por el usuario.
+- Afirma ser el estudiante de Nueva Jersey que llamó a LeMessurier. Su profesor había cuestionado la posición de las columnas.
+- Llamó primero al arquitecto y después al ingeniero estructural; hablaron de las columnas y su ubicación.
+- **No** le dijo que hubiera detectado un defecto estructural; **no** conocía los vientos diagonales ni el cambio a uniones atornilladas.
+- → Nivel de su identidad: **R** (testimonio en primera persona publicado por una fuente académica; no contrastado aquí).
+
+### 18.3 DeCarolis ≠ Hartley
+| | Lee DeCarolis | Diane Hartley |
+|---|---|---|
+| Escuela | estudiante de Nueva Jersey (ingeniería) | Princeton (último curso, arquitectura y urbanismo) |
+| Contacto | llamó al arquitecto y a LeMessurier | habló con la oficina de Nueva York (Joel Weinstein), no con LeMessurier |
+| Contenido | posición de las columnas | sus cálculos: el viento de esquina gobernaba |
+| Advertencia | ninguna, según él | no se consideró advirtiendo un problema grave («I assumed I was wrong») |
+| Causalidad con la revisión | coincide con el recuerdo de LeMessurier (la llamada le llevó a pensar en el viento diagonal); no fue una advertencia | no demostrada |
+
+**Regla editorial:** ningún estudiante «descubrió», «advirtió» ni «salvó» el edificio. El episodio sale del texto hablado (guion V2).
+
+### 18.4 NIST 2019 — limitaciones (para la investigación y el brief)
+Copia completa también en PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC7909585/ (Claude leyó la copia del autor en NIST, mismo texto).
+- Compara vientos frontales (0°) y diagonales (45°) en un **edificio similar**, no en una reproducción completa del Citicorp Center.
+- Presiones de la base de datos de la Tokyo Polytechnic University para un **edificio aislado en campo abierto**, porque los ensayos originales del
+  Citicorp «remained proprietary».
+- La interferencia de los edificios vecinos de Manhattan es «impossible to ascertain» sin esos ensayos; la corona en cuña no se modeló.
+- Resultado: vientos diagonales menos exigentes (momentos de vuelco ~20 % y ~50 % menores; exigencias de miembros 20–30 % menores).
+- Conclusión de los autores: la historia del diseño y del refuerzo «may be warranted» re-examinar.
+- **No afirmar:** que NIST demostró que las reparaciones eran innecesarias; que el edificio era seguro sin refuerzo; que se reprodujeron las
+  condiciones de Manhattan; que la controversia esté resuelta.
+
+### 18.5 Comunicación (precisión)
+Comunicado público el 8-ago-1978 + cobertura limitada + huelga de los diarios de Nueva York → el relato amplio se publicó en 1995. **No fue un
+secreto absoluto** (se dice «quiet», no «secret»).
+
+### 18.6 Nariz
+La nariz C es la norma desde el #014 (REGLA E17, decisión del usuario del 2026-12-11). Cualquier nota anterior que la presente como pendiente
+corresponde al estado previo a esa decisión.
