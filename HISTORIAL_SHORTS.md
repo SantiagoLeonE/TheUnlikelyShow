@@ -19,7 +19,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 | 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado, APROBADO y PUBLICADO por el usuario** (plataforma y fecha no registradas), auditado; sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
 | 013 | (título: PENDING VIDiQ) — «MACHINE GUNS VS. EMUS» | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento); LV-1 + **nariz C** | 2026-12-11 | 45,1 s | **producido y APROBADO por el usuario** (2026-12-11); pendiente de publicación (la hará el usuario; fecha sin confirmar); sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_013](AUDITORIAS/SHORT_013_AUDITORIA.md) |
-| 014 | (en guion) | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo) | 2026-12-11 (fase 1) | — | **guion V2 en revisión** (dirección visual aprobada en concepto); sin voz ni producción | — | — |
+| 014 | (título: PENDING VIDiQ) — «200+ JOINTS. ONE HURRICANE.» | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo); LV-1 + nariz C (E17) | 2026-12-11 | 44,4 s | **producido, pendiente de revisión del usuario**; no publicado, sin monetizar | 8,2 / 10 | [SHORT_014](AUDITORIAS/SHORT_014_AUDITORIA.md) |
 
 ---
 
@@ -460,3 +460,14 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - Investigación `INVESTIGACION_014_CITICORP_CENTER.md` (LPC 2016, NIST 2019–2020, artículo ASCE 2019, PBS, 99% Invisible leídos; The New Yorker
   1995 y Online Ethics no accesibles), preproducción y guion V1 (110 palabras, hook H2 29/30), hoja de rostro A/C `output/the_unlikely_show_014_face_AC_sheet.png`.
 - Sin voz, sin créditos, sin producción. Pendiente: revisión del usuario del guion V1 y la dirección visual.
+- **Producción (2026-12-11, guion V2 aprobado):** `output/the_unlikely_show_014_citicorp.mp4` (44,4 s, 1.331 cuadros, sha `4507351b…`) + `_script_v2.md`,
+  `_narration_raw_elevenlabs.mp3`, `_narration.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`, `_camera_measure.json`, `_stems/`,
+  `_qa.md`, `_cover(.png/.jpg)` («200+ JOINTS. / ONE HURRICANE.»), `_cover_ALT(.png/.jpg)` («NEW SKYSCRAPER, / FIXED AT NIGHT»), `_cover_notes.md`,
+  `_cover_check.jpg`, `_publish.md`, `the_unlikely_show_014_vidiq_brief.md`, `the_unlikely_show_014_visual_decisions.md`, `the_unlikely_show_014_cast_sheet.png`.
+- **Fuente:** `shorts-caricatura/src/videos/citicorp/` (composiciones `Citicorp`, `CiticorpCover`); `RENDERIZAR_TUS014.bat`; `scripts/stills_014.mjs`; `sonido/*_014.py`.
+- **Voz:** Brad, una generación, 656 créditos (contador 1.250 → 1.906), sin editar (44,1 s, 2,38 p/s).
+- **Medidas:** cámara 91,7 %, 0 cortes, 0 saltos; −14,1 LUFS / −2,4 dBTP; margen mínimo 9,2 dB (400 ms, MP4); 0 interrupciones.
+- **Puntuaciones:** hook 8 · rigor 9,5 · narrativa 8,5 · visual 8 · engagement 8 · personajes 7,5 · cámara 8,5 · entornos 8 · voz 7,5 · mezcla 8,5 ·
+  efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,2**.
+- **Lo mejor:** rima noche/amanecer; interiores habitados (X49); diagramas en continuidad. **Lo peor:** «brand-new skyscraper» a 3,3 s; poses
+  algo rígidas; calle sencilla. **Pendiente:** revisión del usuario, VidIQ, publicación.

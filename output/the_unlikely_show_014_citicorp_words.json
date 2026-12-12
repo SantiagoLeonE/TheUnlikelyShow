@@ -1,0 +1,525 @@
+{
+ "source": "faster-whisper small.en (no prompt) aligned to approved #014 V2 + waveform snap; UNEDITED take; 'two hundred' (ASR '200') split by ElevenLabs relative durations",
+ "words": [
+  {
+   "text": "Every",
+   "start": 0.13,
+   "end": 0.44
+  },
+  {
+   "text": "night,",
+   "start": 0.44,
+   "end": 0.97
+  },
+  {
+   "text": "crews",
+   "start": 1.19,
+   "end": 1.44
+  },
+  {
+   "text": "opened",
+   "start": 1.44,
+   "end": 1.84
+  },
+  {
+   "text": "office",
+   "start": 1.84,
+   "end": 2.28
+  },
+  {
+   "text": "walls",
+   "start": 2.28,
+   "end": 2.62
+  },
+  {
+   "text": "inside",
+   "start": 2.62,
+   "end": 3.08
+  },
+  {
+   "text": "a",
+   "start": 3.08,
+   "end": 3.3
+  },
+  {
+   "text": "brand-new",
+   "start": 3.3,
+   "end": 3.9
+  },
+  {
+   "text": "skyscraper.",
+   "start": 3.9,
+   "end": 4.86
+  },
+  {
+   "text": "By",
+   "start": 5.4,
+   "end": 5.52
+  },
+  {
+   "text": "morning,",
+   "start": 5.52,
+   "end": 6.06
+  },
+  {
+   "text": "the",
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "text": "offices",
+   "start": 6.36,
+   "end": 6.68
+  },
+  {
+   "text": "looked",
+   "start": 6.68,
+   "end": 6.98
+  },
+  {
+   "text": "normal",
+   "start": 6.98,
+   "end": 7.32
+  },
+  {
+   "text": "again.",
+   "start": 7.32,
+   "end": 7.68
+  },
+  {
+   "text": "This",
+   "start": 8.49,
+   "end": 8.7
+  },
+  {
+   "text": "is",
+   "start": 8.7,
+   "end": 8.94
+  },
+  {
+   "text": "Citicorp",
+   "start": 8.94,
+   "end": 9.46
+  },
+  {
+   "text": "Center,",
+   "start": 9.46,
+   "end": 9.84
+  },
+  {
+   "text": "New",
+   "start": 10.18,
+   "end": 10.36
+  },
+  {
+   "text": "York,",
+   "start": 10.36,
+   "end": 10.78
+  },
+  {
+   "text": "1978.",
+   "start": 10.94,
+   "end": 12.17
+  },
+  {
+   "text": "To",
+   "start": 12.77,
+   "end": 12.88
+  },
+  {
+   "text": "leave",
+   "start": 12.88,
+   "end": 13.08
+  },
+  {
+   "text": "room",
+   "start": 13.08,
+   "end": 13.3
+  },
+  {
+   "text": "for",
+   "start": 13.3,
+   "end": 13.54
+  },
+  {
+   "text": "a",
+   "start": 13.54,
+   "end": 13.68
+  },
+  {
+   "text": "church,",
+   "start": 13.68,
+   "end": 14.27
+  },
+  {
+   "text": "its",
+   "start": 14.42,
+   "end": 14.56
+  },
+  {
+   "text": "four",
+   "start": 14.56,
+   "end": 14.9
+  },
+  {
+   "text": "main",
+   "start": 14.9,
+   "end": 15.22
+  },
+  {
+   "text": "columns",
+   "start": 15.22,
+   "end": 15.64
+  },
+  {
+   "text": "stood",
+   "start": 15.64,
+   "end": 16.0
+  },
+  {
+   "text": "midway",
+   "start": 16.0,
+   "end": 16.46
+  },
+  {
+   "text": "along",
+   "start": 16.46,
+   "end": 16.82
+  },
+  {
+   "text": "each",
+   "start": 16.82,
+   "end": 17.08
+  },
+  {
+   "text": "side.",
+   "start": 17.08,
+   "end": 17.59
+  },
+  {
+   "text": "The",
+   "start": 18.17,
+   "end": 18.26
+  },
+  {
+   "text": "design",
+   "start": 18.26,
+   "end": 18.62
+  },
+  {
+   "text": "called",
+   "start": 18.62,
+   "end": 18.9
+  },
+  {
+   "text": "for",
+   "start": 18.9,
+   "end": 19.2
+  },
+  {
+   "text": "welded",
+   "start": 19.2,
+   "end": 19.64
+  },
+  {
+   "text": "joints,",
+   "start": 19.64,
+   "end": 20.26
+  },
+  {
+   "text": "but",
+   "start": 20.43,
+   "end": 20.56
+  },
+  {
+   "text": "builders",
+   "start": 20.56,
+   "end": 20.92
+  },
+  {
+   "text": "used",
+   "start": 20.92,
+   "end": 21.28
+  },
+  {
+   "text": "bolts",
+   "start": 21.28,
+   "end": 21.68
+  },
+  {
+   "text": "instead.",
+   "start": 21.68,
+   "end": 22.37
+  },
+  {
+   "text": "When",
+   "start": 22.95,
+   "end": 23.06
+  },
+  {
+   "text": "its",
+   "start": 23.06,
+   "end": 23.2
+  },
+  {
+   "text": "engineer",
+   "start": 23.2,
+   "end": 23.64
+  },
+  {
+   "text": "calculated",
+   "start": 23.64,
+   "end": 24.28
+  },
+  {
+   "text": "winds",
+   "start": 24.28,
+   "end": 24.7
+  },
+  {
+   "text": "hitting",
+   "start": 24.7,
+   "end": 25.04
+  },
+  {
+   "text": "the",
+   "start": 25.04,
+   "end": 25.24
+  },
+  {
+   "text": "corners\u2026",
+   "start": 25.24,
+   "end": 25.86
+  },
+  {
+   "text": "the",
+   "start": 26.25,
+   "end": 26.36
+  },
+  {
+   "text": "numbers",
+   "start": 26.36,
+   "end": 26.66
+  },
+  {
+   "text": "worried",
+   "start": 26.66,
+   "end": 27.08
+  },
+  {
+   "text": "him.",
+   "start": 27.08,
+   "end": 27.4
+  },
+  {
+   "text": "So",
+   "start": 27.94,
+   "end": 28.12
+  },
+  {
+   "text": "welders",
+   "start": 28.12,
+   "end": 28.58
+  },
+  {
+   "text": "covered",
+   "start": 28.58,
+   "end": 28.88
+  },
+  {
+   "text": "more",
+   "start": 28.88,
+   "end": 29.12
+  },
+  {
+   "text": "than",
+   "start": 29.12,
+   "end": 29.34
+  },
+  {
+   "text": "two",
+   "start": 29.34,
+   "end": 29.523
+  },
+  {
+   "text": "hundred",
+   "start": 29.523,
+   "end": 29.98
+  },
+  {
+   "text": "bolted",
+   "start": 29.98,
+   "end": 30.58
+  },
+  {
+   "text": "joints",
+   "start": 30.58,
+   "end": 31.02
+  },
+  {
+   "text": "with",
+   "start": 31.02,
+   "end": 31.26
+  },
+  {
+   "text": "steel",
+   "start": 31.26,
+   "end": 31.6
+  },
+  {
+   "text": "plates.",
+   "start": 31.6,
+   "end": 32.25
+  },
+  {
+   "text": "Hurricane",
+   "start": 32.85,
+   "end": 33.28
+  },
+  {
+   "text": "Ella",
+   "start": 33.28,
+   "end": 33.78
+  },
+  {
+   "text": "approached",
+   "start": 33.78,
+   "end": 34.2
+  },
+  {
+   "text": "while",
+   "start": 34.2,
+   "end": 34.56
+  },
+  {
+   "text": "the",
+   "start": 34.56,
+   "end": 34.68
+  },
+  {
+   "text": "repairs",
+   "start": 34.68,
+   "end": 35.04
+  },
+  {
+   "text": "were",
+   "start": 35.04,
+   "end": 35.3
+  },
+  {
+   "text": "unfinished.",
+   "start": 35.3,
+   "end": 36.02
+  },
+  {
+   "text": "Then",
+   "start": 36.37,
+   "end": 36.64
+  },
+  {
+   "text": "it",
+   "start": 36.64,
+   "end": 36.96
+  },
+  {
+   "text": "veered",
+   "start": 36.96,
+   "end": 37.32
+  },
+  {
+   "text": "out",
+   "start": 37.32,
+   "end": 37.5
+  },
+  {
+   "text": "to",
+   "start": 37.5,
+   "end": 37.7
+  },
+  {
+   "text": "sea.",
+   "start": 37.7,
+   "end": 38.03
+  },
+  {
+   "text": "Decades",
+   "start": 38.58,
+   "end": 39.06
+  },
+  {
+   "text": "later,",
+   "start": 39.06,
+   "end": 39.42
+  },
+  {
+   "text": "a",
+   "start": 39.64,
+   "end": 39.74
+  },
+  {
+   "text": "study",
+   "start": 39.74,
+   "end": 40.02
+  },
+  {
+   "text": "of",
+   "start": 40.02,
+   "end": 40.2
+  },
+  {
+   "text": "a",
+   "start": 40.2,
+   "end": 40.34
+  },
+  {
+   "text": "similar",
+   "start": 40.34,
+   "end": 40.72
+  },
+  {
+   "text": "tower",
+   "start": 40.72,
+   "end": 41.12
+  },
+  {
+   "text": "found",
+   "start": 41.12,
+   "end": 41.5
+  },
+  {
+   "text": "that",
+   "start": 41.5,
+   "end": 41.68
+  },
+  {
+   "text": "head-on",
+   "start": 41.68,
+   "end": 42.14
+  },
+  {
+   "text": "winds",
+   "start": 42.14,
+   "end": 42.46
+  },
+  {
+   "text": "could",
+   "start": 42.46,
+   "end": 42.74
+  },
+  {
+   "text": "be",
+   "start": 42.74,
+   "end": 42.92
+  },
+  {
+   "text": "more",
+   "start": 42.92,
+   "end": 43.22
+  },
+  {
+   "text": "demanding.",
+   "start": 43.22,
+   "end": 43.86
+  }
+ ]
+}

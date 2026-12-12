@@ -1,0 +1,77 @@
+{
+ "master_lufs": -14.1,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -17.6,
+ "limiter_max_gr_db": -0.45,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 15.8,
+  "ambience": 17.6,
+  "sfx": 13.8
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.7,
+  "ambience": 21.6,
+  "sfx": 15.6
+ },
+ "word_margin_db": {
+  "median": 13.2,
+  "p10": 9.0,
+  "min": 6.9,
+  "worst": [
+   [
+    "a",
+    6.9
+   ],
+   [
+    "the",
+    7.5
+   ],
+   [
+    "looked",
+    7.6
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 14,
+  "150-250": 28,
+  "250-4k": 51,
+  ">4k": 8
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "night/morning",
+   10.1
+  ],
+  [
+   "the tower",
+   13.3
+  ],
+  [
+   "joints",
+   13.1
+  ],
+  [
+   "calculation",
+   14.1
+  ],
+  [
+   "repairs",
+   12.8
+  ],
+  [
+   "Ella",
+   10.7
+  ],
+  [
+   "2019 study",
+   14.7
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}
