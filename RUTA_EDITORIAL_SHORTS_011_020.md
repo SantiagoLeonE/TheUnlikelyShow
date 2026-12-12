@@ -24,7 +24,7 @@
 | #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | **producida y aprobada por el usuario** (2026-12-05; guion v3; 8,1/10; no publicada) |
 | #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **producida, aprobada y publicada por el usuario** (2026-12-06; guion V2 revisado; 8,1/10; plataforma y fecha no registradas) |
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada por el usuario** (2026-12-11; nariz C; 8,1/10; publicación por el usuario pendiente) |
-| #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **producida** (2026-12-11; guion V2 aprobado; 8,2/10; pendiente de revisión del usuario) |
+| #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **producida y aprobada por el usuario** (2026-12-11; 8,2/10; pendiente de publicación) |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | seleccionada; sin investigar |
 | #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | seleccionada; sin investigar |
 | #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | seleccionada; sin investigar |
@@ -133,7 +133,7 @@ investigación de cada Short.
 10. **Fuentes por investigar:** *The New Yorker* (Joe Morgenstern, 1995); documentación y entrevistas de la estudiante Diane
     Hartley; materiales de ética de ingeniería (MIT y otros); prensa de 1978; PBS.
 11. **Estado:** **producida** (2026-12-11) — `output/the_unlikely_show_014_citicorp.mp4` (44,4 s), guion V2 aprobado, auditoría
-    `AUDITORIAS/SHORT_014_AUDITORIA.md` (8,2/10); revisión del usuario pendiente. Fase 1 (histórico): `INVESTIGACION_014_CITICORP_CENTER.md`, `output/the_unlikely_show_014_citicorp_preproduction.md`,
+    `AUDITORIAS/SHORT_014_AUDITORIA.md` (8,2/10); **aprobada por el usuario** (2026-12-11); pendiente de publicación. Fase 1 (histórico): `INVESTIGACION_014_CITICORP_CENTER.md`, `output/the_unlikely_show_014_citicorp_preproduction.md`,
     `output/the_unlikely_show_014_citicorp_script_v1.md` (hook: «Every night, welders opened up a brand-new skyscraper…»). El hook de referencia
     («A student's question saved a skyscraper») se descartó: la causalidad del estudiante no está demostrada (I) y el colapso es exageración (M).
 12. **Riesgos:**
@@ -298,3 +298,4 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | 2026-12-11 | Estado: #013 aprobado por el usuario, pendiente de su publicación; sigue el #014 (Citicorp Center) | usuario |
 | 2026-12-11 | Estado: #014 investigado, guion V1 en revisión (sin cambio de historias ni de orden) | — |
 | 2026-12-11 | Estado: #014 producido con el guion V2 aprobado (sin cambio de historias ni de orden); sigue el #015 | usuario / — |
+| 2026-12-11 | Estado: #014 aprobado por el usuario, pendiente de publicación; nueva REGLA E18 (coherencia peatones–vehículos) | usuario |

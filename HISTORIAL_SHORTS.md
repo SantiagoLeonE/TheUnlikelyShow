@@ -19,7 +19,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 | 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado, APROBADO y PUBLICADO por el usuario** (plataforma y fecha no registradas), auditado; sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
 | 013 | (título: PENDING VIDiQ) — «MACHINE GUNS VS. EMUS» | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento); LV-1 + **nariz C** | 2026-12-11 | 45,1 s | **producido y APROBADO por el usuario** (2026-12-11); pendiente de publicación (la hará el usuario; fecha sin confirmar); sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_013](AUDITORIAS/SHORT_013_AUDITORIA.md) |
-| 014 | (título: PENDING VIDiQ) — «200+ JOINTS. ONE HURRICANE.» | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo); LV-1 + nariz C (E17) | 2026-12-11 | 44,4 s | **producido, pendiente de revisión del usuario**; no publicado, sin monetizar | 8,2 / 10 | [SHORT_014](AUDITORIAS/SHORT_014_AUDITORIA.md) |
+| 014 | (título: PENDING VIDiQ) — «200+ JOINTS. ONE HURRICANE.» | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo); LV-1 + nariz C (E17) | 2026-12-11 | 44,4 s | **producido y APROBADO por el usuario** (2026-12-11); pendiente de publicación (fecha y plataforma sin confirmar); sin monetizar | 8,2 / 10 | [SHORT_014](AUDITORIAS/SHORT_014_AUDITORIA.md) |
 
 ---
 
@@ -470,4 +470,6 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Puntuaciones:** hook 8 · rigor 9,5 · narrativa 8,5 · visual 8 · engagement 8 · personajes 7,5 · cámara 8,5 · entornos 8 · voz 7,5 · mezcla 8,5 ·
   efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,2**.
 - **Lo mejor:** rima noche/amanecer; interiores habitados (X49); diagramas en continuidad. **Lo peor:** «brand-new skyscraper» a 3,3 s; poses
-  algo rígidas; calle sencilla. **Pendiente:** revisión del usuario, VidIQ, publicación.
+  algo rígidas; calle sencilla. **Pendiente:** VidIQ, publicación.
+- **Cierre (2026-12-11):** **aprobado por el usuario**; pendiente de publicación. Observación del usuario: escena urbana ≈ 00:08–00:12 con
+  escala y profundidad incoherentes (peatones que parecen caminar sobre los coches) → **REGLA E18**. MP4 sin cambios.

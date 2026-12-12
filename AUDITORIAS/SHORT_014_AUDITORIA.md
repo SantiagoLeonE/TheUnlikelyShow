@@ -6,7 +6,7 @@
 - **Lenguaje visual:** LV-1 + **nariz C (REGLA E17)** en todos los personajes.
 - **Fuente editable:** `shorts-caricatura/src/videos/citicorp/` (`scene.mjs`, `people.mjs`, `poses.mjs`, `sets.mjs`, `cover.mjs`, `castsheet.mjs`;
   composiciones `Citicorp` y `CiticorpCover`). Lanzador `RENDERIZAR_TUS014.bat`. Fotos `scripts/stills_014.mjs`. Sonido `sonido/*_014.py`.
-- **Estado:** producido y **pendiente de revisión del usuario**. No publicado. Claude no puede escuchar.
+- **Estado:** **producido y aprobado por el usuario. Pendiente de publicación** (plataforma y fecha sin confirmar). Claude no puede escuchar.
 
 ## 1. Técnica (medido sobre el MP4 final)
 | Control | Resultado |
@@ -114,7 +114,22 @@ Lista para la revisión del usuario. **No monetizar**; «| elevenlabs.io». YouT
 Horario: YouTube 12:00 / TikTok 15:00 (Bogotá). Claude no publica.
 
 ## 12. Revisión humana del usuario
-Pendiente. Puntos sugeridos: rima noche/amanecer; claridad de los diagramas; ráfaga y silencio; interiores (aprendizaje X49); portadas.
+**Aprobado por el usuario** (Short completo). La nota (**8,2/10**) y las mediciones no cambian; el MP4 se conserva tal como se entregó
+(sha `4507351b…`).
+
+### 12.1 Observación directa del usuario — escala y profundidad en la escena urbana (≈ 00:08–00:12)
+Defecto **grave** en el plano de Lexington Ave. (captura aportada por el usuario en la conversación):
+- peatones y automóviles con proporciones visuales incoherentes;
+- separación acera / calzada insuficientemente definida;
+- los pies de los personajes coinciden visualmente con las superficies de los vehículos;
+- la composición hace parecer que los peatones **caminan sobre los automóviles**;
+- la perspectiva y la profundidad no dejan claro qué está delante y qué detrás.
+
+Causa técnica (diagnóstico de Claude): peatones (y ≈ 1830–1850) y coches (y ≈ 1910–1990) se dibujaron en la misma capa con escalas
+independientes (personas k ≈ 0,6, coches k ≈ 0,85–0,9) y sin un plano de acera propio delante de la calzada; la grúa de cámara mezcló esas
+alturas. El vídeo queda **aprobado tal como está**; el aprendizaje se convierte en la **REGLA E18** (memoria §1), aprobada por el usuario.
+
+Puntos sugeridos originalmente para la revisión: rima noche/amanecer; claridad de los diagramas; ráfaga y silencio; interiores (aprendizaje X49); portadas.
 
 ## 13. Aprendizajes (observaciones, no reglas)
 - **OBS-1:** los interiores con objetos en varios planos y luz motivada se aplicaron en los cinco interiores (X49 → PATRÓN-2 en diseño).

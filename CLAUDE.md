@@ -29,6 +29,9 @@ This folder produces Shorts for the YouTube channel **The Unlikely Show**.
     plum line, big-head caricature at 0.39, bendy-limb rig, layered illustrated sets). Visual-development phase closed.
     **Nose C is the standard for every Short from #014 (user decision, 2026-12-11; LV-1.1, nose only; memory E17)** — reuse
     `drawNose()` from the previous Short's people module; never touch E0/E1 or the frozen kit.
+  - **E18 (user decision, 2026-12-11): people and vehicles must share one coherent scale, perspective and ground plan** — distinct sidewalk /
+    curb / roadway, feet on walking surfaces and wheels on the road, clear occlusion (nobody may look as if standing on a vehicle), no false
+    intersections from camera moves; check every urban shot at 9:16 and phone size before the final render (memory E18; evidence #014 0:08–0:12).
   - **English subtitles mandatory**, never duplicating on-screen figures.
   - **ElevenLabs** narration at **2.8–3.4 words/s** (natural and clear over fast), pace obtained at generation time,
     dramatic pauses kept. Check `account_get_usage` first; never retry a generation call. Channel voice: "Hey Its Brad"
