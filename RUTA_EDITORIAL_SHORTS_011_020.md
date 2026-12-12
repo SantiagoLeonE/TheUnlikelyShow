@@ -23,8 +23,8 @@
 |---|---|---|---|---|
 | #011 | Halifax Explosion (1917) | I-029 | Historia / desastre / solidaridad | **producida y aprobada por el usuario** (2026-12-05; guion v3; 8,1/10; no publicada) |
 | #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **producida, aprobada y publicada por el usuario** (2026-12-06; guion V2 revisado; 8,1/10; plataforma y fecha no registradas) |
-| #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida** (2026-12-11; guion V2 aprobado; nariz C; 8,1/10; pendiente de revisión del usuario; no publicada) |
-| #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | seleccionada; sin investigar |
+| #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada por el usuario** (2026-12-11; nariz C; 8,1/10; publicación por el usuario pendiente) |
+| #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **en guion** (2026-12-11: investigación + guion V1 + dirección visual, en revisión) |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | seleccionada; sin investigar |
 | #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | seleccionada; sin investigar |
 | #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | seleccionada; sin investigar |
@@ -108,7 +108,7 @@ investigación de cada Short.
 10. **Fuentes por investigar:** Australian War Memorial; National Archives of Australia; Hansard (debates parlamentarios
     de 1932); prensa australiana de la época (Trove); estudios históricos.
 11. **Estado:** **producida** (2026-12-11) — `output/the_unlikely_show_013_emu_war.mp4` (45,1 s), guion V2 aprobado por el usuario, nariz C, auditoría
-    `AUDITORIAS/SHORT_013_AUDITORIA.md` (8,1/10); revisión del usuario, VidIQ y publicación pendientes. Fase 1 (histórico): investigación `INVESTIGACION_013_EMU_WAR.md`, preproducción `output/the_unlikely_show_013_emu_war_preproduction.md`,
+    `AUDITORIAS/SHORT_013_AUDITORIA.md` (8,1/10); **aprobada por el usuario** (2026-12-11); VidIQ y publicación por el usuario pendientes. Fase 1 (histórico): investigación `INVESTIGACION_013_EMU_WAR.md`, preproducción `output/the_unlikely_show_013_emu_war_preproduction.md`,
     guion V1 `output/the_unlikely_show_013_emu_war_script_v1.md` (hook elegido: «Australia sent machine guns to fight birds… then pulled them
     out, and sent them back.»), propuesta de nariz C. Pendiente de la revisión del usuario. El hook de referencia («The birds won») se
     descartó como hecho: es una interpretación (nivel M).
@@ -132,7 +132,9 @@ investigación de cada Short.
 9. **Diferencia:** la primera historia de ingeniería moderna y ética profesional, con un desastre evitado en lugar de ocurrido.
 10. **Fuentes por investigar:** *The New Yorker* (Joe Morgenstern, 1995); documentación y entrevistas de la estudiante Diane
     Hartley; materiales de ética de ingeniería (MIT y otros); prensa de 1978; PBS.
-11. **Estado:** seleccionada — ruta editorial #014; sin investigar.
+11. **Estado:** **en guion** (2026-12-11) — `INVESTIGACION_014_CITICORP_CENTER.md`, `output/the_unlikely_show_014_citicorp_preproduction.md`,
+    `output/the_unlikely_show_014_citicorp_script_v1.md` (hook: «Every night, welders opened up a brand-new skyscraper…»). El hook de referencia
+    («A student's question saved a skyscraper») se descartó: la causalidad del estudiante no está demostrada (I) y el colapso es exageración (M).
 12. **Riesgos:**
     - El papel exacto de la estudiante y lo que se sabía antes debe investigarse con rigor: el relato popular lo simplifica.
     - Las probabilidades de colapso son cálculos discutidos.
@@ -292,3 +294,5 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | 2026-12-06 | Estado: #012 producido con el guion V2 revisado aprobado (sin cambio de historias ni de orden); sigue el #013 | usuario / — |
 | 2026-12-11 | Estado: #012 aprobado y publicado por el usuario; #013 investigado, guion V1 en revisión (sin cambio de historias ni de orden) | usuario / — |
 | 2026-12-11 | Estado: #013 producido con el guion V2 y la nariz C aprobados (sin cambio de historias ni de orden); sigue el #014 | usuario / — |
+| 2026-12-11 | Estado: #013 aprobado por el usuario, pendiente de su publicación; sigue el #014 (Citicorp Center) | usuario |
+| 2026-12-11 | Estado: #014 investigado, guion V1 en revisión (sin cambio de historias ni de orden) | — |

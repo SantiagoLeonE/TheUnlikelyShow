@@ -72,6 +72,7 @@ el número es `HIPÓTESIS` calibrable.
 | E13 | **Detección de errores de FFmpeg**: buscar `Error`, `FFmpeg quit` y códigos de error en el log del render; si aparecen, verificar el archivo antes de seguir y anotarlo en la auditoría. | #001: `0xC0000142` (fallo al iniciar un proceso, con poca memoria) | búsqueda en el log + E12. Con poca memoria: `--concurrency=2` y cerrar programas |
 | E15 | **Portada personalizada en cada Short** (REGLA aprobada por el usuario el 2026-11-23). Es una fase propia después del render final: portada principal y alternativa a 2160x3840, construidas con la escena y los personajes del Short. El texto se dibuja con código, en inglés, con 3–6 palabras en 2 líneas (3 como máximo), blanco con contorno negro y las palabras clave en amarillo o rojo. Se escriben dos frases candidatas y se elige una, fiel a los hechos. Reglas en `CANAL_THE_UNLIKELY_SHOW.md` §12b. | Decisión del usuario (referencia: principio de portadas de un canal de divulgación; no se copia su estilo). Antes, en #001–#005, la portada era un fotograma con un texto mínimo, a 1080x1920. | Sección «Portada» de la auditoría. Hoja de legibilidad `scripts/cover_check.py`: la frase se lee a 108x192. Fidelidad de la frase, 2160x3840, JPG < 2 MB, MP4 sin cambios. |
 | E16 | **Lenguaje visual congelado LV-1** (REGLA aprobada por el usuario el 2026-12-03 al aprobar E1 y cerrar la fase experimental). Desde #011, personajes, escenarios, trazo, paleta, luz y animación de personajes siguen `piloto_visual/LENGUAJE_VISUAL_V1_CONGELADO.md`. `piloto_visual/E0/` y `E1/` no se editan (SHA-256 + solo lectura); la producción copia el kit. Cambiarlo requiere aprobación → LV-2. | Piloto visual E0 (4 propuestas, elegida D) → E1 (hoja maestra, 117 piezas, rig, 2 pruebas de movimiento) | `sha256sum -c CONGELADO_V1.sha256` sin errores; apartado «Fidelidad a LV-1» de la auditoría con fotos lado a lado de la hoja maestra y el taller |
+| E17 | **Nariz C como estándar desde #014** (REGLA aprobada por el usuario el 2026-12-11, tras aprobar el #013). Todos los personajes humanos usan la nariz C (puente bajo los ojos, ~0,4 del área de la nariz LV-1, punta redondeada, color mezclado 45 % con la piel, fosas discretas, contorno interior fino), tal como se definió en `output/the_unlikely_show_013_nose_refinement_notes.md` y se aplicó en el #013 (`drawNose()` de `src/videos/emu/people.mjs`). Es la única evolución de LV-1 (LV-1.1, solo la nariz): E0, E1, el kit congelado y sus sumas no se tocan; la producción copia el módulo de personas del Short anterior. No agrandarla ni cambiar otros rasgos para compensar. | #011–#012: la nariz A le parecía demasiado grande al usuario (propuesta 25); #013: propuesta C aprobada y producida | hoja de reparto (X34) con la C en todas las vistas; auditoría: apartado «Fidelidad a LV-1» menciona la nariz C |
 | E14 | **La voz del canal se fija escuchándola** (cumplido 2026-11-21: Brad, aprobada para el plan gratuito): una prueba de 3–4 voces la elige un humano; hasta entonces la voz actual es provisional. | #001: elegida entre 3 resultados sin escucharla | registro en `CANAL_THE_UNLIKELY_SHOW.md` §14 con la fecha de aprobación |
 
 ## 2. Recomendaciones (aplicar salvo motivo)
@@ -141,6 +142,7 @@ el número es `HIPÓTESIS` calibrable.
 | X46 | **Nariz C** (puente bajo los ojos, ~0,4 del área de A, color mezclado con la piel, contorno fino) en todos los personajes de un Short. | revisión del usuario en movimiento y a tamaño de celular | **#013 (OBS-1):** aplicada a 12 looks sin tocar el resto del rostro; se lee pequeña a tamaño de celular. **Aprobada por el usuario solo para #013** (candidata LV-1.1); no es estándar. |
 | X47 | **Módulo de poses de cuerpo completo** (`poses.mjs`: caminar, rodilla en tierra, apuntar con retroceso, cargar entre dos, entregar, contar, anotar, señalar con el cuerpo) + objetos atados a las muñecas. | conteo de acciones distintas por Short; revisión del usuario | **#013 (OBS-1):** ≈ 16 acciones de cuerpo completo frente a «grupos de pie con un brazo» en #012. HIPÓTESIS |
 | X48 | **En vertical, el tercio inferior de un exterior con horizonte medio queda vacío**; el trigo/primer término cercano **nítido** lo llena mejor que una banda desenfocada. | fotos de control | **#013 (OBS-1):** 2 rondas de fotos dedicadas a ello; sigue siendo la principal debilidad visual del Short. HIPÓTESIS |
+| X49 | **Interiores-inserto habitados:** cuando un plano se centra en un documento u objeto (periódico, carta, factura), el entorno necesita calidez, objetos secundarios plausibles en varios planos (lámpara, teléfono, carpetas, archivador), una ventana bien resuelta con vista y luz motivada; el objeto principal sigue siendo el foco. | revisión del usuario de los insertos | **#013 (OBS-1, observación del usuario):** la oficina del periódico (≈ 00:28–00:30) se veía vacía, con demasiado muro, poca calidez y una ventana pobre. No es regla. Se aplicará con cuidado en los interiores del #014. |
 | X31 | (Benchmark, 1 canal) Montaje de ~1 s por plano y pregunta final a los comentarios. | — | **no se adopta** (rompe la identidad 2.5D y E6); solo hipótesis. Las portadas de las 4 referencias son fotogramas con subtítulo: su éxito no dice nada sobre E15 |
 
 ## 4. Errores que se repiten
@@ -344,6 +346,7 @@ Tras #011 (observación del USUARIO, 2026-12-05; **propuesta visual pendiente de
       LV-1.1 (solo la nariz), sin tocar LV-1.
     - **2026-12-11 (#013, producción):** el usuario **aprobó la C para el #013** y se aplicó a todos los personajes (X46). No se declara LV-1.1
       estándar del canal: decisión pendiente tras revisar el resultado final.
+    - **2026-12-11 (cierre):** el usuario aprobó la C **para todos los Shorts desde el #014** → REGLA E17. Propuesta cerrada.
 26. **Dos medidas del margen por palabra y el pico medido en el MP4.**
     - Los informes deben decir siempre la etapa (WAV o MP4) y el método del margen: ventana de 400 ms o ventana de la palabra.
     - Las comparaciones entre Shorts solo valen con el mismo método.
@@ -390,6 +393,15 @@ efectos sutiles y breves (nivel #004), la voz siempre dominante.
 Ninguno.
 
 ## Registro de cambios
+
+- 2026-12-11 (revisión #013) — #013 **producido y aprobado por el usuario; pendiente de publicación** (fecha y plataforma sin confirmar).
+  Observación visual del usuario sobre la oficina del periódico (≈ 00:28–00:30) → X49 (OBS-1). Sin reglas nuevas.
+
+- 2026-12-11 — **Nueva REGLA E17 (aprobada por el usuario): la nariz C es el estándar de todos los Shorts desde el #014** (LV-1.1, solo la nariz).
+  Propuesta 25 cerrada. Sin cambios en E0/E1 ni en el kit congelado.
+
+- 2026-12-11 (cierre #013) — **#013 aprobado por el usuario** («perfecto»), incluida la nariz C en el vídeo; lo publicará el usuario.
+  Se mantiene sin declarar LV-1.1 como estándar: la nariz C para el #014 requiere la decisión expresa del usuario. Sin reglas nuevas.
 
 - 2026-12-11 — Incorpora #013 (`AUDITORIAS/SHORT_013_AUDITORIA.md`, 8,1/10), primera producción con la **nariz C** (aprobada solo para este
   Short): X18 (PATRÓN-8), X21 (PATRÓN-4), X34 (PATRÓN-4), X40/X41 (PATRÓN-3), X42/X45 (PATRÓN-2) con datos de #013; X46–X48 nuevos (nariz C,

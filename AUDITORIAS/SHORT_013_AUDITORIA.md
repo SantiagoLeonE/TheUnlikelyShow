@@ -140,8 +140,17 @@ Nota (propuesta 26): etapa y método indicados en cada cifra.
 - Paquete de TikTok en `output/the_unlikely_show_013_emu_war_publish.md`. Horario: YouTube 12:00 y TikTok 15:00 (Bogotá). Claude no publica.
 
 ## 12. Revisión humana del usuario
-Pendiente. Puntos sugeridos: 1) nariz C en movimiento y a tamaño de celular; 2) ráfaga y silencio musical; 3) emús (carrera y dispersión);
+**2026-12-11: APROBADO por el usuario** («perfecto»); **producido y aprobado por el usuario; pendiente de publicación** (la hará el usuario próximamente; plataforma y fecha sin confirmar). La nota 8,1/10 y las mediciones no cambian. No consta una valoración individual de cada punto de abajo; la aprobación es del Short completo (incluida la nariz C en el vídeo).
+
+Puntos sugeridos originalmente: 1) nariz C en movimiento y a tamaño de celular; 2) ráfaga y silencio musical; 3) emús (carrera y dispersión);
 4) tercio inferior de los exteriores; 5) marcha irónica de la música; 6) portadas A/B.
+
+### 12.1 Observación visual del usuario (tras la revisión; no cambia la aprobación ni la nota)
+- **Escena ≈ 00:28–00:30** (oficina con el calendario «1932» y el periódico «EMU CAMPAIGN»): el espacio se percibe **vacío**, con
+  demasiado muro sin información; falta calidez; la ventana podría estar mejor diseñada; faltan objetos secundarios que acompañen la
+  acción; la iluminación podría ser más rica y motivada; el entorno debería sentirse más habitado y cinematográfico.
+- El documento principal debe seguir siendo el foco: los elementos decorativos enriquecen el entorno sin distraer del mensaje.
+- Registrado como **OBS-1** en la memoria (X49). El vídeo está aprobado tal como se entregó; no se corrige.
 
 ## 13. Aprendizajes frente a #011 y #012 (observaciones, no reglas)
 - **OBS-1: la nariz C** se aplica sin tocar el resto del rostro y se mantiene pequeña en 3/4 a tamaño de celular (pendiente de valoración del usuario).

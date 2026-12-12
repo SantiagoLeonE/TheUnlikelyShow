@@ -18,7 +18,8 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 | 010 | (título: PENDING VIDiQ) — «133 DAYS ON A RAFT» | Poon Lim, SS Benlomond, Atlántico, 23 nov 1942 – 5 abr 1943 (supervivencia / WWII) | 2026-12-01 | 48,6 s | **terminado**, auditado; **no publicado**, sin monetizar (plan gratuito) | 8,2 / 10 | [SHORT_010](AUDITORIAS/SHORT_010_AUDITORIA.md) |
 | 011 | (título: PENDING VIDiQ) — «IT BURNED FOR 20 MINUTES» | Halifax Explosion, 6 dic 1917 (historia / desastre / solidaridad); **primer Short en LV-1** | 2026-12-05 | 49,9 s | **terminado y APROBADO por el usuario** (2026-12-05), auditado; **no publicado**, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_011](AUDITORIAS/SHORT_011_AUDITORIA.md) |
 | 012 | (título: PENDING VIDiQ) — «A METEORITE HIT HER» | Ann Hodges, meteorito de Sylacauga, Alabama, 30 nov 1954 (ciencia / curiosidad / historia personal); segundo Short en LV-1 | 2026-12-06 | 40,1 s | **terminado, APROBADO y PUBLICADO por el usuario** (plataforma y fecha no registradas), auditado; sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_012](AUDITORIAS/SHORT_012_AUDITORIA.md) |
-| 013 | (título: PENDING VIDiQ) — «MACHINE GUNS VS. EMUS» | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento); LV-1 + **nariz C** | 2026-12-11 | 45,1 s | **producido, pendiente de revisión del usuario**; no publicado, sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_013](AUDITORIAS/SHORT_013_AUDITORIA.md) |
+| 013 | (título: PENDING VIDiQ) — «MACHINE GUNS VS. EMUS» | Emu War, Australia Occidental, nov–dic 1932 (naturaleza / historia / comportamiento); LV-1 + **nariz C** | 2026-12-11 | 45,1 s | **producido y APROBADO por el usuario** (2026-12-11); pendiente de publicación (la hará el usuario; fecha sin confirmar); sin monetizar (plan gratuito) | 8,1 / 10 | [SHORT_013](AUDITORIAS/SHORT_013_AUDITORIA.md) |
+| 014 | (en guion) | Citicorp Center, Nueva York, 1978 (ingeniería / arquitectura / riesgo) | 2026-12-11 (fase 1) | — | **guion V1 + dirección visual en revisión**; sin voz ni producción | — | — |
 
 ---
 
@@ -452,4 +453,10 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   mezcla 8,5 · efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,1**.
 - **Lo mejor:** el repertorio de acciones; la ráfaga con silencio y polvo; el rigor del remate «£24?».
 - **Lo peor:** tercio inferior amplio en exteriores; emús algo rígidos; «birds» a 2,16 s.
-- **Pendiente:** revisión del usuario (incluida la nariz C en movimiento); VidIQ; publicación por el usuario (sin monetizar).
+- **Cierre (2026-12-11):** el usuario **aprobó** el #013; lo publicará él próximamente (fecha y plataforma sin confirmar). Pendiente: VidIQ y publicación.
+
+## #014 — Citicorp Center, Nueva York (1978) — EN GUION (fase 1, 2026-12-11)
+
+- Investigación `INVESTIGACION_014_CITICORP_CENTER.md` (LPC 2016, NIST 2019–2020, artículo ASCE 2019, PBS, 99% Invisible leídos; The New Yorker
+  1995 y Online Ethics no accesibles), preproducción y guion V1 (110 palabras, hook H2 29/30), hoja de rostro A/C `output/the_unlikely_show_014_face_AC_sheet.png`.
+- Sin voz, sin créditos, sin producción. Pendiente: revisión del usuario del guion V1 y la dirección visual.

@@ -27,6 +27,8 @@ This folder produces Shorts for the YouTube channel **The Unlikely Show**.
   - Content in **English (US)**; style **2D cartoon characters in 3D environments** (Three.js + Remotion).
     **Since 2026-12-03 (user approved E1): the look is the frozen visual language LV-1** (hand-drawn variable-weight
     plum line, big-head caricature at 0.39, bendy-limb rig, layered illustrated sets). Visual-development phase closed.
+    **Nose C is the standard for every Short from #014 (user decision, 2026-12-11; LV-1.1, nose only; memory E17)** — reuse
+    `drawNose()` from the previous Short's people module; never touch E0/E1 or the frozen kit.
   - **English subtitles mandatory**, never duplicating on-screen figures.
   - **ElevenLabs** narration at **2.8–3.4 words/s** (natural and clear over fast), pace obtained at generation time,
     dramatic pauses kept. Check `account_get_usage` first; never retry a generation call. Channel voice: "Hey Its Brad"
