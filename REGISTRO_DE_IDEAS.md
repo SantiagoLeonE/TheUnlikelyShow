@@ -48,7 +48,7 @@ autorización expresa del usuario.
 | #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **publicada** por el usuario (aprobada; producida 2026-12-06; plataforma y fecha de publicación no registradas) |
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada** (2026-12-11; 8,1/10; publicación por el usuario pendiente) |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **producida y aprobada por el usuario** (2026-12-11; 8,2/10; pendiente de publicación) |
-| #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | seleccionada (sin investigar) |
+| #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | investigada (fase 1); guion V1 en revisión |
 | #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | seleccionada (sin investigar) |
 | #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | seleccionada (sin investigar) |
 | #018 | Pig War (San Juan Islands, 1859) | I-016 | Historia / diplomacia / conflicto | seleccionada (sin investigar) |
