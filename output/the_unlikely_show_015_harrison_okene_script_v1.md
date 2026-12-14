@@ -1,6 +1,6 @@
 # The Unlikely Show #015 — Harrison Okene (Jascon-4, Nigeria, 2013) — SCRIPT V1
 
-- **Status:** V1 for the user's review (script + visual direction together). **No narration generated, no credits used.**
+- **Status:** V1 — **superseded by V2** (user review 2026-12-14); kept for traceability. **No narration generated, no credits used.**
 - **Voice (planned):** Hey Its Brad (`Dslrhjl3ZpzrctukrQSN`), `eleven_v4`, one generation after approval (usage checked first).
 - **Research:** `INVESTIGACION_015_HARRISON_OKENE.md` · **Preproduction:** `output/the_unlikely_show_015_harrison_okene_preproduction.md`
 
@@ -9,7 +9,7 @@
   bodies… a hand grabbed him»). «bodies» lands at ≈ 1.4 s, «grabbed» at ≈ 3.5 s (paradox still late → PATRÓN-6 risk acknowledged; the
   image carries it from frame 0).
 - **X27:** a micro-reveal every 3–5 s (hand → alive → two days → upside down → air → panels → hammering → can't swim up → bell → chamber → only one).
-- **X18 (PATRÓN-9) / X24:** 114 words, under Brad's ~114 ceiling for ≤ 49 s; S9 can be shortened in a measured silence if the take runs long.
+- **X18 (PATRÓN-9) / X24:** 116 words (corrected count; first reported as 114), slightly above Brad's ~114 ceiling for ≤ 49 s; S9 can be shortened in a measured silence if the take runs long.
 - **E9 / X21:** two written pauses («bodies…», «hammering…») for the silence before the touch and the answering knocks.
 - **E3 / X47:** every sentence has a full-body action (search, grab, cling, pull panels, hammer, take the helmet, enter the bell).
 - **X23:** light as the narrative thread (dead torch → darkness → diver's beam → warm chamber light).
@@ -43,8 +43,8 @@
 >
 > He was the only one of twelve to survive.
 
-**Words:** 114 · **Characters:** ~650 (≈ 650–700 ElevenLabs credits).
-**Estimated duration with Brad:** 43.8 s (2.6 w/s, like #012) – 47.9 s (2.38 w/s, like #013/#014), + ~0.5 s tail → **44–48.5 s**.
+**Words:** 116 (corrected 2026-12-14; first reported as 114) · **Characters:** 639 (≈ 640–700 ElevenLabs credits).
+**Estimated duration with Brad:** 44.6 s (2.6 w/s, like #012) – 48.7 s (2.38 w/s, like #013/#014), + ~0.5 s tail → **45–49 s**. **Superseded by V2** (`_script_v2.md`).
 
 ## Fact check per sentence
 

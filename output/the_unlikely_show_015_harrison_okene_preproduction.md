@@ -1,6 +1,8 @@
 # The Unlikely Show #015 — Harrison Okene — PREPRODUCCIÓN (fase 1)
 
-- **Historia:** I-030 (ruta editorial #015). **Estado:** guion V1 + dirección visual pendientes de la aprobación conjunta del usuario.
+- **Historia:** I-030 (ruta editorial #015). **Estado (revisión del 2026-12-14):** investigación aprobada; dirección visual aprobada en
+  concepto; **guion V2** (`_script_v2.md`, 112 palabras) pendiente de aprobación. **La sección §17 manda** sobre §2–§7 y §10 donde
+  difieran (V1 = 116 palabras; el conteo de 114 era un error).
 - **Sin voz, sin créditos, sin animación final, sin cambios en `Root.tsx`, LV-1, E0/E1.**
 - Investigación: `INVESTIGACION_015_HARRISON_OKENE.md`. Guion: `output/the_unlikely_show_015_harrison_okene_script_v1.md`.
 - **Ruta técnica:** LV-1 nativo en Remotion (SVG por capas + rig LV-1, X40, como #011–#014). La producción copiará el módulo de personas
@@ -158,3 +160,91 @@ cortes de música en pausas no declaradas (X33) · efectos sobre la voz.
 Fotos por plano (Chrome, misma función que el render) · hoja de reparto · proyección al 9:16 (X16) · comprobación de cámaras por código ·
 lista E18 · render con `--concurrency=1` · validación real (cuadros, decodificación completa, log) · detector de saltos · `medir_30fps.py`
 sin subtítulos · márgenes por palabra (WAV y MP4) · control de continuidad del fondo · subtítulos sin duplicar · portadas (2) con `cover_check.py`.
+
+---
+
+## 17. Revisión V2 (2026-12-14) — guion visual sincronizado con el guion V2
+
+Cambios respecto al V1: el gancho abre con la mano; la escena del **segundo baño** se desarrolla en imagen; los martillazos no implican
+que los buzos lo oyeran; la cámara y la campana son piezas visualmente distintas. Tiempos estimados a ~2,4 p/s (112 palabras), que se
+rehacen con el `words.json` real (E7).
+
+### 17.1 Primer plano: la mano (P1, 0–3,6 s · «A hand grabbed a diver searching a wreck for bodies.»)
+- **Cuadro 0:** un buzo de saturación avanza por un pasillo inundado e invertido; plano sobre su hombro, con el casco desenfocado en primer
+  término y el umbilical en el tercio inferior. El haz de su linterna cruza el agua con partículas hasta el vano de una puerta.
+- **La mano** entra en el haz desde el vano: **mano, antebrazo y codo visibles y conectados**, con el hombro y el torso de Okene
+  insinuados en la penumbra del vano (borde de luz fría sobre el hombro). Nunca una mano aislada ni cortada por el encuadre a la altura de la muñeca.
+- En «grabbed» (≈ 0,6 s) la mano se cierra sobre la muñeca del buzo. Sobresalto **contenido**: el buzo frena, retrocede un palmo, el haz se
+  sacude y vuelve a la mano. Sin sangre, heridas ni cuerpos. Sorpresa por una persona viva, no terror.
+- Pausa tras «bodies.» (≈ 0,5–0,7 s): la cámara sigue empujando; solo respiración del casco y siseo del gas.
+
+### 17.2 Harrison identificado (P2, 3,6–8,6 s · «That hand belonged to Harrison Okene, the ship's cook. He was alive.»)
+- Contraplano siguiendo el brazo: Okene en la bolsa de aire, **cabeza y torso fuera del agua**, la superficie horizontal a la altura del
+  pecho; rostro iluminado por la linterna; expresión de **agotamiento y alivio contenido** (párpados pesados, cejas que se relajan, boca entreabierta).
+- El buzo sostiene su mano y apoya la otra en su hombro. Nariz C (E17) en ambos (la del buzo, visible tras el visor).
+- «He was alive.»: retroceso leve que revela el poco espacio de aire sobre su cabeza.
+
+### 17.3 Vuelco (P3, 8,6–14,5 s · «The tugboat capsized off Nigeria and sank upside down more than two days earlier.»)
+- Igual que el V1: fundido de rebobinado a la superficie antes del amanecer; el AHTS con el remolque tenso hacia un petrolero lejano; escora →
+  vuelco → hundimiento **invertido** → asiento en el fondo; grúa descendente continua. Sin personas en cubierta. Proa a la izquierda.
+- La caída por la columna de agua se interrumpe (fundido de 12 cuadros, X17) para entrar en el interior en el momento del vuelco (17.4).
+
+### 17.4 Primer baño → pasillo → segundo baño (P4, 14,5–19,5 s · «He was swept into a second bathroom, where he found trapped air.»)
+Secuencia visual (la voz solo nombra el segundo baño; la imagen cuenta el recorrido):
+1. **Primer baño** (luz eléctrica débil, de madrugada): Okene dentro; el cuarto se inclina, la luz parpadea y se apaga.
+2. **Vuelco:** el cuarto gira (inclinación de cámara + objetos que caen, 10–14 cuadros con desenfoque de movimiento; sin espejo); entra el agua.
+3. **Arrastrado:** la corriente lo saca por la puerta; él se agarra al marco y sale.
+4. **Pasillo oscuro:** desplazamiento corto y confuso por el pasillo estrecho (agua revuelta, una luz de emergencia moribunda o ninguna;
+   silueta legible por borde de luz). Ningún otro tripulante en pantalla.
+5. **Segundo baño**, junto al camarote del oficial (puerta del camarote visible al fondo): el barco **termina invertido** (el lavabo y el
+   inodoro quedan arriba; las lámparas, abajo).
+6. **Bolsa de aire:** Okene emerge contra el antiguo suelo, ahora la zona más alta; tose y se agarra del lavabo volcado (Reuters).
+   **Inserto en corte** (2 s): sección esquemática del compartimento invertido, aire arriba / agua abajo, superficie horizontal, Okene en la
+   interfase. Es una reconstrucción esquemática, **no** un plano técnico del Jascon-4.
+- La cámara puede inclinarse; **el agua nunca**. Los objetos flotantes (un frasco, una toalla) están en la superficie o se hunden según su
+  material; nada flota «en el aire».
+
+### 17.5 Paneles como balsa (P5, 19,5–23,7 s · «He used wall panels as a raft above rising water.»)
+- En el camarote contiguo (por la puerta abierta del segundo baño): Okene apoya los pies, agarra un panel de pared con las dos manos, tira
+  hasta que cede (anticipación → tirón → cede → retroceso) y lo arrastra al agua; junta dos paneles y **se sube con el pecho y luego las
+  rodillas**; los paneles se hunden un poco bajo su peso (contacto real, línea de agua sobre su borde).
+- El agua sube: un objeto flotante asciende junto a una tubería entre el inicio y el final del plano.
+- La linterna (de un chaleco, R) parpadea y se apaga al final del plano (hilo de luz).
+
+### 17.6 Martillazos (P6, 23,7–27,4 s · «He heard hammering… and struck the hull to answer.»)
+1. Oscuridad casi total; tres golpes lejanos y metálicos (en la pausa de «hammering…»). 2. Okene alza la cabeza, se queda quieto, escucha.
+3. Busca a tientas, encuentra el **filtro de un dispensador de agua** (cilindro pequeño). 4. Golpea la estructura metálica tres veces, con
+todo el brazo; leves vibraciones en la superficie del agua.
+- **Sin respuesta del buzo** ni señal de que lo oyó. El montaje pasa al buzo que avanza por otro tramo del pasillo (plano breve, sin sonido de
+  respuesta) y vuelve al presente: es contigüidad, no causa.
+
+### 17.7 No podía subir (P7, 27,4–32 s · «He couldn't just swim up; a fast ascent could kill him.»)
+- Presente: el buzo aplica la manguera de agua caliente y le acerca la asistencia respiratoria (AP). La cámara sale por el casco y sube: el
+  pecio invertido, el umbilical hacia la **campana** suspendida cerca del fondo; **inserto de profundidad** (X28) con la superficie arriba y la
+  campana abajo; un trazo recto hacia la superficie se desvanece. Okene nunca sube a nado.
+
+### 17.8 Casco y campana (P8, 32–37,8 s · «Divers fitted him with a helmet and guided him into a pressurized diving bell.»)
+- El buzo levanta el casco, se lo coloca y le ajusta el **arnés**; Okene lo sigue por el pasillo agarrado al umbilical; entran en la campana por
+  la escotilla inferior; se cierra. La campana sube por la **misma columna de agua** del P3.
+- **La campana:** esfera/cilindro compacto con escotilla inferior, luz interior cálida, cabrestante arriba; se lee como **cápsula de transferencia**
+  que conserva la presión del fondo (el agua no entra: la superficie del agua queda en la escotilla).
+
+### 17.9 Cámara de descompresión (P9, 37,8–42,4 s · «He then spent about two more days in a decompression chamber.»)
+- En cubierta, la campana se acopla al sistema; **corte esquemático: campana → túnel de transferencia → cámara**. La cámara es **otra pieza**:
+  cilindro horizontal más largo, fijo a cubierta, con litera, manta, ojo de buey y válvulas; colores distintos a la campana (campana amarilla, cámara blanca/gris).
+- Dentro: Okene envuelto en una manta, sentado y luego recostado; un técnico (nariz C) observa por el ojo de buey y ajusta una válvula; luz del
+  ojo de buey de tarde → noche → mañana una sola vez (X44). La presión baja «poco a poco»: aguja abstracta sin cifras.
+
+### 17.10 Cierre (P10, 42,4–46 s · «He was the only known survivor of the twelve.»)
+- Okene apoya la mano en el cristal del ojo de buey (rima con la mano del P1) → retroceso continuo al mar al amanecer, con el buque de apoyo
+  pequeño sobre el lugar del pecio. Sobrio. Ningún símbolo de víctimas ni cifras en pantalla. Fin en la última palabra + 0,5 s.
+
+### 17.11 E17 y E18 (siguen obligatorias)
+- **E17:** nariz C en Okene, los dos buzos y el técnico cuando su rostro sea visible; proporción C en frente, 3/4 y perfil; módulo copiado del #014;
+  sin tocar LV-1, E0 ni E1.
+- **E18:** la tabla §5 sigue vigente. **Parámetros de diseño** (sin dimensión histórica verificada): eslora/manga del AHTS, petrolero, buque de
+  apoyo, puerta, pasillo, campana y cámara. **Dato de fuente:** baño ≈ 1,2 × 1,2 m y bolsa de ≈ 1,2 m de alto (Reuters, «four foot»); ~30 m de profundidad.
+  Comprobación por plano: Okene respecto al baño; buzo respecto al pasillo (~60 % del ancho); casco respecto a la puerta (pasa agachándose);
+  equipo y umbilical por puertas y escotillas sin atravesarlas; campana para 2 buzos + Okene encogido; buque de apoyo **sobre** el pecio
+  (vertical de la campana), nunca a su lado en el fondo; manos, pies, cuerpo y herramientas con contacto; oclusión correcta tras mamparos y
+  marcos; superficie del agua horizontal y gravedad coherente; nadie atraviesa paredes ni flota sin causa física. Capturas a 9:16 y 270×480 por plano.
