@@ -1,0 +1,540 @@
+{
+ "source": "faster-whisper small.en (no prompt) aligned to approved #016 V2 + waveform snap; UNEDITED take",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "text": "river",
+   "start": 0.18,
+   "end": 0.42
+  },
+  {
+   "text": "beside",
+   "start": 0.42,
+   "end": 0.82
+  },
+  {
+   "text": "Parliament",
+   "start": 0.82,
+   "end": 1.3
+  },
+  {
+   "text": "stank",
+   "start": 1.3,
+   "end": 1.8
+  },
+  {
+   "text": "so",
+   "start": 1.8,
+   "end": 2.24
+  },
+  {
+   "text": "badly",
+   "start": 2.24,
+   "end": 2.95
+  },
+  {
+   "text": "that",
+   "start": 3.07,
+   "end": 3.22
+  },
+  {
+   "text": "lawmakers",
+   "start": 3.22,
+   "end": 3.58
+  },
+  {
+   "text": "passed",
+   "start": 3.58,
+   "end": 4.1
+  },
+  {
+   "text": "a",
+   "start": 4.1,
+   "end": 4.3
+  },
+  {
+   "text": "sewer",
+   "start": 4.3,
+   "end": 4.58
+  },
+  {
+   "text": "bill",
+   "start": 4.58,
+   "end": 4.92
+  },
+  {
+   "text": "in",
+   "start": 4.92,
+   "end": 5.18
+  },
+  {
+   "text": "eighteen",
+   "start": 5.32,
+   "end": 5.76
+  },
+  {
+   "text": "days.",
+   "start": 5.76,
+   "end": 6.42
+  },
+  {
+   "text": "Old",
+   "start": 7.03,
+   "end": 7.22
+  },
+  {
+   "text": "drains",
+   "start": 7.22,
+   "end": 7.5
+  },
+  {
+   "text": "were",
+   "start": 7.5,
+   "end": 7.8
+  },
+  {
+   "text": "built",
+   "start": 7.8,
+   "end": 7.98
+  },
+  {
+   "text": "for",
+   "start": 7.98,
+   "end": 8.22
+  },
+  {
+   "text": "rainwater,",
+   "start": 8.22,
+   "end": 8.92
+  },
+  {
+   "text": "but",
+   "start": 9.17,
+   "end": 9.28
+  },
+  {
+   "text": "flush",
+   "start": 9.28,
+   "end": 9.62
+  },
+  {
+   "text": "toilets",
+   "start": 9.62,
+   "end": 10.16
+  },
+  {
+   "text": "sent",
+   "start": 10.16,
+   "end": 10.46
+  },
+  {
+   "text": "sewage",
+   "start": 10.46,
+   "end": 10.88
+  },
+  {
+   "text": "through",
+   "start": 10.88,
+   "end": 11.22
+  },
+  {
+   "text": "them.",
+   "start": 11.22,
+   "end": 11.43
+  },
+  {
+   "text": "Summer",
+   "start": 12.11,
+   "end": 12.36
+  },
+  {
+   "text": "heat",
+   "start": 12.36,
+   "end": 12.68
+  },
+  {
+   "text": "and",
+   "start": 12.68,
+   "end": 12.96
+  },
+  {
+   "text": "low",
+   "start": 12.96,
+   "end": 13.2
+  },
+  {
+   "text": "water",
+   "start": 13.2,
+   "end": 13.62
+  },
+  {
+   "text": "made",
+   "start": 13.62,
+   "end": 13.98
+  },
+  {
+   "text": "the",
+   "start": 13.98,
+   "end": 14.14
+  },
+  {
+   "text": "stench",
+   "start": 14.14,
+   "end": 14.52
+  },
+  {
+   "text": "worse.",
+   "start": 14.52,
+   "end": 15.18
+  },
+  {
+   "text": "Inside",
+   "start": 15.76,
+   "end": 16.16
+  },
+  {
+   "text": "Parliament,",
+   "start": 16.16,
+   "end": 16.77
+  },
+  {
+   "text": "lawmakers",
+   "start": 17.01,
+   "end": 17.38
+  },
+  {
+   "text": "shut",
+   "start": 17.38,
+   "end": 17.88
+  },
+  {
+   "text": "the",
+   "start": 17.88,
+   "end": 18.06
+  },
+  {
+   "text": "windows.",
+   "start": 18.06,
+   "end": 18.65
+  },
+  {
+   "text": "Many",
+   "start": 19.19,
+   "end": 19.4
+  },
+  {
+   "text": "doctors",
+   "start": 19.4,
+   "end": 19.8
+  },
+  {
+   "text": "still",
+   "start": 19.8,
+   "end": 20.22
+  },
+  {
+   "text": "blamed",
+   "start": 20.22,
+   "end": 20.6
+  },
+  {
+   "text": "foul",
+   "start": 20.6,
+   "end": 21.02
+  },
+  {
+   "text": "air",
+   "start": 21.02,
+   "end": 21.36
+  },
+  {
+   "text": "for",
+   "start": 21.36,
+   "end": 21.66
+  },
+  {
+   "text": "cholera.",
+   "start": 21.66,
+   "end": 22.14
+  },
+  {
+   "text": "Interceptor",
+   "start": 22.74,
+   "end": 23.36
+  },
+  {
+   "text": "plans",
+   "start": 23.36,
+   "end": 23.64
+  },
+  {
+   "text": "had",
+   "start": 23.64,
+   "end": 23.88
+  },
+  {
+   "text": "stalled",
+   "start": 23.88,
+   "end": 24.28
+  },
+  {
+   "text": "for",
+   "start": 24.28,
+   "end": 24.58
+  },
+  {
+   "text": "two",
+   "start": 24.58,
+   "end": 24.92
+  },
+  {
+   "text": "years.",
+   "start": 24.92,
+   "end": 25.61
+  },
+  {
+   "text": "The",
+   "start": 26.15,
+   "end": 26.22
+  },
+  {
+   "text": "law",
+   "start": 26.22,
+   "end": 26.46
+  },
+  {
+   "text": "gave",
+   "start": 26.46,
+   "end": 26.7
+  },
+  {
+   "text": "the",
+   "start": 26.7,
+   "end": 26.86
+  },
+  {
+   "text": "Metropolitan",
+   "start": 26.86,
+   "end": 27.3
+  },
+  {
+   "text": "Board",
+   "start": 27.3,
+   "end": 27.78
+  },
+  {
+   "text": "of",
+   "start": 27.78,
+   "end": 27.92
+  },
+  {
+   "text": "Works",
+   "start": 27.92,
+   "end": 28.24
+  },
+  {
+   "text": "power",
+   "start": 28.24,
+   "end": 28.7
+  },
+  {
+   "text": "and",
+   "start": 28.7,
+   "end": 29.08
+  },
+  {
+   "text": "funding.",
+   "start": 29.08,
+   "end": 29.57
+  },
+  {
+   "text": "The",
+   "start": 30.24,
+   "end": 30.32
+  },
+  {
+   "text": "Board",
+   "start": 30.32,
+   "end": 30.58
+  },
+  {
+   "text": "built",
+   "start": 30.58,
+   "end": 30.84
+  },
+  {
+   "text": "giant",
+   "start": 30.84,
+   "end": 31.32
+  },
+  {
+   "text": "tunnels",
+   "start": 31.32,
+   "end": 31.74
+  },
+  {
+   "text": "to",
+   "start": 31.74,
+   "end": 32.0
+  },
+  {
+   "text": "carry",
+   "start": 32.0,
+   "end": 32.28
+  },
+  {
+   "text": "sewage",
+   "start": 32.28,
+   "end": 32.68
+  },
+  {
+   "text": "downstream,",
+   "start": 32.68,
+   "end": 33.61
+  },
+  {
+   "text": "away",
+   "start": 33.87,
+   "end": 34.18
+  },
+  {
+   "text": "from",
+   "start": 34.18,
+   "end": 34.48
+  },
+  {
+   "text": "central",
+   "start": 34.48,
+   "end": 34.82
+  },
+  {
+   "text": "London.",
+   "start": 34.82,
+   "end": 35.28
+  },
+  {
+   "text": "When",
+   "start": 35.88,
+   "end": 36.02
+  },
+  {
+   "text": "cholera",
+   "start": 36.02,
+   "end": 36.44
+  },
+  {
+   "text": "returned",
+   "start": 36.44,
+   "end": 36.9
+  },
+  {
+   "text": "in",
+   "start": 36.9,
+   "end": 37.12
+  },
+  {
+   "text": "1866,",
+   "start": 37.12,
+   "end": 38.41
+  },
+  {
+   "text": "it",
+   "start": 38.72,
+   "end": 38.82
+  },
+  {
+   "text": "hit",
+   "start": 38.82,
+   "end": 38.98
+  },
+  {
+   "text": "mainly",
+   "start": 38.98,
+   "end": 39.4
+  },
+  {
+   "text": "districts",
+   "start": 39.4,
+   "end": 39.84
+  },
+  {
+   "text": "not",
+   "start": 39.84,
+   "end": 40.22
+  },
+  {
+   "text": "yet",
+   "start": 40.22,
+   "end": 40.42
+  },
+  {
+   "text": "connected.",
+   "start": 40.42,
+   "end": 41.04
+  },
+  {
+   "text": "Built",
+   "start": 41.63,
+   "end": 41.88
+  },
+  {
+   "text": "amid",
+   "start": 41.88,
+   "end": 42.12
+  },
+  {
+   "text": "fears",
+   "start": 42.12,
+   "end": 42.54
+  },
+  {
+   "text": "of",
+   "start": 42.54,
+   "end": 42.71
+  },
+  {
+   "text": "poisoned",
+   "start": 42.83,
+   "end": 43.18
+  },
+  {
+   "text": "air,",
+   "start": 43.18,
+   "end": 43.7
+  },
+  {
+   "text": "the",
+   "start": 43.98,
+   "end": 44.08
+  },
+  {
+   "text": "sewers",
+   "start": 44.08,
+   "end": 44.52
+  },
+  {
+   "text": "helped",
+   "start": 44.52,
+   "end": 44.78
+  },
+  {
+   "text": "protect",
+   "start": 44.78,
+   "end": 45.32
+  },
+  {
+   "text": "drinking",
+   "start": 45.32,
+   "end": 45.66
+  },
+  {
+   "text": "water.",
+   "start": 45.66,
+   "end": 46.21
+  }
+ ]
+}

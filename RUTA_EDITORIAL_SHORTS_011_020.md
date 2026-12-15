@@ -26,7 +26,7 @@
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada por el usuario** (2026-12-11; nariz C; 8,1/10; publicación por el usuario pendiente) |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **producida y aprobada por el usuario** (2026-12-11; 8,2/10; pendiente de publicación) |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | producido y aprobado (2026-12-14); publicación prevista 15-dic-2026 |
-| #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | en investigación (fase 1, 2026-12-14) |
+| #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | producido (2026-12-15); pendiente de revisión del usuario |
 | #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | seleccionada; sin investigar |
 | #018 | Pig War (San Juan Islands, 1859) | I-016 | Historia / diplomacia / conflicto | seleccionada; sin investigar |
 | #019 | Flight 19 (1945) | I-031 | Aviación / historia / misterio | seleccionada; sin investigar |
@@ -178,7 +178,7 @@ investigación de cada Short.
 9. **Diferencia:** historia urbana y de salud pública: ciudad entera como protagonista.
 10. **Fuentes por investigar:** Hansard 1858; registros de la Metropolitan Board of Works; historia de Joseph Bazalgette;
     Museum of London; Science Museum; estudios sobre la teoría del miasma y el cólera (John Snow).
-11. **Estado:** seleccionada — ruta editorial #016; sin investigar.
+11. **Estado:** producido (2026-12-15), pendiente de revisión del usuario (guion V2 consolidado por el usuario, aprobado por Claude por delegación).
 12. **Riesgos:**
     - La relación causal «el olor → las alcantarillas» y el papel de la teoría del miasma deben matizarse.
     - Detalles populares como las cortinas empapadas: hay que verificarlos.
@@ -301,3 +301,4 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | 2026-12-11 | Estado: #014 aprobado por el usuario, pendiente de publicación; nueva REGLA E18 (coherencia peatones–vehículos) | usuario |
 | 2026-12-14 | Estado: #015 investigado; guion V2 aprobado; producido (sin cambio de historias ni de orden); pendiente de revisión; sigue el #016 | usuario / — |
 | 2026-12-14 | Estado: #015 aprobado por el usuario; publicación prevista 15-dic-2026; #016 en investigación (fase 1) | usuario / — |
+| 2026-12-15 | Estado: #016 guion V2 (usuario) aprobado por Claude por delegación; producido; pendiente de revisión (sin cambio de historias ni de orden) | usuario / Claude |

@@ -495,3 +495,25 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   (campana ≠ cámara) explicada sin cifras; E18 aplicada desde el diseño. **Lo peor:** el instante a mitad del vuelco; natación y paso del casco rígidos;
   interiores oscuros a tamaño de celular. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.
 - **Revisión del usuario (2026-12-14):** **aprobado para publicación**; publicación prevista el **15-dic-2026** (sin confirmar). Valoración: «un buen video»; seguir mejorando en todos los aspectos (no es regla). MP4, portadas y nota 8,1/10 sin cambios. Sigue el #016 (Great Stink).
+
+## #016 — The Great Stink of London (1858) — PRODUCIDO (2026-12-15); pendiente de revisión del usuario
+
+- **Fase 1 (2026-12-14):** investigación `INVESTIGACION_016_GREAT_STINK_LONDON.md` (Hansard 1857–1858, Historic England, Science Museum, Halliday BMJ 2001,
+  Crossness, Grace's Guide; London Museum, ICE, parliament.uk Living Heritage y otros bloqueados), preproducción y guion V1 (113 palabras).
+- **Revisión consolidada del usuario (2026-12-14):** historia, investigación y dirección visual aprobadas en concepto; texto V2 dado por el usuario (107
+  palabras: sin cortinas químicas, Metropolitan Board of Works en vez de «Bazalgette's board», sistema antiguo de lluvia, «mainly districts not yet connected»).
+  **Claude revisó y aprobó el V2 por delegación expresa** y produjo sin más pausas.
+- **Producción:** `output/the_unlikely_show_016_great_stink.mp4` (46,7 s, 1.401 cuadros, sha `328f6308…`) + `_script_v1/_v2.md`, `_preproduction.md` (actualizada
+  al V2), `_narration_raw_elevenlabs.mp3`, `_narration.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`, `_camera_measure.json`,
+  `_stems/`, `_qa.md`, `_cover(.png/.jpg)` («LONDON'S RIVER / STANK»), `_cover_ALT(.png/.jpg)` («A SEWER LAW / IN 18 DAYS»), `_cover_notes.md`,
+  `_cover_check.jpg`, `_publish.md`, `the_unlikely_show_016_vidiq_brief.md`, `the_unlikely_show_016_visual_decisions.md`, `the_unlikely_show_016_cast_sheet.png`,
+  `the_unlikely_show_016_e18_phone_check.jpg`.
+- **Fuente:** `shorts-caricatura/src/videos/stink/` (composiciones `Stink`, `StinkCover` en la entrada propia `src/index016.ts` / `src/Root016.tsx`;
+  **`src/Root.tsx` sin cambios**); `RENDERIZAR_TUS016.bat`; `scripts/stills_016.mjs`, `scripts/sheet_016.py`; `sonido/*_016.py`, `timing016.py`, `shots016.py`.
+- **Voz:** Brad, una generación, 672 créditos (estimación 672; contador 2.527 → 3.199), sin editar (46,4 s, 2,32 p/s); Whisper oyó el guion completo.
+- **Medidas:** cámara 85,8 %, 0 cortes duros, 0 saltos; −14,2 LUFS / −2,3 dBTP; margen mínimo 8,6 dB (MP4); 0 interrupciones; música en celular 18,4 dB.
+- **Puntuaciones:** hook 7,5 · rigor 9,5 · narrativa 8 · visual 7,5 · engagement 7,5 · personajes 7 · cámara 8 · entornos 8 · voz 7,5 · mezcla 8 ·
+  efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **7,9**.
+- **Lo mejor:** rigor (18 días bien medidos, aguas sin tratar, Board ≠ Bazalgette, sin anacronismos de Westminster); escala coherente en personas, caballo,
+  cab y edificios; el giro final con la fuente pública. **Lo peor:** caballo rígido, ujier de espaldas, mano del mapa simple, ciclos de la obra; gancho más
+  lento que el #015. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.

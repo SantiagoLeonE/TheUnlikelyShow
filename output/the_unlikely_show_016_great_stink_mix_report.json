@@ -1,0 +1,85 @@
+{
+ "master_lufs": -14.2,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -17.7,
+ "limiter_max_gr_db": -0.63,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.2,
+  "ambience": 17.6,
+  "sfx": 14.2
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 18.4,
+  "ambience": 22.6,
+  "sfx": 16.3
+ },
+ "word_margin_db": {
+  "median": 12.6,
+  "p10": 8.8,
+  "min": 7.1,
+  "worst": [
+   [
+    "but",
+    7.1
+   ],
+   [
+    "for",
+    7.3
+   ],
+   [
+    "them.",
+    7.4
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 15,
+  "150-250": 20,
+  "250-4k": 55,
+  ">4k": 10
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   12.8
+  ],
+  [
+   "old drains",
+   10.8
+  ],
+  [
+   "low water",
+   13.0
+  ],
+  [
+   "windows",
+   15.2
+  ],
+  [
+   "foul air",
+   14.7
+  ],
+  [
+   "plans + law",
+   13.9
+  ],
+  [
+   "tunnels",
+   11.1
+  ],
+  [
+   "1866",
+   13.5
+  ],
+  [
+   "close",
+   10.9
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

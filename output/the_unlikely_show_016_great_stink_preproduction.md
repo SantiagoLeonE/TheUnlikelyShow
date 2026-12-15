@@ -1,8 +1,9 @@
-# The Unlikely Show #016 — The Great Stink of London — PREPRODUCCIÓN (fase 1)
+# The Unlikely Show #016 — The Great Stink of London — PREPRODUCCIÓN (actualizada al guion V2)
 
-- **Historia:** I-008 (ruta editorial #016). **Estado:** guion V1 + esta preproducción pendientes de la revisión del usuario.
-- **Sin voz, sin créditos, sin personajes ni escenas finales, sin composiciones, sin cambios en `Root.tsx`, LV-1, E0/E1.**
-- Investigación: `INVESTIGACION_016_GREAT_STINK_LONDON.md`. Guion: `output/the_unlikely_show_016_great_stink_script_v1.md` (113 palabras).
+- **Historia:** I-008 (ruta editorial #016). **Estado:** concepto aprobado por el usuario (revisión consolidada 2026-12-14); escenas ajustadas al
+  guion V2 (`output/the_unlikely_show_016_great_stink_script_v2.md`). La versión de fase 1 queda en el historial de Git (commit 821bc1d8).
+- LV-1, E0/E1 y el kit congelado intactos.
+- Investigación: `INVESTIGACION_016_GREAT_STINK_LONDON.md`. Guion: V2 (107 palabras); V1 conservado.
 - **Ruta técnica prevista:** LV-1 nativo en Remotion (SVG por capas + rig LV-1, X40), copiando a `src/videos/stink/` el módulo de personas del #015
   (`drawNose()` C) y `poses.mjs`; ampliando poses de cuerpo completo (§6).
 
@@ -31,20 +32,23 @@
   → la Board (verde oscuro y latón) → túnel (ladrillo naranja con faroles) → 1866 (mapa sepia) → final al atardecer (azules limpios, río con reflejos).
   Nada de marrón uniforme.
 - **El olor visible (con moderación):** una capa de bruma amarillenta que se ondula desde el río, partículas en el aire caliente, reflejos rotos en el agua,
-  espuma y lodo en la orilla; reacciones humanas (pañuelos, ventanas, cortinas). **Sin** residuos modernos, sin animales muertos, sin chistes escatológicos.
+  espuma y lodo en la orilla; reacciones humanas (pañuelos, ventanas). **Sin** residuos modernos, sin animales muertos, sin chistes escatológicos.
 
-## 3. Guion visual por escena (tiempos estimados a ~2,5 p/s; se rehacen con la voz real, E7)
-| # | Frase | Imagen | Acción | Cámara | Luz | Sonido |
+## 3. Guion visual por escena — V2 (tiempos reales se fijan con la voz, E7)
+| # | Frase V2 | Imagen | Acción | Cámara | Luz | Sonido |
 |---|---|---|---|---|---|---|
-| A 0–5 s | The river outside Parliament stank so badly… eighteen days. | **Cuadro 0:** desde el agua, el Palacio de Westminster (obras arriba) sobre una orilla de fango; bruma amarillenta; un barquero en primer término tapándose la nariz | el barquero se gira con asco; en la terraza dos parlamentarios se cubren con pañuelos; un oficinista cruza deprisa con un legajo | travelling lateral sobre el agua → leve grúa hacia la terraza | mediodía caliente, cielo blanquecino | agua lenta, gaviotas lejanas, remos, murmullo; música incómoda (pulso tenue) |
-| B 5–9 s | London, 1858: flush toilets and old drains poured sewage into the Thames. | **corte esquemático** (se abre desde la calle): una casa con su inodoro → desagüe → alcantarilla de calle → salida al río | flujo animado por tubos (sin flechas sobre personajes); una criada vacía un cubo en la cocina | descenso de cámara a través de la calzada | luz de diagrama sobre papel envejecido | agua en tubos, goteo |
-| C 9–12 s | Then a scorching summer left the river reeking. | la orilla con marea baja: bancos de fango brillantes, sol, aire que vibra | una pasajera de vapor se gira y se tapa; un niño en la escalera de agua retrocede | panorámica lenta a lo largo del fango | sol duro, calima | zumbido de calor, chapoteo |
-| D 12–16 s | Lawmakers shut their windows; their curtains were reportedly soaked in chemicals. | sala de comisión con vista al río: bancos de madera, estanterías, lámparas de gas | un ujier cierra la ventana gótica con las dos manos; dos asistentes cuelgan una cortina mojada sacada de un cubo; un parlamentario se aparta | travelling interior de la ventana a las cortinas | interior cálido, luz de ventana amarillenta | cierre de ventana, tela mojada, murmullo de sala |
-| E 16–19 s | Most experts believed foul air itself spread cholera. | una calle: la bruma entra entre fachadas; un médico con chistera y un caballero con pañuelo; acera elevada, calzada con un cab detenido (E18) | el médico señala el aire, el caballero se cubre; una mujer cierra una contraventana | órbita corta | luz turbia | **silencio musical declarado** tras «cholera.»; viento suave, cascos lejanos |
-| F 19–26 s | New sewer plans had stalled… money and power to build them. | la oficina de la Board: mesa con planos, legajo polvoriento de planes rechazados, mapa de Londres en la pared | Bazalgette (respetuoso, ropa de 1858, sin caricatura exagerada) sopla el polvo del legajo, desenrolla el plano con las dos manos; un secretario deja la ley con lacre sobre la mesa | empuje de la ventana al plano | oficina verde oscura, lámpara de gas cálida | papel, lacre, reloj |
-| G 26–32 s | Giant tunnels caught the sewage and carried it far downstream… | **corte esquemático 2:** el interceptor paralelo al río corta los desagües antiguos y lleva el flujo hacia el este; transición a la obra real: zanja abierta en la calle con andamios y un túnel de ladrillo | peones cavan con pala, empujan carretillas, colocan ladrillos; un capataz revisa el nivel | descenso desde la calle a la zanja → travelling dentro del túnel | faroles de obra cálidos, polvo en el aire | palas, ladrillos, martillos, agua en el túnel |
-| H 32–37 s | When cholera returned in 1866, it struck mainly where the tunnels hadn't reached. | mapa de Londres que se ilumina de oeste a este; un barrio del este queda sombreado (sin cifras) | una mano (Farr, genérico) marca el barrio con un lápiz | empuje sobre el mapa | sepia con luz de lámpara | pluma, música grave |
-| I 37–42 s | Built to fight a smell, the tunnels also helped protect drinking water. | una fuente/caño público: una mujer llena una jarra con agua clara → la cámara se eleva sobre el Victoria Embankment (1870) con jardines y la ventana gótica abierta | la mujer bebe/sonríe; un niño abre la ventana (rima con D) | grúa ascendente | atardecer limpio, reflejos en el río | ciudad tranquila, agua limpia, música que se resuelve |
+| A | The river beside Parliament stank so badly that lawmakers passed a sewer bill in eighteen days. | **Cuadro 0:** desde el agua, la fachada fluvial del Palacio (encuadre parcial; torres con andamio, **sin esfera de reloj**), orilla de fango expuesta, escaleras de agua; bruma tenue y baja que sale **del río** (calor), nunca humo de chimenea ni nube amarilla sobre la ciudad | barquero en primer término se gira con asco; en la terraza dos parlamentarios con pañuelos; un oficinista cruza deprisa con un legajo | travelling lateral sobre el agua → leve grúa a la terraza | mediodía caliente | agua lenta, remos, murmullo; pulso incómodo |
+| B | Old drains were built for rainwater, but flush toilets sent sewage through them. | **corte esquemático** en 4 pasos legibles: 1 inodoro de cisterna → 2 desagüe de la casa → 3 alcantarilla antigua de la calle (con rejilla de lluvia: primero cae lluvia) → 4 salida al Támesis | primero corre agua de lluvia azul por la red; luego entra el flujo marrón desde el inodoro por el mismo camino hasta el río; un único recorrido, sin tubos cruzados | descenso a través de la calzada | diagrama sobre papel envejecido | lluvia, cisterna, agua en tubos |
+| C | Summer heat and low water made the stench worse. | orilla con el río bajo: bancos de fango brillantes, línea de agua alta marcada en el muro, sol, aire que vibra | una pasajera de vapor se tapa; un niño en la escalera de agua retrocede | panorámica lenta por el fango | sol duro | zumbido de calor, chapoteo |
+| D | Inside Parliament, lawmakers shut the windows. | sala de comisión con vista al río: madera, bancos, estanterías, ventanas góticas, cortinas (secas, decorado), lámparas de gas, papeles | **acción principal:** un ujier cierra la ventana gótica con las dos manos; un parlamentario se tapa y vuelve a su papel. **Sin cortinas mojadas ni químicos** | travelling interior hacia la ventana | interior cálido | cierre de ventana, murmullo |
+| E | Many doctors still blamed foul air for cholera. | calle victoriana con acera elevada, bordillo y calzada (cab con caballo enganchado, E18); bruma muy sutil que sube del río al fondo | un médico señala el aire; un caballero y una mujer se cubren la cara. **Sin microbios, sin olor antropomorfo** | órbita corta | luz turbia | viento suave, cascos lejanos; silencio musical declarado tras «cholera.» |
+| F | Interceptor plans had stalled for two years. / The law gave the Metropolitan Board of Works power and funding. | oficina de la Board: mesa, mapa de Londres en la pared, planos de interceptores, legajo polvoriento de planes anteriores (sellos de rechazo sin texto), secretario, reloj, tintero | Bazalgette (ingeniero jefe) sopla el polvo del legajo y desenrolla el plano; luego el secretario deja la ley lacrada sobre la mesa de la Board. **Ni bolsa de dinero ni Bazalgette solo**: la ley va a la institución | empuje lento hacia la mesa | verde oscuro + latón, gas cálido | papel, lacre, reloj |
+| G | The Board built giant tunnels to carry sewage downstream, away from central London. | **corte esquemático 2:** el interceptor paralelo al río recoge los desagües antiguos antes del río y lleva el flujo **marrón** hacia el este, fuera de cuadro; luego la obra: zanja abierta y túnel de ladrillo | peones: excavar, transportar ladrillos, empujar carretilla, colocar ladrillos; capataz con nivel; ingeniero revisa un plano. **Sin depuradora; el agua no sale limpia** | descenso calle → zanja → travelling en el túnel | faroles de obra cálidos | palas, ladrillos, martillos |
+| H | When cholera returned in 1866, it hit mainly districts not yet connected. | mapa esquemático (no cartografía exacta): la red se ilumina de oeste a este; **un área** del este queda sin conectar y sombreada; parte del este sí conectada | una mano marca el área con lápiz | empuje sobre el mapa | sepia | pluma, música grave |
+| I | Built amid fears of poisoned air, the sewers helped protect drinking water. | **fuente pública de agua potable** (caño de hierro), independiente del río: una mujer llena una jarra; **nadie bebe del Támesis**; luego **corte temporal explícito** (fundido + cartela «LATER» en el mundo, sin cifra) a la orilla con el **Victoria Embankment** posterior | la mujer llena la jarra y sonríe; la ventana gótica abierta (rima con D) | grúa ascendente tras el salto | atardecer limpio | ciudad tranquila, resolución musical |
+
+**Notas de Westminster (§4 del brief):** en 1858 nada de Victoria Embankment; Torre del Reloj sin reloj funcionando (el reloj arrancó en 1859) y con
+andamio; el nuevo puente de Westminster en obras (1854–62) → fuera de encuadre. Si un elemento no se puede verificar: encuadre parcial.
 
 ## 4. Escalas comunes (E18) — parámetros de diseño, no datos históricos
 | Elemento | Medida de diseño |
@@ -59,14 +63,14 @@
 | Barco de vapor del río | 30–40 m (lejano) |
 
 ## 5. Personajes (todos con nariz C, E17)
-Barquero · dos parlamentarios (levita, chistera) · oficinista · criada · pasajera con crinolina · niño · ujier · dos asistentes · médico · caballero ·
+Barquero · dos parlamentarios (levita, chistera) · oficinista · pasajera con crinolina · niño · ujier · médico · caballero ·
 **Joseph Bazalgette** (sobrio, ropa de oficina de 1858, sin retrato fiel ni rasgos exagerados; se puede sugerir el bigote ancho conocido de sus retratos,
 sin caricaturizar) · secretario · 4 peones (gorra, chaleco, camisa remangada) · capataz · Farr (solo mano y manga) · mujer en la fuente.
 Expresiones: asco contenido, incomodidad, preocupación, concentración, alivio, satisfacción tranquila.
 
 ## 6. Acciones de cuerpo completo (anticipación → acción → reacción → asentamiento)
 remar y girarse · cubrirse con un pañuelo · caminar deprisa con un legajo · vaciar un cubo · retroceder en una escalera · **cerrar una ventana gótica con las
-dos manos** · **escurrir y colgar una cortina** · cerrar una contraventana · señalar el aire · soplar polvo · **desenrollar un plano** · dejar un documento
+dos manos** · cerrar una contraventana · señalar el aire · soplar polvo · **desenrollar un plano** · dejar un documento
 con lacre · **cavar con pala** · **empujar una carretilla** · colocar ladrillos con paleta · revisar un nivel · marcar un mapa · llenar una jarra · abrir una ventana.
 Nuevo para este Short: transiciones entre poses interpoladas en 6–10 cuadros (lección #010/#015) y posiciones de manos calculadas desde el esqueleto (X50).
 
@@ -80,7 +84,7 @@ Objetivo de movimiento > 80 % sin forzarlo; 0–1 cortes duros.
 - **Ambiente:** ciudad victoriana (cascos y ruedas de hierro sobre adoquín, pregones lejanos, campanas), agua del Támesis (lenta, chapoteo en el fango),
   interior parlamentario (murmullo, madera, papel), oficina (reloj, pluma), obra (palas, ladrillos, martillos, agua corriendo en el túnel), final (ciudad
   tranquila, gaviotas).
-- **Efectos clave:** cierre de ventana, cortina mojada, lacre, palas/carretillas, flujo en el túnel. Solo en huecos sin voz cuando puedan tapar palabras
+- **Efectos clave:** cierre de ventana, lacre, palas/carretillas, flujo en el túnel. Solo en huecos sin voz cuando puedan tapar palabras
   débiles (lección #015).
 - **Música:** incomodidad (pulso tenue, cuerdas pulsadas) → tensión (crescendo hasta «spread cholera.» + silencio declarado) → actividad de ingeniería
   (ritmo de trabajo) → resolución cálida al final. Música 12–18 dB y efectos ~11–16 dB bajo la voz; −14 LUFS; ducking suave en pausas, fondo continuo (X33).
@@ -96,16 +100,18 @@ Objetivo de movimiento > 80 % sin forzarlo; 0–1 cortes duros.
   líneas de flotación y oclusiones.
 
 ## 10. Plan de control de calidad
-Hoja de reparto (X34, 4 vistas + expresiones) · hoja de accesorios (pala, carretilla, cortina, ventana, plano, ley con lacre) · fotos por plano + lista E18 ·
+Hoja de reparto (X34, 4 vistas + expresiones) · hoja de accesorios (pala, carretilla, ventana, plano, ley con lacre) · fotos por plano + lista E18 ·
 brillo y lectura a 270×480 · detector de saltos · `medir_30fps.py` sin subtítulos · validación real del render · márgenes por palabra (WAV y MP4) ·
 continuidad del fondo · subtítulos sin duplicar · portadas (2) con `cover_check.py`.
 
 ## 11. Riesgos
 | Riesgo | Mitigación |
 |---|---|
-| Causalidad exagerada («Parliament fixed the sewers») | guion: «rushed a law through»; «had stalled for two years»; «Bazalgette's board got money and power» |
-| Cortinas químicas (solo fuentes secundarias) | «reportedly», sin nombrar el compuesto |
-| Westminster en obras / sin Embankment en 1858 | verificar las torres antes de dibujarlas; orilla de fango; Embankment solo en el final (1870+) |
+| Causalidad exagerada («Parliament fixed the sewers») | V2: «passed a sewer bill»; «Interceptor plans had stalled»; la ley da poder y fondos a la **Metropolitan Board of Works** |
+| Cortinas químicas (solo fuentes secundarias) | fuera de la narración y de la imagen (V2); quedan solo en la investigación como R |
+| Westminster en obras / sin Embankment en 1858 | encuadre parcial, andamios, sin reloj; orilla de fango; Embankment solo tras el salto temporal del final |
+| Depuradora implícita | flujo marrón en el interceptor y en la salida; ningún agua «limpia» saliendo de los túneles |
+| Agua potable del río | fuente/caño independiente; nadie bebe del Támesis |
 | Morbo o escatología | bruma, lodo y reacciones; nada explícito |
 | Bazalgette caricaturizado | rasgos sobrios, nariz C, sin exagerar bigote ni gestos |
 | E18 en calles | §9 |
