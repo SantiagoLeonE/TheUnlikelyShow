@@ -7,7 +7,7 @@
 - **Lenguaje visual:** LV-1 + **nariz C (REGLA E17)**; primera producción con la **REGLA E18** aplicada desde el diseño.
 - **Fuente editable:** `shorts-caricatura/src/videos/okene/` (`scene.mjs`, `sets.mjs`, `people.mjs`, `poses.mjs`, `cover.mjs`, `castsheet.mjs`; composiciones
   `Okene` y `OkeneCover`). Lanzador `RENDERIZAR_TUS015.bat`. Fotos `scripts/stills_015.mjs` + hojas `scripts/sheet_015.py`. Sonido `sonido/*_015.py`.
-- **Estado:** **producido y pendiente de revisión del usuario.** No aprobado, no publicado. Claude no puede escuchar.
+- **Estado:** **producido y aprobado por el usuario; publicación prevista para el 15 de diciembre de 2026** (sin confirmar que se haya publicado). Claude no puede escuchar.
 
 ## 1. Técnica (medido sobre el MP4 final)
 | Control | Resultado |
@@ -121,11 +121,13 @@
 5. **Tamaño:** 2160x3840; JPG 0,39 y 0,44 MB. 6. **MP4 sin cambios.** 7. **El gancho no se modifica.** Composiciones propias (`OkeneCover`), sin fotogramas de terceros.
 
 ## 11. Recomendación de publicación
-Lista para la revisión del usuario. **No monetizar**; «| elevenlabs.io». YouTube: **PENDING VIDiQ** (`_vidiq_brief.md`). TikTok: `_publish.md`.
+Aprobada por el usuario; publicación prevista el 15-dic-2026. **No monetizar**; «| elevenlabs.io». YouTube: **PENDING VIDiQ** (`_vidiq_brief.md`). TikTok: `_publish.md`.
 Horario: YouTube 12:00 / TikTok 15:00 (Bogotá). Claude no publica.
 
 ## 12. Revisión humana del usuario
-Pendiente. Puntos sugeridos: 1) pronunciación de «Okene»; 2) el gancho a tamaño de celular (¿se lee la mano como de una persona viva?); 3) el instante a mitad
+**2026-12-14: APROBADO por el usuario para publicación**; publicación prevista para el **15 de diciembre de 2026** (no confirmada todavía). Valoración general: «un buen video», con la indicación de **seguir mejorando en todos los aspectos** (observación general, no es regla ni señala un defecto concreto). La nota (8,1/10), la duración (41,1 s), las mediciones, el SHA-256, el guion V2, los créditos y la aplicación de E17/E18 no cambian; MP4 y portadas sin cambios.
+
+Antes de la revisión: Puntos sugeridos: 1) pronunciación de «Okene»; 2) el gancho a tamaño de celular (¿se lee la mano como de una persona viva?); 3) el instante a mitad
 del vuelco; 4) la pausa y los golpes de «hammering…»; 5) la respiración del buzo y la mezcla en el celular; 6) portadas.
 
 ## 13. Aprendizajes (observaciones, no reglas)

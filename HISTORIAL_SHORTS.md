@@ -474,7 +474,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Cierre (2026-12-11):** **aprobado por el usuario**; pendiente de publicación. Observación del usuario: escena urbana ≈ 00:08–00:12 con
   escala y profundidad incoherentes (peatones que parecen caminar sobre los coches) → **REGLA E18**. MP4 sin cambios.
 
-## #015 — Harrison Okene, Jascon-4, Nigeria (2013) — PRODUCIDO (2026-12-14), pendiente de revisión del usuario
+## #015 — Harrison Okene, Jascon-4, Nigeria (2013) — PRODUCIDO Y APROBADO (2026-12-14); publicación prevista 15-dic-2026
 
 - **Fase 1 (2026-12-14):** investigación `INVESTIGACION_015_HARRISON_OKENE.md` (DCN, armadora/Maritime Executive/MarineLink, Reuters, AP vía Fox/KSL,
   National Geographic, ABC, gCaptain, Unique Hydra leídos; The Nation, The Guardian, AP-citynews, News24 y British Diver no accesibles), preproducción y guion
@@ -494,3 +494,4 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Lo mejor:** el gancho (la mano viva en el haz, paradoja a 0,46 s); la bolsa de aire con el agua siempre horizontal; la segunda etapa del rescate
   (campana ≠ cámara) explicada sin cifras; E18 aplicada desde el diseño. **Lo peor:** el instante a mitad del vuelco; natación y paso del casco rígidos;
   interiores oscuros a tamaño de celular. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.
+- **Revisión del usuario (2026-12-14):** **aprobado para publicación**; publicación prevista el **15-dic-2026** (sin confirmar). Valoración: «un buen video»; seguir mejorando en todos los aspectos (no es regla). MP4, portadas y nota 8,1/10 sin cambios. Sigue el #016 (Great Stink).

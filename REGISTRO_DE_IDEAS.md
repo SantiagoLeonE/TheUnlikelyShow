@@ -48,8 +48,8 @@ autorización expresa del usuario.
 | #012 | Ann Hodges — Meteorite Strike (1954) | I-024 | Ciencia / curiosidad / historia personal | **publicada** por el usuario (aprobada; producida 2026-12-06; plataforma y fecha de publicación no registradas) |
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada** (2026-12-11; 8,1/10; publicación por el usuario pendiente) |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **producida y aprobada por el usuario** (2026-12-11; 8,2/10; pendiente de publicación) |
-| #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | **producido (2026-12-14); pendiente de revisión del usuario** |
-| #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | seleccionada (sin investigar) |
+| #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | **producido y aprobado (2026-12-14); publicación prevista 15-dic-2026** |
+| #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | en investigación (fase 1, 2026-12-14) |
 | #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | seleccionada (sin investigar) |
 | #018 | Pig War (San Juan Islands, 1859) | I-016 | Historia / diplomacia / conflicto | seleccionada (sin investigar) |
 | #019 | Flight 19 (1945) | I-031 | Aviación / historia / misterio | seleccionada (sin investigar) |
@@ -62,7 +62,7 @@ autorización expresa del usuario.
 | Idea | Historia | Nota |
 |---|---|---|
 | I-029 | Halifax Explosion (1917) | reservada → **asignada al #011** (ruta editorial, 2026-12-04) |
-| I-030 | Harrison Okene (2013) | reservada → asignada al #015 (2026-12-04) → **producido 2026-12-14, pendiente de revisión** |
+| I-030 | Harrison Okene (2013) | reservada → asignada al #015 (2026-12-04) → **producido y aprobado 2026-12-14; publicación prevista 15-dic-2026** |
 | I-031 | Flight 19 (1945) | reservada → **asignada al #019** (ruta editorial, 2026-12-04) |
 
 ---
@@ -98,7 +98,7 @@ autorización expresa del usuario.
 | I-027 | Naturaleza / ingeniería | Lake Peigneur, Luisiana, 1980: una plataforma de perforación perfora una mina de sal bajo el lago y el lago se vacía por el agujero | «This lake disappeared into a hole.» | barcazas que reaparecen; el canal al Golfo corre al revés y rellena el lago; 51 personas salen ilesas; MSHA no pudo determinar la causa | Alto (remolino, barcazas tragadas) | MSHA 1981; BEG/Autin 1984; UPI 1980 | **producida → Short #009** (2026-11-30, 8,1/10, no publicado) |
 | I-028 | Supervivencia | Poon Lim, 1942–1943: superviviente de un barco torpedeado, solo en una balsa | «He survived 133 days alone on a raft.» | resorte de linterna → anzuelo; tiburón con gaviotas de cebo; un barco lo vio y siguió | Alto (océano, balsa, soledad) | uboat.net; Guinness; London Gazette 36091; NYT 17-jul-1943 (vía cita) | **producida → Short #010** (2026-12-01): «133 days» (Guinness; prensa de 1943: 132); récord dicho «alone on a raft»; sin cifra de muertos (52/53/56); aviones, U-boat durante la deriva y manuales de la Marina fuera (mal sustentados) |
 | I-029 | Historia / desastre | Halifax Explosion, 6 dic 1917: colisión del SS Mont-Blanc (cargado de explosivos) con el SS Imo; la explosión devastó Halifax | «One of the largest human-made explosions before nuclear weapons.» | (por investigar) | Alto | por investigar — **⚠ la comparación «la mayor antes de las armas nucleares» debe verificarse con fuentes fiables antes de usarla** | **producida → Short #011** (2026-12-05; guion v3 aprobado, 8,1/10, **Short aprobado por el usuario 2026-12-05**, no publicado) — ruta editorial #011; primer Short en LV-1; `output/the_unlikely_show_011_halifax_explosion.mp4`; investigación `INVESTIGACION_011_HALIFAX_EXPLOSION.md` |
-| I-030 | Supervivencia | Harrison Okene, 2013: cocinero hallado vivo dentro de un remolcador hundido tras ~60 horas en una bolsa de aire | «He was found alive inside a sunken ship.» | (por investigar) | Alto (existen grabaciones del rescate, útiles como referencia visual — solo para estudio, no se copian) | investigada (`INVESTIGACION_015_HARRISON_OKENE.md`) | **producido 2026-12-14** (`output/the_unlikely_show_015_harrison_okene.mp4`, 8,1/10); pendiente de revisión del usuario · antes: seleccionada (ruta #015, 2026-12-04), reservada (2026-11-23) |
+| I-030 | Supervivencia | Harrison Okene, 2013: cocinero hallado vivo dentro de un remolcador hundido tras ~60 horas en una bolsa de aire | «He was found alive inside a sunken ship.» | (por investigar) | Alto (existen grabaciones del rescate, útiles como referencia visual — solo para estudio, no se copian) | investigada (`INVESTIGACION_015_HARRISON_OKENE.md`) | **producido 2026-12-14** (`output/the_unlikely_show_015_harrison_okene.mp4`, 8,1/10); **aprobado por el usuario**, publicación prevista 15-dic-2026 · antes: seleccionada (ruta #015, 2026-12-04), reservada (2026-11-23) |
 | I-031 | Aviación / misterio | Flight 19, 1945: desaparecen cinco aviones de entrenamiento; el avión de rescate enviado a buscarlos también desaparece | «Five planes vanished. Then the plane sent to find them vanished too.» | (por investigar) | Alto | NHHC (H-Gram 057) | **seleccionada — ruta editorial #019** (aprobada por el usuario 2026-12-04; ver `RUTA_EDITORIAL_SHORTS_011_020.md`); sin investigar ni producir · antes: **reservada**, sin número asignado (2026-11-23) |
 
 ## Cómo añadir una idea

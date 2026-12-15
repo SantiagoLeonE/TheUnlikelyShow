@@ -402,7 +402,10 @@ Ninguno.
 
 ## Registro de cambios
 
-- 2026-12-14 — Incorpora #015 (`AUDITORIAS/SHORT_015_AUDITORIA.md`, 8,1/10; producido, pendiente de revisión del usuario): primera producción con E18 aplicada desde el
+- 2026-12-14 (cierre #015) — **#015 aprobado por el usuario**; publicación prevista el 15-dic-2026 (sin confirmar). Valoración general: «un buen video», seguir mejorando
+  en todos los aspectos (observación general, no es regla). Nota 8,1/10 y mediciones sin cambios. Sin reglas nuevas.
+
+- 2026-12-14 — Incorpora #015 (`AUDITORIAS/SHORT_015_AUDITORIA.md`, 8,1/10; producido; aprobado después por el usuario): primera producción con E18 aplicada desde el
   diseño (3 incoherencias de escala corregidas antes del render); paradoja a 0,46 s (la racha de paradoja tardía se rompe); X13 (PATRÓN-6), X18 (PATRÓN-10),
   X21 (PATRÓN-6), X34 (PATRÓN-5), X41 (PATRÓN-5); X50–X52 nuevos (HIPÓTESIS); 3 errores nuevos (OBS-1). Sin reglas nuevas. Sin cambios en LV-1, E0, E1, E17.
 
