@@ -1,0 +1,81 @@
+{
+ "master_lufs": -14.3,
+ "true_peak_dbtp": -2.6,
+ "rms_dbfs": -18.0,
+ "limiter_max_gr_db": -0.79,
+ "voice_speech_lufs": -14.1,
+ "below_voice_db_fullband": {
+  "music": 16.5,
+  "ambience": 18.0,
+  "sfx": 13.1
+ },
+ "below_voice_db_phone_sim_hp250": {
+  "music": 17.9,
+  "ambience": 21.7,
+  "sfx": 14.0
+ },
+ "word_margin_db": {
+  "median": 12.0,
+  "p10": 8.0,
+  "min": 6.4,
+  "worst": [
+   [
+    "and",
+    6.4
+   ],
+   [
+    "of",
+    6.5
+   ],
+   [
+    "and",
+    7.4
+   ]
+  ]
+ },
+ "spectrum_mix_pct": {
+  "<150Hz": 20,
+  "150-250": 22,
+  "250-4k": 49,
+  ">4k": 9
+ },
+ "sections_voice_minus_bed_lu": [
+  [
+   "hook",
+   14.8
+  ],
+  [
+   "reveal",
+   15.2
+  ],
+  [
+   "capsize",
+   9.6
+  ],
+  [
+   "inside",
+   12.4
+  ],
+  [
+   "hammering",
+   16.2
+  ],
+  [
+   "rescue",
+   10.5
+  ],
+  [
+   "chamber",
+   10.0
+  ],
+  [
+   "close",
+   13.9
+  ]
+ ],
+ "safeguard_max_db": {
+  "mu": 2.0,
+  "am": 3.0,
+  "sx": 12.0
+ }
+}

@@ -42,6 +42,9 @@ import { EmuWarCover } from "./videos/emu/EmuWarCover";
 import { TOTAL as TOTAL_014 } from "./videos/citicorp/timing";
 import { CiticorpShort } from "./videos/citicorp/CiticorpShort";
 import { CiticorpCover } from "./videos/citicorp/CiticorpCover";
+import { TOTAL as TOTAL_015 } from "./videos/okene/timing";
+import { OkeneShort } from "./videos/okene/OkeneShort";
+import { OkeneCover } from "./videos/okene/OkeneCover";
 // Registra cada short nuevo aqui, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -78,6 +81,8 @@ export const Root: React.FC = () => (
     <Composition id="EmuWarCover" component={EmuWarCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ variant: "A" }} />
     <Composition id="Citicorp" component={CiticorpShort} durationInFrames={TOTAL_014} fps={30} width={1080} height={1920} />
     <Composition id="CiticorpCover" component={CiticorpCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ variant: "A" }} />
+    <Composition id="Okene" component={OkeneShort} durationInFrames={TOTAL_015} fps={30} width={1080} height={1920} />
+    <Composition id="OkeneCover" component={OkeneCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ variant: "A" }} />
     <Composition id="Gimli" component={GimliShort} durationInFrames={TOTAL_003} fps={FPS} width={1080} height={1920} />
   </>
 );

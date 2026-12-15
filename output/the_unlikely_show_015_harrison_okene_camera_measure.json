@@ -1,0 +1,109 @@
+{
+ "general": {
+  "cuadros": 1234,
+  "segundos": 41.13,
+  "cortes": 1,
+  "pct_cuadros_camara_moviendose": 84.8,
+  "pct_cuadros_con_zoom": 75.2,
+  "brillo_medio": 0.3,
+  "contraste_medio": 0.13,
+  "saturacion_media": 0.285,
+  "movimientos": 10,
+  "duracion_mediana_movimiento_cuadros": 39
+ },
+ "cortes_en_cuadro": [
+  444
+ ],
+ "movimientos": [
+  {
+   "inicio": 1,
+   "fin": 116,
+   "cuadros": 116,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 13.28,
+   "zoom_total_pct": 10.83,
+   "pico_en": "12% del tramo"
+  },
+  {
+   "inicio": 125,
+   "fin": 132,
+   "cuadros": 8,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 0.49,
+   "zoom_total_pct": 0.29,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 151,
+   "fin": 154,
+   "cuadros": 4,
+   "tipo": "paneo/deriva",
+   "px_por_cuadro_max": 0.25,
+   "zoom_total_pct": 0.02,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 185,
+   "fin": 190,
+   "cuadros": 6,
+   "tipo": "paneo/deriva",
+   "px_por_cuadro_max": 0.21,
+   "zoom_total_pct": 0.15,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 207,
+   "fin": 210,
+   "cuadros": 4,
+   "tipo": "paneo/deriva",
+   "px_por_cuadro_max": 0.18,
+   "zoom_total_pct": 0.03,
+   "pico_en": "100% del tramo"
+  },
+  {
+   "inicio": 228,
+   "fin": 258,
+   "cuadros": 31,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 6.93,
+   "zoom_total_pct": -9.71,
+   "pico_en": "50% del tramo"
+  },
+  {
+   "inicio": 267,
+   "fin": 477,
+   "cuadros": 211,
+   "tipo": "acercamiento",
+   "px_por_cuadro_max": 78.26,
+   "zoom_total_pct": 24.95,
+   "pico_en": "89% del tramo"
+  },
+  {
+   "inicio": 481,
+   "fin": 527,
+   "cuadros": 47,
+   "tipo": "paneo/deriva",
+   "px_por_cuadro_max": 9.71,
+   "zoom_total_pct": -0.34,
+   "pico_en": "30% del tramo"
+  },
+  {
+   "inicio": 557,
+   "fin": 752,
+   "cuadros": 196,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 16.08,
+   "zoom_total_pct": -8.96,
+   "pico_en": "19% del tramo"
+  },
+  {
+   "inicio": 762,
+   "fin": 1229,
+   "cuadros": 468,
+   "tipo": "alejamiento",
+   "px_por_cuadro_max": 31.66,
+   "zoom_total_pct": -140.12,
+   "pico_en": "43% del tramo"
+  }
+ ]
+}

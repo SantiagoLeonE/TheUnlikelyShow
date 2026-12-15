@@ -473,3 +473,24 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   algo rígidas; calle sencilla. **Pendiente:** VidIQ, publicación.
 - **Cierre (2026-12-11):** **aprobado por el usuario**; pendiente de publicación. Observación del usuario: escena urbana ≈ 00:08–00:12 con
   escala y profundidad incoherentes (peatones que parecen caminar sobre los coches) → **REGLA E18**. MP4 sin cambios.
+
+## #015 — Harrison Okene, Jascon-4, Nigeria (2013) — PRODUCIDO (2026-12-14), pendiente de revisión del usuario
+
+- **Fase 1 (2026-12-14):** investigación `INVESTIGACION_015_HARRISON_OKENE.md` (DCN, armadora/Maritime Executive/MarineLink, Reuters, AP vía Fox/KSL,
+  National Geographic, ABC, gCaptain, Unique Hydra leídos; The Nation, The Guardian, AP-citynews, News24 y British Diver no accesibles), preproducción y guion
+  V1 (116 palabras; el conteo inicial de 114 era un error). Revisión del usuario → **guion V2** (112 palabras) con el segundo baño y «only known survivor».
+- **Producción (V2 aprobado):** `output/the_unlikely_show_015_harrison_okene.mp4` (41,1 s, 1.234 cuadros, sha `9fa6e2fe…`) + `_script_v1/_v2.md`,
+  `_preproduction.md`, `_narration_raw_elevenlabs.mp3`, `_narration.wav`, `_words.json`, `_subtitles.srt`, `_mix_report.json`, `_audio_qa.json`,
+  `_camera_measure.json`, `_stems/`, `_qa.md`, `_cover(.png/.jpg)` («ALIVE INSIDE / A SUNKEN SHIP»), `_cover_ALT(.png/.jpg)` («2+ DAYS IN / AN AIR POCKET»),
+  `_cover_notes.md`, `_cover_check.jpg`, `_publish.md`, `the_unlikely_show_015_vidiq_brief.md`, `the_unlikely_show_015_visual_decisions.md`,
+  `the_unlikely_show_015_cast_sheet.png`.
+- **Fuente:** `shorts-caricatura/src/videos/okene/` (composiciones `Okene`, `OkeneCover`; registradas en `src/Root.tsx`); `RENDERIZAR_TUS015.bat`;
+  `scripts/stills_015.mjs`, `scripts/sheet_015.py`; `sonido/*_015.py`.
+- **Voz:** Brad, una generación, 621 créditos (estimación 621; contador 1.906 → 2.527), sin editar (40,8 s, 2,76 p/s). Whisper oye «Okene» como «O 'Keen»
+  (pronunciación pendiente de la escucha del usuario).
+- **Medidas:** cámara 84,8 %, 0 cortes duros, 0 saltos; −14,4 LUFS / −1,3 dBTP; margen mínimo 7,9 dB (400 ms, MP4); 0 interrupciones; paradoja a 0,46 s.
+- **Puntuaciones:** hook 8,5 · rigor 9,5 · narrativa 8,5 · visual 7,5 · engagement 8 · personajes 7 · cámara 8 · entornos 8 · voz 7,5 · mezcla 8 ·
+  efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **8,1**.
+- **Lo mejor:** el gancho (la mano viva en el haz, paradoja a 0,46 s); la bolsa de aire con el agua siempre horizontal; la segunda etapa del rescate
+  (campana ≠ cámara) explicada sin cifras; E18 aplicada desde el diseño. **Lo peor:** el instante a mitad del vuelco; natación y paso del casco rígidos;
+  interiores oscuros a tamaño de celular. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.
