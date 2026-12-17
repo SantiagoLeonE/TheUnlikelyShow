@@ -496,7 +496,7 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   interiores oscuros a tamaño de celular. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.
 - **Revisión del usuario (2026-12-14):** **aprobado para publicación**; publicación prevista el **15-dic-2026** (sin confirmar). Valoración: «un buen video»; seguir mejorando en todos los aspectos (no es regla). MP4, portadas y nota 8,1/10 sin cambios. Sigue el #016 (Great Stink).
 
-## #016 — The Great Stink of London (1858) — PRODUCIDO (2026-12-15); pendiente de revisión del usuario
+## #016 — The Great Stink of London (1858) — PRODUCIDO (2026-12-15); APROBADO Y PUBLICADO por el usuario (confirmado 2026-12-16)
 
 - **Fase 1 (2026-12-14):** investigación `INVESTIGACION_016_GREAT_STINK_LONDON.md` (Hansard 1857–1858, Historic England, Science Museum, Halliday BMJ 2001,
   Crossness, Grace's Guide; London Museum, ICE, parliament.uk Living Heritage y otros bloqueados), preproducción y guion V1 (113 palabras).
@@ -516,7 +516,9 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
   efectos 7,5 · música 7,5 · subtítulos 8 · técnica 9,5 → **7,9**.
 - **Lo mejor:** rigor (18 días bien medidos, aguas sin tratar, Board ≠ Bazalgette, sin anacronismos de Westminster); escala coherente en personas, caballo,
   cab y edificios; el giro final con la fuente pública. **Lo peor:** caballo rígido, ujier de espaldas, mano del mapa simple, ciclos de la obra; gancho más
-  lento que el #015. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.
+  lento que el #015. **Pendiente (2026-12-15):** revisión y escucha del usuario, VidIQ, publicación.
+- **Cierre (2026-12-16):** el usuario confirma que **revisó, aprobó y publicó** el #016. **Fecha exacta de publicación y plataforma: no especificadas.**
+  Nota (7,9/10), auditoría técnica, guion y MP4 sin cambios. Sin aprendizajes ni reglas nuevas.
 
 ## #017 — Mars Climate Orbiter (1999) — EN GUION (fase 1, 2026-12-16)
 
@@ -528,5 +530,9 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Hook elegido:** «NASA lost a spacecraft at Mars because one file used pounds instead of metric.» (causa raíz textual de la junta). El hook de la
   ruta («two teams used different units») queda como alternativa.
 - **Sin voz, sin consultar ni gastar créditos de ElevenLabs, sin código de producción, `src/Root.tsx` sin tocar.**
-- **Pendiente:** revisión del usuario del guion V1 y la preproducción. El #016 sigue producido y pendiente de revisión del usuario.
+- **Pendiente (fase 1):** revisión del usuario del guion V1 y la preproducción.
+- **Revisión consolidada del usuario (2026-12-16):** investigación aprobada; dirección visual aprobada en concepto con 6 ajustes (tarjeta AMD sin etiqueta
+  «lbf·s» ignorada, ISA como representación conceptual, trayectoria ámbar = reconstrucción, nave según el press kit, pérdida sin explosión ni restos,
+  portadas); guion V2 con texto del usuario (`output/the_unlikely_show_017_mars_climate_orbiter_script_v2.md`, 109 palabras). V1 conservado.
+  **Pendiente:** revisión del V2. Sin voz ni créditos.
 

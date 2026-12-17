@@ -26,8 +26,8 @@
 | #013 | Emu War (Australia, 1932) | I-006 | Naturaleza / historia / comportamiento | **producida y aprobada por el usuario** (2026-12-11; nariz C; 8,1/10; publicación por el usuario pendiente) |
 | #014 | Citicorp Center (New York, 1978) | I-018 | Ingeniería / arquitectura / riesgo | **producida y aprobada por el usuario** (2026-12-11; 8,2/10; pendiente de publicación) |
 | #015 | Harrison Okene (2013) | I-030 | Supervivencia / rescate / océano | producido y aprobado (2026-12-14); publicación prevista 15-dic-2026 |
-| #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | producido (2026-12-15); pendiente de revisión del usuario |
-| #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | **en fase 1** (2026-12-16): investigado; guion V1 y preproducción en revisión del usuario |
+| #016 | Great Stink of London (1858) | I-008 | Historia / salud pública / ingeniería urbana | **producido (2026-12-15), aprobado y publicado por el usuario (confirmado el 16-dic-2026; fecha exacta de publicación y plataforma no especificadas)** |
+| #017 | Mars Climate Orbiter (1999) | I-004 | Espacio / tecnología / ingeniería | **en fase 1** (2026-12-16): investigación y dirección visual aprobadas por el usuario; guion V2 en revisión |
 | #018 | Pig War (San Juan Islands, 1859) | I-016 | Historia / diplomacia / conflicto | seleccionada; sin investigar |
 | #019 | Flight 19 (1945) | I-031 | Aviación / historia / misterio | seleccionada; sin investigar |
 | #020 | Great Hanoi Rat Massacre (1902) | I-005 | Historia / comportamiento / política colonial | seleccionada; sin investigar |
@@ -178,7 +178,7 @@ investigación de cada Short.
 9. **Diferencia:** historia urbana y de salud pública: ciudad entera como protagonista.
 10. **Fuentes por investigar:** Hansard 1858; registros de la Metropolitan Board of Works; historia de Joseph Bazalgette;
     Museum of London; Science Museum; estudios sobre la teoría del miasma y el cólera (John Snow).
-11. **Estado:** producido (2026-12-15), pendiente de revisión del usuario (guion V2 consolidado por el usuario, aprobado por Claude por delegación).
+11. **Estado:** producido (2026-12-15; guion V2 consolidado por el usuario, aprobado por Claude por delegación); **aprobado y publicado por el usuario (confirmado el 16-dic-2026; fecha exacta de publicación y plataforma no especificadas)**.
 12. **Riesgos:**
     - La relación causal «el olor → las alcantarillas» y el papel de la teoría del miasma deben matizarse.
     - Detalles populares como las cortinas empapadas: hay que verificarlos.
@@ -202,7 +202,9 @@ investigación de cada Short.
 11. **Estado:** **fase 1 (2026-12-16)** — investigación `INVESTIGACION_017_MARS_CLIMATE_ORBITER.md` (informe de la junta de Fase I leído completo, press kit
     de llegada, comunicados de JPL del 23 y 30-sep-1999), guion V1 `output/the_unlikely_show_017_mars_climate_orbiter_script_v1.md` (109 palabras;
     hook: «NASA lost a spacecraft at Mars because one file used pounds instead of metric.») y preproducción
-    `output/the_unlikely_show_017_mars_climate_orbiter_preproduction.md`. Pendiente de la revisión del usuario. Sin voz ni créditos.
+    `output/the_unlikely_show_017_mars_climate_orbiter_preproduction.md`. **Revisión consolidada del usuario (2026-12-16):** investigación aprobada,
+    dirección visual aprobada en concepto; guion V2 `output/the_unlikely_show_017_mars_climate_orbiter_script_v2.md` (texto del usuario) en revisión.
+    Sin voz ni créditos.
 12. **Riesgos:**
     - Explicar con precisión qué datos estaban en qué unidades (libra-fuerza·segundo frente a newton·segundo) y qué falló
       en los procesos.
@@ -306,3 +308,4 @@ Solo el usuario puede cambiar historias u orden. Cualquier cambio se anota aquí
 | 2026-12-14 | Estado: #015 aprobado por el usuario; publicación prevista 15-dic-2026; #016 en investigación (fase 1) | usuario / — |
 | 2026-12-15 | Estado: #016 guion V2 (usuario) aprobado por Claude por delegación; producido; pendiente de revisión (sin cambio de historias ni de orden) | usuario / Claude |
 | 2026-12-16 | Estado: #017 investigado; guion V1 y preproducción en revisión (sin cambio de historias ni de orden); #016 sigue pendiente de revisión | — |
+| 2026-12-16 | Estado: #016 aprobado y publicado por el usuario (fecha exacta y plataforma no especificadas); #017 guion V2 en revisión (sin cambio de historias ni de orden) | usuario / — |

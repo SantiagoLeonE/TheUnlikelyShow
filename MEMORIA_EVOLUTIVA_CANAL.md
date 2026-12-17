@@ -5,7 +5,7 @@ anteriores. Es corta a propósito: los detalles y las mediciones están en `AUDI
 (idioma, estilo, formato, mezcla base, flujo) están en
 `.claude/skills/shorts-animados-3d/CANAL_THE_UNLIKELY_SHOW.md`; este archivo no las repite, las complementa.
 
-- **Última actualización:** 2026-12-15, después de la auditoría del Short #016 (The Great Stink; E18 extendida en la práctica a los edificios).
+- **Última actualización:** 2026-12-16 (cierre del #016: aprobado y publicado por el usuario). Antes: 2026-12-15, auditoría del #016.
 - **Shorts incluidos:** #001–#015.
 
 ---
@@ -405,6 +405,9 @@ efectos sutiles y breves (nivel #004), la voz siempre dominante.
 Ninguno.
 
 ## Registro de cambios
+
+- 2026-12-16 (cierre #016) — **#016 aprobado y publicado por el usuario** (confirmado el 16-dic-2026; fecha exacta de publicación y plataforma no
+  especificadas). Nota 7,9/10, mediciones, guion y MP4 sin cambios. Sin aprendizajes ni reglas nuevas.
 
 - 2026-12-15 — Incorpora #016 (`AUDITORIAS/SHORT_016_AUDITORIA.md`, 7,9/10; producido, pendiente de revisión del usuario). Guion V2 consolidado por el usuario y
   aprobado por Claude por delegación expresa. E18 aplicada desde el diseño: 3 errores propios corregidos antes del render (mula reciclada como caballo,

@@ -8,7 +8,8 @@
 - **Fuente editable:** `shorts-caricatura/src/videos/stink/` (`scene.mjs`, `sets.mjs`, `people.mjs`, `cover.mjs`, `castsheet.mjs`, `StinkShort.tsx`,
   `StinkCover.tsx`); entrada propia `src/index016.ts` + `src/Root016.tsx` (**`src/Root.tsx` no se tocó**). Lanzador `RENDERIZAR_TUS016.bat`.
   Fotos `scripts/stills_016.mjs` + hojas `scripts/sheet_016.py`. Sonido `sonido/*_016.py`, `timing016.py`, `shots016.py`.
-- **Estado:** **producido y pendiente de revisión del usuario** (no aprobado, no publicado). Claude no puede escuchar.
+- **Estado:** **producido (2026-12-15); aprobado y publicado por el usuario** (confirmado el 16-dic-2026; **fecha exacta de publicación y plataforma no
+  especificadas**). Claude no puede escuchar.
 
 ## 1. Técnica (medido sobre el MP4 final)
 | Control | Resultado |
@@ -112,11 +113,14 @@ plano, secretario que deja la ley lacrada, excavar / carretilla / ladrillos / ni
 3. **Palabras / líneas:** 3 / 2 y 6 / 2. 4. **Legibilidad:** `…_cover_check.jpg`. 5. **Tamaño:** 2160x3840; JPG 0,57 y 0,44 MB. 6. **MP4 sin cambios.** 7. Composiciones propias (`StinkCover`).
 
 ## 11. Recomendación de publicación
-Pendiente de la revisión del usuario. **No monetizar**; «| elevenlabs.io». YouTube: **PENDING VIDiQ** (`output/the_unlikely_show_016_vidiq_brief.md`).
+Publicado por el usuario (confirmado el 16-dic-2026; fecha y plataforma no especificadas). Antes: pendiente de la revisión del usuario. **No monetizar**; «| elevenlabs.io». YouTube: **PENDING VIDiQ** (`output/the_unlikely_show_016_vidiq_brief.md`).
 TikTok: `…_publish.md`. Horario: YouTube 12:00 / TikTok 15:00 (Bogotá). Claude no publica.
 
 ## 12. Revisión humana del usuario
-Pendiente. Puntos sugeridos: 1) el ritmo de Brad (2,32 p/s) y la duración; 2) el caballo y el ujier a tamaño de celular; 3) la música en el altavoz del
+**2026-12-16: el usuario confirma que revisó, APROBÓ y PUBLICÓ el #016.** La fecha exacta de publicación y la plataforma no fueron especificadas. La nota
+(7,9/10), las mediciones, el SHA-256, el guion V2, los créditos y el MP4 no cambian. Sin aprendizajes ni reglas nuevas derivadas de esta confirmación.
+
+Antes de la revisión: Puntos sugeridos: 1) el ritmo de Brad (2,32 p/s) y la duración; 2) el caballo y el ujier a tamaño de celular; 3) la música en el altavoz del
 celular (18,4 dB); 4) si el corte del sistema antiguo y el del interceptor se entienden sin leer; 5) portadas.
 
 ## 13. Aprendizajes (observaciones, no reglas)

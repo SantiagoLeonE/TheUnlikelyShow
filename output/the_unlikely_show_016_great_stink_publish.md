@@ -1,7 +1,7 @@
 # Publishing package — The Unlikely Show #016 · The Great Stink of London
 
 > Claude prepares, the user publishes. **Not monetized** (ElevenLabs free-plan voice). Schedule (America/Bogota): **YouTube 12:00 p.m.** ·
-> **TikTok 3:00 p.m.** Status: **produced, pending the user's review** (not approved, not published).
+> **TikTok 3:00 p.m.** Status: **approved and published by the user** (confirmed 2026-12-16; exact publication date and platform not specified).
 
 ## Files
 - Video: `output/the_unlikely_show_016_great_stink.mp4` (1080x1920, 46.7 s)
