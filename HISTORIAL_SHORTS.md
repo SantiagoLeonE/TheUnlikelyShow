@@ -517,3 +517,16 @@ en `MEMORIA_EVOLUTIVA_CANAL.md`.
 - **Lo mejor:** rigor (18 días bien medidos, aguas sin tratar, Board ≠ Bazalgette, sin anacronismos de Westminster); escala coherente en personas, caballo,
   cab y edificios; el giro final con la fuente pública. **Lo peor:** caballo rígido, ujier de espaldas, mano del mapa simple, ciclos de la obra; gancho más
   lento que el #015. **Pendiente:** revisión y escucha del usuario, VidIQ, publicación.
+
+## #017 — Mars Climate Orbiter (1999) — EN GUION (fase 1, 2026-12-16)
+
+- **Ruta editorial:** #017, idea I-004 (sin cambios de historia ni de orden).
+- **Fase 1:** investigación `INVESTIGACION_017_MARS_CLIMATE_ORBITER.md` (informe de Fase I de la Mishap Investigation Board leído completo; press kit de
+  llegada de sep-1999; comunicados de JPL 99-080 y 99-083; fichas de JPL y NASA Science; LLIS 641/916 no legibles en línea), guion V1
+  `output/the_unlikely_show_017_mars_climate_orbiter_script_v1.md` (109 palabras, ≈ 40–48 s con Brad) y preproducción
+  `output/the_unlikely_show_017_mars_climate_orbiter_preproduction.md` (10 escenas, dos portadas en concepto).
+- **Hook elegido:** «NASA lost a spacecraft at Mars because one file used pounds instead of metric.» (causa raíz textual de la junta). El hook de la
+  ruta («two teams used different units») queda como alternativa.
+- **Sin voz, sin consultar ni gastar créditos de ElevenLabs, sin código de producción, `src/Root.tsx` sin tocar.**
+- **Pendiente:** revisión del usuario del guion V1 y la preproducción. El #016 sigue producido y pendiente de revisión del usuario.
+
